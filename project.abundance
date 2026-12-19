@@ -35,7 +35,7 @@
     },
     {
       "name": "Sections",
-      "ioValue": 1
+      "ioValue": 3
     },
     {
       "name": "Left_Arm",
@@ -43,7 +43,7 @@
     },
     {
       "name": "Right_Arm",
-      "ioValue": false
+      "ioValue": true
     }
   ],
   "topLevel": true,
@@ -69,7 +69,7 @@
       "ioValues": [
         {
           "name": "Width",
-          "ioValue": 1020
+          "ioValue": 3060
         },
         {
           "name": "Depth",
@@ -85,7 +85,7 @@
         },
         {
           "name": "Columns",
-          "ioValue": 5
+          "ioValue": 15
         },
         {
           "name": "Puff_Allowance",
@@ -119,7 +119,7 @@
           "ioValues": [
             {
               "name": "Width",
-              "ioValue": 1020
+              "ioValue": 3060
             },
             {
               "name": "Depth",
@@ -135,7 +135,7 @@
             },
             {
               "name": "Columns",
-              "ioValue": 5
+              "ioValue": 15
             }
           ],
           "topLevel": false,
@@ -160,7 +160,7 @@
               "ioValues": [
                 {
                   "name": "width",
-                  "ioValue": 940,
+                  "ioValue": 2980,
                   "currentEquation": "Width - 80"
                 },
                 {
@@ -180,7 +180,7 @@
                 },
                 {
                   "name": "columns",
-                  "ioValue": 5,
+                  "ioValue": 15,
                   "currentEquation": "Columns"
                 },
                 {
@@ -193,7 +193,7 @@
                 },
                 {
                   "name": "sections",
-                  "ioValue": 1,
+                  "ioValue": 3,
                   "currentEquation": "Sections"
                 },
                 {
@@ -208,7 +208,7 @@
                 },
                 {
                   "name": "rightArm",
-                  "ioValue": false,
+                  "ioValue": true,
                   "currentEquation": "Right_Arm"
                 }
               ],
@@ -260,168 +260,12 @@
               "name": "Columns",
               "type": "number",
               "options": []
-            },
-            {
-              "atomType": "Equation",
-              "x": 0.4,
-              "y": 0.8,
-              "uniqueID": "id-15040",
-              "name": "ceil(((Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance + 66 > 1350 ? 3 * (Width - 80) * (1 + Puff_Allowance / 100) + 2 * (Depth - 80) * (1 + Puff_Allowance / 100) + 10 * Seam_Allowance + 170 + (min(Depth + Seat_Height - 329, Height + 319) * (1 + Puff_Allowance / 100) + 4 * Seam_Allowance + 10 > 1350 ? (Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance : 0) : (Depth + 4 * Height - 110) * (1 + Puff_Allowance / 100) + 12 * Seam_Allowance + 50) / 914.4)",
-              "ioValues": [
-                {
-                  "name": "Puff_Allowance",
-                  "ioValue": 1
-                },
-                {
-                  "name": "Seam_Allowance",
-                  "ioValue": 1
-                }
-              ],
-              "currentEquation": "ceil(((Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance + 66 > 1350 ? 3 * (Width - 80) * (1 + Puff_Allowance / 100) + 2 * (Depth - 80) * (1 + Puff_Allowance / 100) + 10 * Seam_Allowance + 170 + (min(Depth + Seat_Height - 329, Height + 319) * (1 + Puff_Allowance / 100) + 4 * Seam_Allowance + 10 > 1350 ? (Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance : 0) : (Depth + 4 * Height - 110) * (1 + Puff_Allowance / 100) + 12 * Seam_Allowance + 50) / 914.4)"
-            },
-            {
-              "atomType": "Add-BOM-Tag",
-              "x": 0.5,
-              "y": 0.5,
-              "uniqueID": "id-15044",
-              "name": "Add BOM Tag",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Item Name",
-                  "ioValue": "Cover fabric: soft upholstery velvet with no stiff backing, 300 to 400 g/m², 137 cm (54 in) wide, per yard",
-                  "currentEquation": "Cover fabric: soft upholstery velvet with no stiff backing, 300 to 400 g/m², 137 cm (54 in) wide, per yard"
-                },
-                {
-                  "name": "Number Needed",
-                  "ioValue": 5
-                },
-                {
-                  "name": "Cost (USD)",
-                  "ioValue": 0
-                },
-                {
-                  "name": "Source Link",
-                  "ioValue": ""
-                }
-              ],
-              "BOMitem": {
-                "BOMitemName": "Cover fabric: soft upholstery velvet with no stiff backing, 300 to 400 g/m², 137 cm (54 in) wide, per yard",
-                "numberNeeded": 5,
-                "costUSD": 0,
-                "source": ""
-              }
-            },
-            {
-              "atomType": "Add-BOM-Tag",
-              "x": 0.65,
-              "y": 0.5,
-              "uniqueID": "id-15051",
-              "name": "Add BOM Tag",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Item Name",
-                  "ioValue": "Wadding: polyester batting, 480 g/m² (14 oz/yd²), about 40 mm (1.5 in) thick, 137 cm (54 in) wide, per yard",
-                  "currentEquation": "Wadding: polyester batting, 480 g/m² (14 oz/yd²), about 40 mm (1.5 in) thick, 137 cm (54 in) wide, per yard"
-                },
-                {
-                  "name": "Number Needed",
-                  "ioValue": 5
-                },
-                {
-                  "name": "Cost (USD)",
-                  "ioValue": 0
-                },
-                {
-                  "name": "Source Link",
-                  "ioValue": ""
-                }
-              ],
-              "BOMitem": {
-                "BOMitemName": "Wadding: polyester batting, 480 g/m² (14 oz/yd²), about 40 mm (1.5 in) thick, 137 cm (54 in) wide, per yard",
-                "numberNeeded": 5,
-                "costUSD": 0,
-                "source": ""
-              }
-            },
-            {
-              "atomType": "Add-BOM-Tag",
-              "x": 0.8,
-              "y": 0.5,
-              "uniqueID": "id-15058",
-              "name": "Add BOM Tag",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Item Name",
-                  "ioValue": "Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard",
-                  "currentEquation": "Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard"
-                },
-                {
-                  "name": "Number Needed",
-                  "ioValue": 5
-                },
-                {
-                  "name": "Cost (USD)",
-                  "ioValue": 0
-                },
-                {
-                  "name": "Source Link",
-                  "ioValue": ""
-                }
-              ],
-              "BOMitem": {
-                "BOMitemName": "Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard",
-                "numberNeeded": 5,
-                "costUSD": 0,
-                "source": ""
-              }
             }
           ],
           "allConnectors": [
             {
-              "ap2Name": "geometry",
-              "ap1ID": "id-13480",
-              "ap2ID": "id-15044"
-            },
-            {
-              "ap2Name": "Number Needed",
-              "ap1ID": "id-15040",
-              "ap2ID": "id-15044"
-            },
-            {
-              "ap2Name": "Number Needed",
-              "ap1ID": "id-15040",
-              "ap2ID": "id-15051"
-            },
-            {
-              "ap2Name": "Number Needed",
-              "ap1ID": "id-15040",
-              "ap2ID": "id-15058"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-15044",
-              "ap2ID": "id-15051"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-15051",
-              "ap2ID": "id-15058"
-            },
-            {
               "ap2Name": "number or geometry",
-              "ap1ID": "id-15058",
+              "ap1ID": "id-13480",
               "ap2ID": "id-13478"
             }
           ],
@@ -541,7 +385,7 @@
             },
             {
               "name": "Width",
-              "ioValue": 1020
+              "ioValue": 3060
             },
             {
               "name": "Depth",
@@ -653,7 +497,7 @@
                 },
                 {
                   "name": "width",
-                  "ioValue": 1020,
+                  "ioValue": 3060,
                   "currentEquation": "Width"
                 },
                 {
@@ -693,7 +537,7 @@
                 },
                 {
                   "name": "width",
-                  "ioValue": 1020,
+                  "ioValue": 3060,
                   "currentEquation": "Width"
                 },
                 {
@@ -713,7 +557,7 @@
                 },
                 {
                   "name": "columns",
-                  "ioValue": 5,
+                  "ioValue": 15,
                   "currentEquation": "Columns"
                 },
                 {
@@ -838,7 +682,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 930,
+                      "ioValue": 2970,
                       "currentEquation": "Width - 90"
                     },
                     {
@@ -912,7 +756,7 @@
                   "ioValues": [
                     {
                       "name": "L",
-                      "ioValue": 970,
+                      "ioValue": 3010,
                       "currentEquation": "ceil((Width - 80 + 2 * Seam_Allowance) / 10) * 10"
                     },
                     {
@@ -922,7 +766,7 @@
                     },
                     {
                       "name": "Li",
-                      "ioValue": 38.2,
+                      "ioValue": 118.5,
                       "currentEquation": "round(ceil((Width - 80 + 2 * Seam_Allowance) / 10) / 2.54, 1)"
                     },
                     {
@@ -946,7 +790,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Bottom cloth: strong plain cotton canvas, about 300 g/m² (9 oz/yd²), cut to 970 × 950 mm (38.2 × 37.4 in)",
+                      "ioValue": "Bottom cloth: strong plain cotton canvas, about 300 g/m² (9 oz/yd²), cut to 3010 × 950 mm (118.5 × 37.4 in)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -963,7 +807,7 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Bottom cloth: strong plain cotton canvas, about 300 g/m² (9 oz/yd²), cut to 970 × 950 mm (38.2 × 37.4 in)",
+                    "BOMitemName": "Bottom cloth: strong plain cotton canvas, about 300 g/m² (9 oz/yd²), cut to 3010 × 950 mm (118.5 × 37.4 in)",
                     "numberNeeded": 1,
                     "costUSD": 0,
                     "source": ""
@@ -1032,7 +876,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 930,
+                      "ioValue": 2970,
                       "currentEquation": "Width - 90"
                     },
                     {
@@ -1050,7 +894,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 870,
+                      "ioValue": 2910,
                       "currentEquation": "Width - 150"
                     },
                     {
@@ -1164,12 +1008,12 @@
                   "ioValues": [
                     {
                       "name": "M",
-                      "ioValue": 2.8,
+                      "ioValue": 4.9,
                       "currentEquation": "ceil((2 * (Depth - 80) + Width - 80) / 100) / 10"
                     },
                     {
                       "name": "Y",
-                      "ioValue": 3.1,
+                      "ioValue": 5.3,
                       "currentEquation": "ceil((2 * (Depth - 80) + Width - 80) / 91.44) / 10"
                     }
                   ],
@@ -1188,7 +1032,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Zip: heavy chain zip (size 8 or 10) sold by length, with two sliders, 2.8 m (3.1 yd)",
+                      "ioValue": "Zip: heavy chain zip (size 8 or 10) sold by length, with two sliders, 4.9 m (5.3 yd)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -1205,7 +1049,7 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Zip: heavy chain zip (size 8 or 10) sold by length, with two sliders, 2.8 m (3.1 yd)",
+                    "BOMitemName": "Zip: heavy chain zip (size 8 or 10) sold by length, with two sliders, 4.9 m (5.3 yd)",
                     "numberNeeded": 1,
                     "costUSD": 0,
                     "source": ""
@@ -1693,7 +1537,7 @@
                     },
                     {
                       "name": "arm",
-                      "ioValue": false,
+                      "ioValue": true,
                       "currentEquation": "Right_Arm"
                     }
                   ],
@@ -1723,7 +1567,7 @@
                     },
                     {
                       "name": "z-axis degrees",
-                      "ioValue": 0,
+                      "ioValue": -90,
                       "currentEquation": "0 - 90 * Right_Arm"
                     }
                   ]
@@ -1740,12 +1584,12 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 470,
+                      "ioValue": 530,
                       "currentEquation": "Width / 2 - 40 - (Depth - 40) * Right_Arm"
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 0,
+                      "ioValue": 42,
                       "currentEquation": "42 * Right_Arm"
                     },
                     {
@@ -1879,7 +1723,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 470,
+                      "ioValue": 1490,
                       "currentEquation": "Width / 2 - 40 - (Depth - 40) * Left_Arm"
                     },
                     {
@@ -1962,18 +1806,314 @@
             }
           ],
           "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.4,
+          "y": 0.8,
+          "uniqueID": "id-17175",
+          "name": "Flat Pieces",
+          "ioValues": [
+            {
+              "name": "Main_Panel",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-17177",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0253,
+              "y": 0.1534,
+              "uniqueID": "id-17179",
+              "name": "Main_Panel",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Code",
+              "x": 0.4,
+              "y": 0.5,
+              "uniqueID": "id-17182",
+              "ioValues": [
+                {
+                  "name": "cover",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "puffAllowance",
+                  "ioValue": 7,
+                  "currentEquation": "Puff_Allowance"
+                },
+                {
+                  "name": "seamAllowance",
+                  "ioValue": 12,
+                  "currentEquation": "Seam_Allowance"
+                }
+              ],
+              "interpreterVersion": 1,
+              "code": "/**\n * The pieces of the cover laid out flat. They are measured from the seams of\n * the 3D cover, so they follow the size of the sofa and edges that are sewn\n * together match. Also works out how the pieces lie on the fabric.\n */\nfunction run(\n  cover: Assembly, // the quilted panel, which carries its seams as points\n  puffAllowance: number = 7, // extra fabric the squares take up as they puff out, %\n  seamAllowance: number = 12,\n): Assembly {\n  type P = number[];\n  type Line = P[][]; // a column seam: spans of points between cross seams 0 (floor at the front) to 12 (floor at the rear)\n  type Mark = { p: P; notch?: number; times?: number; dot?: string; row?: number };\n  const far = (a: P, b: P) => Math.hypot(...a.map((v, n) => v - b[n]));\n  const mix = (a: P, b: P, t = 0.5) => a.map((v, n) => v + (b[n] - v) * t);\n  const unit = (a: P, b: P) => [(b[0] - a[0]) / far(a, b), (b[1] - a[1]) / far(a, b)];\n  const end = <T,>(s: T[]) => s[s.length - 1];\n  const lengthOf = (s: P[]) => s.slice(1).reduce((sum, p, n) => sum + far(p, s[n]), 0);\n  const { strip, arm, corner, half, ridges, left, right } = (cover as any).metadata.pattern;\n  const at = (s: Line, r: number): P => (r ? end(s[r - 1]) : s[0][0]); // where a column seam meets cross seam r\n\n  // Notches are numbered in sewing order. Ends of the long strip: against a side, or around the corner\n  // of a raised arm. Then the other end of the arm, against its front.\n  const low = { no: { 1: 4, 3: 5, 4: 6, 6: 7, 7: 8, 9: 9, 10: 10, 11: 11 }, dot: { 2: \"A\", 5: \"B\", 8: \"C\" } };\n  const turn = { no: { 3: 16, 4: 17, 6: 18, 7: 19, half: 20, 9: 21, 10: 22, 11: 23, 1: 24 }, dot: { 2: \"D\", 5: \"E\", 8: \"F\" } };\n  const tip = { no: { 6: 25, 7: 26, 9: 27, 10: 28, 11: 29 }, dot: { 5: \"D\", 8: \"G\" } };\n  const onSeat = [...new Set<number>([1, strip.length - 2, ...ridges.flatMap((i: number) => [i - 1, i + 1])])];\n  const inner = (lines: Line[]) => lines.slice(1, -1).map((_, i) => i + 1);\n\n  // Pieces made of squares. Rows: the cross seams from the bottom edge to the top. Numbers: the notches there.\n  const squares: any = {\n    FRONT: { lines: strip, rows: [0, 1, 2], numbers: [12, 1], joins: [\"JOIN TO BOTTOM\", \"JOIN TO SEAT\"], arm: \"FRONT\" },\n    SEAT: { lines: strip, rows: [2, 3, 4, 5], numbers: [1, 2], joins: [\"JOIN TO FRONT\", \"JOIN TO BACK\"], arm: \"INSIDE\", ties: [[3, onSeat], [4, onSeat]] },\n    BACK: { lines: strip, rows: [5, 6, 7, 8], numbers: [2, 3], joins: [\"JOIN TO SEAT\", \"JOIN TO REAR\"], arm: \"INSIDE\", ties: [[6, inner(strip)]] },\n    REAR: { lines: strip, rows: [12, 11, 10, 9, 8], numbers: [13, 3], joins: [\"ZIP TO BOTTOM\", \"JOIN TO BACK\"], arm: \"OUTSIDE\", flip: true },\n    \"ARM INSIDE\": { lines: arm, rows: [5, 6, 7, 8], numbers: [(i: number) => turn.no[i === 1 ? 3 : 4], 15], joins: [\"JOIN TO SEAT\", \"JOIN TO ARM OUTSIDE\"], next: \"BACK\", ties: [[6, inner(arm)]], flip: true },\n    \"ARM OUTSIDE\": { lines: arm, rows: [12, 11, 10, 9, 8], numbers: [30, 15], joins: [\"ZIP TO BOTTOM\", \"JOIN TO ARM INSIDE\"], next: \"REAR\" },\n  };\n\n  const fromSquares = (name: string) => {\n    const { lines, rows, numbers, joins, next, ties = [] } = squares[name];\n    const cols = lines.length - 1, top = rows.length - 1, m = Math.floor((cols - 1) / 2);\n    const span = (i: number, r: number): P[] => lines[i][Math.min(rows[r], rows[r + 1])];\n    const flat: P[][] = lines.map((s: Line, i: number) => {\n      let y = 0;\n      return rows.map((_: number, r: number) => [s[0][0][0], r ? (y += lengthOf(span(i, r - 1))) : 0]);\n    });\n    // Shift the corners until every square has the sides and diagonals it has in 3D\n    const links: { a: P; b: P; len: number; edge: boolean }[] = [];\n    for (let i = 0; i <= cols; i++) for (let r = 0; r <= top; r++) {\n      const c = (di: number, dr: number) => at(lines[i + di], rows[r + dr]);\n      if (r < top) links.push({ a: flat[i][r], b: flat[i][r + 1], len: lengthOf(span(i, r)), edge: i % cols === 0 });\n      if (i < cols) links.push({ a: flat[i][r], b: flat[i + 1][r], len: far(c(0, 0), c(1, 0)), edge: r % top === 0 });\n      if (r === top || i === cols) continue;\n      const bend = (lengthOf(span(i, r)) + lengthOf(span(i + 1, r))) / (far(c(0, 0), c(0, 1)) + far(c(1, 0), c(1, 1)));\n      for (const [s, t] of [[0, 1], [1, 0]]) {\n        const p = c(s, 0), q = c(t, 1);\n        links.push({ a: flat[i + s][r], b: flat[i + t][r + 1], len: Math.hypot(p[0] - q[0], bend * Math.hypot(p[1] - q[1], p[2] - q[2])), edge: false });\n      }\n    }\n    const rounds = 8000;\n    for (let n = 0; n < rounds; n++) {\n      const soft = 0.15 * (1 - n / rounds); // the edges end exact, so pieces that are sewn together match\n      for (const { a, b, len, edge } of links) {\n        const d = far(a, b), f = ((d - len) / d) * (edge ? 0.5 : soft);\n        const dx = (b[0] - a[0]) * f, dy = (b[1] - a[1]) * f;\n        a[0] += dx; a[1] += dy; b[0] -= dx; b[1] -= dy;\n      }\n      if (lines === arm || left !== right) continue;\n      for (let i = 0; i <= cols / 2; i++) for (let r = 0; r <= top; r++) {\n        const p = flat[i][r], q = flat[cols - i][r], x = (q[0] - p[0]) / 2, y = (p[1] + q[1]) / 2;\n        p[0] = -x; p[1] = y; q[0] = x; q[1] = y;\n      }\n    }\n\n    // Turn it so the piece lies level\n    const k0 = rows[0] ? top : 0, [ux, uy] = unit(flat[0][k0], flat[cols][k0]);\n    for (const p of flat.flat()) [p[0], p[1]] = [p[0] * ux + p[1] * uy, p[1] * ux - p[0] * uy];\n\n    /** One end of the piece, bottom to top. Where an arm turns the corner, the backrest runs on to the mitre. */\n    const side = (right_: boolean) => {\n      const seam = flat[right_ ? cols : 0], turns = next ? right_ : !!(right_ ? right : left);\n      const { no, dot }: any = turns ? turn : next ? tip : low;\n      const path: (Mark & { out: number })[] = [], above: P[] = [], below: P[] = [], quilt: P[][] = [];\n      if (!turns || rows[0] < 5) {\n        seam.forEach((p, r) => path.push({ p, out: 0, row: r, notch: no[rows[r]], dot: dot[rows[r]] }));\n        return { path, above, below, quilt };\n      }\n      const [x, y] = unit(seam[0], end(seam)), sign = right_ ? 1 : -1, start = end<Line>(arm)[0][0][0];\n      const put = (out: number, up: number) => [seam[0][0] + x * up + sign * y * out, seam[0][1] + y * up - sign * x * out];\n      let up = 0;\n      rows.forEach((row: number, r: number) => {\n        path.push({ p: put(at(corner, row)[0] - start, up), out: at(corner, row)[0] - start, row: r, notch: no[row], dot: dot[row] });\n        if (r === top) return;\n        const k = Math.min(row, rows[r + 1]), line: P[] = end<Line>(arm)[k];\n        corner[k].slice(1, -1).forEach((p: P, n: number) => path.push({ p: put(p[0] - start, up + lengthOf(line.slice(0, n + 2))), out: p[0] - start }));\n        up += lengthOf(line);\n      });\n      // The column seam halfway around the corner starts at the bottom edge, or on the mitre\n      const mid = half - start, k = path.findIndex((e) => e.out >= mid);\n      const foot = k ? mix(path[k - 1].p, path[k].p, (mid - path[k - 1].out) / (path[k].out - path[k - 1].out)) : put(mid, 0);\n      if (k) path.splice(k, 0, { p: foot, out: mid, notch: no.half });\n      else below.push(seam[0], foot);\n      above.push(end(seam), put(mid, up));\n      quilt.push(seam, [foot, put(mid, up)]);\n      return { path, above, below, quilt };\n    };\n    const [L, R] = [side(false), side(true)], on = (s: typeof L, r: number) => s.path.find((e) => e.row === r)!.p;\n    const edge = (no: any) => (p: P, n: number): Mark => ({ p, notch: typeof no === \"number\" ? no : no(n + 1), times: no < 4 ? no : 1 });\n    const [bottom, upper] = [0, top].map((r) => [\n      ...(r ? L.above : L.below).slice().reverse(), ...flat.slice(1, -1).map((s) => s[r]), ...(r ? R.above : R.below),\n    ].map(edge(numbers[r ? 1 : 0])));\n    const tall = rows.slice(1).map((_: number, r: number) => flat[m][r + 1][1] - flat[m][r][1]), t = tall.indexOf(Math.max(...tall));\n    const beside = (s: typeof L) => (s.quilt.length ? [0, 1] : [t, t + 1]).map((r) => on(s, r)); // where the words go\n    const sideWords = (right_: boolean) => \"JOIN TO \" + (next ? (right_ ? next : \"ARM FRONT\") : (right_ ? right : left) ? \"ARM \" + squares[name].arm : \"SIDE\");\n    const c = (i: number, r: number) => flat[i][r], g = Math.min(m + 1, cols - 1);\n    return {\n      rim: [...R.path, ...upper.reverse(), ...L.path.slice().reverse(), ...bottom] as Mark[],\n      quilting: [\n        ...rows.slice(1, -1).map((_: number, r: number) => [...(L.quilt.length ? [on(L, r + 1)] : []), ...flat.map((s) => s[r + 1]), ...(R.quilt.length ? [on(R, r + 1)] : [])]),\n        ...flat.slice(1, -1), ...L.quilt, ...R.quilt,\n      ],\n      ties: ties.flatMap(([row, at]: [number, number[]]) => at.map((i) => flat[i][rows.indexOf(row)])),\n      notes: [\n        [joins[0], c(m, 0), c(m + 1, 0)], [joins[1], c(m + 1, top), c(m, top)],\n        [sideWords(true), ...beside(R)], [sideWords(false), ...beside(L).reverse()],\n        ...(name === \"SEAT\" ? ridges.map((i: number) => [\"RAISED SEPARATOR\", c(i, 2), c(i, 3)]) : []),\n      ] as [string, P, P][],\n      title: [mix(c(m, t), c(m + 1, t)), mix(c(m, t + 1), c(m + 1, t + 1)), mix(c(m, t), c(m, t + 1)), mix(c(m + 1, t), c(m + 1, t + 1))],\n      grain: [mix(c(g, 0), c(g + 1, 0)), mix(c(g, top), c(g + 1, top)), mix(mix(c(g, t), c(g + 1, t)), mix(c(g, t + 1), c(g + 1, t + 1)))],\n      level: mix(mix(c(m, t ? 0 : 1), c(m + 1, t ? 0 : 1)), mix(c(m, t ? 1 : 2), c(m + 1, t ? 1 : 2))),\n      fold: false,\n    };\n  };\n\n  // ---- The end pieces, seen from the side: how far back and how high each corner is\n  const profile = (s: Line) => {\n    const c = Array.from({ length: 13 }, (_, r) => at(s, r).slice(1)), roll = s[7].map((p) => p.slice(1));\n    const rear = (c[7][0] + c[9][0]) / 2, n = roll.findIndex((p) => p[0] > rear); // the last upright line\n    return { c, roll, rear, n };\n  };\n  const level = (a: P, b: P, y: number) => [y, a[1] + ((y - a[0]) * (b[1] - a[1])) / (b[0] - a[0])];\n  const plumb = (a: P, b: P, z: number) => [a[0] + ((z - a[1]) * (b[0] - a[0])) / (b[1] - a[1]), z];\n  const endPiece = () => {\n    const { c, roll, rear, n } = profile(right ? strip[0] : end<Line>(strip)), uprights = [c[3][0], c[4][0], c[5][0], rear];\n    const floor = uprights.map((y) => level(c[1], c[11], y)), face = plumb(c[6], c[7], c[9][1]);\n    const seat = level(c[5], c[10], rear), high = level(face, c[9], rear);\n    const edge = (r: number): Mark => ({ p: c[r], notch: (low.no as any)[r], dot: (low.dot as any)[r] }), g = (c[5][0] + rear) / 2;\n    return {\n      rim: [\n        edge(0), ...uprights.map((y) => ({ p: [y, 0], notch: 14 })), ...[12, 11, 10, 9, 8].map(edge),\n        ...roll.slice(1, -1).reverse().map((p) => ({ p })), ...[7, 6, 5, 4, 3, 2, 1].map(edge),\n      ] as Mark[],\n      quilting: [\n        [c[1], ...floor, c[11]], [c[5], seat, c[10]], [face, high, c[9]],\n        ...[3, 4, 5].map((r, k) => [c[r], floor[k], [c[r][0], 0]]), [level(roll[n - 1], roll[n], rear), high, seat, floor[3], [rear, 0]],\n      ],\n      ties: [],\n      notes: [\n        [\"JOIN TO FRONT\", c[1], c[0]], [\"JOIN TO SEAT\", c[4], c[3]], [\"JOIN TO BACK\", roll[23], roll[n]],\n        [\"JOIN TO REAR\", c[11], c[10]], [\"ZIP TO BOTTOM\", [c[3][0], 0], [c[4][0], 0]],\n      ] as [string, P, P][],\n      title: [[(c[4][0] + c[5][0]) / 2, 0], floor[1].map((v, k) => (k ? v : (c[4][0] + c[5][0]) / 2)), mix(c[4], [c[4][0], 0]), mix(c[5], [c[5][0], 0])],\n      grain: [[g, 0], [g, c[8][1]], [g, (floor[2][1] + c[5][1]) / 2]],\n      level: [(c[0][0] + c[12][0]) / 2, (floor[2][1] + c[5][1]) / 2],\n      fold: false,\n    };\n  };\n  const armFront = () => {\n    const { c, roll, rear, n } = profile(arm[0]), foot = [c[5][0], 0], knee = [c[5][0], at(strip[0], 1)[2]];\n    const edge = (r: number): Mark => ({ p: c[r], notch: (tip.no as any)[r], dot: (tip.dot as any)[r] }), g = (c[5][0] + rear) / 2;\n    const lines = [[knee, c[11]], [plumb(c[5], c[6], c[10][1]), c[10]], [plumb(c[6], c[7], c[9][1]), c[9]]];\n    return {\n      rim: [\n        { p: foot }, { p: [rear, 0], notch: 12 }, ...[12, 11, 10, 9, 8].map(edge),\n        ...roll.slice(1, -1).reverse().map((p) => ({ p })), ...[7, 6, 5].map(edge), { p: knee, notch: turn.no[1] },\n      ] as Mark[],\n      quilting: [...lines.map(([a, b]) => [a, level(a, b, rear), b]), [level(roll[n - 1], roll[n], rear), [rear, 0]]],\n      ties: [],\n      notes: [\n        [\"JOIN TO BOTTOM\", [rear, 0], c[12]], [\"JOIN TO FRONT\", knee, foot], [\"JOIN TO ARM INSIDE\", roll[23], roll[n]], [\"JOIN TO ARM OUTSIDE\", c[11], c[10]],\n      ] as [string, P, P][],\n      title: [[(c[5][0] + c[12][0]) / 2, 0], [(c[5][0] + c[12][0]) / 2, knee[1]], mix(foot, knee), mix(c[12], c[11])],\n      grain: [[g, 0], [g, c[8][1]], [g, (c[10][1] + c[9][1]) / 2]],\n      level: [(c[5][0] + c[12][0]) / 2, (c[10][1] + c[9][1]) / 2],\n      fold: false,\n    };\n  };\n  /** A plain rectangle, or half of one to cut on the fold if both ends of the sofa are the same. */\n  const bottomPiece = () => {\n    const fold = left === right, w = at(corner, 12)[0], [y0, y1] = [0, 12].map((r) => at(strip[0], r)[1]), start = end<Line>(arm)[0][0][0];\n    const shift = y1 - w; // from across the arm to along the sofa\n    const halfRim = (sign: number): Mark[] => {\n      const armed = sign > 0 ? right : left, x = strip.map((s: Line) => s[0][0][0] * sign).filter((v: number) => v > 1 && v < w - 1).sort((a: number, b: number) => a - b);\n      const p = (v: number, y: number) => [v * sign, y], { c, rear } = profile(sign > 0 ? end<Line>(strip) : strip[0]);\n      const front = armed ? [...x, profile(arm[0]).rear - shift] : x, back = armed ? [...x, half] : x;\n      const along = armed ? [...arm.slice(1).map((s: Line) => s[0][0][0] + shift), half + shift] : [c[3][0], c[4][0], c[5][0], rear];\n      return [\n        ...front.map((v: number) => ({ p: p(v, y0), notch: 12 })), { p: p(w, y0) },\n        ...along.map((y: number) => ({ p: p(w, y), notch: armed ? 30 : 14 })), { p: p(w, y1) },\n        ...back.reverse().map((v: number) => ({ p: p(v, y1), notch: 13 })),\n      ];\n    };\n    const middle = strip.some((s: Line) => Math.abs(s[0][0][0]) < 1), near = strip.map((s: Line) => s[0][0][0]).filter((v: number) => v > (fold ? -1 : -1e9) && v < w);\n    const [a, b] = fold ? [Math.max(0, near[0]), near[1] ?? w] : [near[near.length >> 1], near[(near.length >> 1) + 1]];\n    const sideWords = (armed: number) => (armed ? \"ZIP TO ARM OUTSIDE\" : \"ZIP TO SIDE\"), y = [0.4, 0.6].map((t) => y0 + (y1 - y0) * t);\n    const heart = fold ? w * 0.45 : 0, wide = fold ? 0.33 : Math.min(0.5, 220 / w), g = fold ? w * 0.82 : w * 0.6;\n    return {\n      rim: fold ? [{ p: [0, y0] }, ...halfRim(1), { p: [0, y1] }]\n        : [...(middle ? [{ p: [0, y0], notch: 12 }] : []), ...halfRim(1), ...(middle ? [{ p: [0, y1], notch: 13 }] : []), ...halfRim(-1).reverse()],\n      quilting: [], ties: [],\n      notes: [\n        [\"JOIN TO FRONT\", [a, y0], [b, y0]], [\"ZIP TO REAR\", [b, y1], [a, y1]], [sideWords(right), [w, y[0]], [w, y[1]]],\n        ...(right ? [[\"JOIN TO ARM FRONT\", [start, y0], [w, y0]]] : []),\n        ...(fold ? [] : [[sideWords(left), [-w, y[1]], [-w, y[0]]], ...(left ? [[\"JOIN TO ARM FRONT\", [-w, y0], [-start, y0]]] : [])]),\n      ] as [string, P, P][],\n      title: [[heart, y0], [heart, y1], [heart - w * wide, (y0 + y1) / 2], [heart + w * wide, (y0 + y1) / 2]],\n      grain: [[g, y0], [g, y1], [g, (y0 + y1) / 2]],\n      level: [heart, y0 + (y1 - y0) * 0.28],\n      fold,\n    };\n  };\n\n  // ---- Put every piece the way it is seen from outside, and add the seam allowance\n  const ends = left + right, S = seamAllowance;\n  const names = [\"FRONT\", \"SEAT\", \"BACK\", \"REAR\", ...(ends < 2 ? [\"SIDE\"] : []), ...(ends ? [\"ARM INSIDE\", \"ARM OUTSIDE\", \"ARM FRONT\"] : []), \"BOTTOM\"];\n  const poly = (pts: P[]): any => {\n    let pen: any = replicad.draw(pts[0] as any);\n    for (const p of pts.slice(1)) pen = pen.lineTo(p);\n    return pen.close();\n  };\n  const finish = (name: string, n: number) => {\n    const raw = squares[name] ? fromSquares(name) : name === \"SIDE\" ? endPiece() : name === \"ARM FRONT\" ? armFront() : bottomPiece();\n    const isArm = name.startsWith(\"ARM\"), copies = isArm ? ends : name === \"SIDE\" ? 2 - ends : 1;\n    // Drawn for the right-hand end of the sofa; turned over if the piece is only used at the other end\n    const flip = !!squares[name]?.flip !== (isArm ? !right : name === \"SIDE\" ? !!right : name === \"BOTTOM\" && !raw.fold);\n    const scale = 1 + (name === \"BOTTOM\" ? 0 : puffAllowance / 100), o = mix(raw.title[0], raw.title[1]);\n    const place = (p: P) => [(p[0] - o[0]) * scale * (flip ? -1 : 1), (p[1] - o[1]) * scale];\n    const rim = (flip ? raw.rim.slice().reverse() : raw.rim).map((e) => ({ ...e, p: place(e.p) }));\n    const cut = rim.map(({ p }, k) => {\n      const u = unit(rim[(k + rim.length - 1) % rim.length].p, p), v = unit(p, rim[(k + 1) % rim.length].p);\n      const by = S / (1 + u[0] * v[0] + u[1] * v[1]), q = [p[0] + (u[1] + v[1]) * by, p[1] - (u[0] + v[0]) * by];\n      return raw.fold && k % (rim.length - 1) === 0 ? [p[0], q[1]] : q;\n    });\n    const [x, y] = [0, 1].map((k) => cut.map((p) => p[k])), box = [Math.min(...x), Math.min(...y), Math.max(...x), Math.max(...y)];\n    return {\n      name, no: n + 1, of: names.length, copies, fold: raw.fold, seam: S, box, rim: rim.map(({ out, row, ...e }: any, k) => ({ ...e, cut: cut[k] })),\n      quilting: raw.quilting.map((s: P[]) => s.map(place)), ties: raw.ties.map(place), grain: raw.grain.map(place), level: place(raw.level), title: raw.title.map(place),\n      notes: raw.notes.map(([words, a, b]) => (flip ? [words, place(b), place(a)] : [words, place(a), place(b)])),\n    };\n  };\n  const pieces = names.map(finish);\n\n  // ---- Lay them on the fabric, all the same way up so the pile matches. If any is wider than\n  // the goods, they all lie sideways. Each piece goes where it adds the least length.\n  const usable = 1350, gap = 10, sideways = pieces.some(({ name, box: b }) => name !== \"BOTTOM\" && b[2] - b[0] > usable);\n  if (sideways) for (const p of pieces) { // the grain arrow lies along the sofa, inside the piece\n    const [x, y] = p.level, pts: P[] = p.rim.map((e) => e.p);\n    const room = pts.map((a, n) => [a, pts[(n + 1) % pts.length]]).filter(([a, b]) => (a[1] - y) * (b[1] - y) < 0).map(([a, b]) => Math.abs(plumb(a, b, y)[0] - x));\n    const long = Math.min(450, Math.min(...room) - 20);\n    p.grain = [[x - long, y], [x + long, y], [x, y]];\n  }\n  const rows: { along: number; used: number; lanes: any[] }[] = [];\n  pieces.slice(0, -1).flatMap((p, order) => Array.from({ length: p.copies }, (_, k) => {\n    const [w, h] = [p.box[2] - p.box[0], p.box[3] - p.box[1]];\n    return { name: p.name, over: k > 0, order, along: sideways ? w : h, across: sideways ? h : w };\n  })).sort((a, b) => b.across - a.across).forEach((p) => {\n    let best = p.along + gap, put = () => { rows.push({ along: p.along, used: p.across, lanes: [{ ...p, at: 0, items: [{ ...p, at: 0 }] }] }); };\n    for (const row of rows) {\n      for (const lane of row.lanes) {\n        const to = lane.along + gap + p.along, more = Math.max(0, to - row.along);\n        if (lane.across < p.across || more >= best) continue;\n        best = more;\n        put = () => { lane.items.push({ ...p, at: lane.along + gap }); lane.along = to; row.along = Math.max(row.along, to); };\n      }\n      const more = Math.max(0, p.along - row.along);\n      if (row.used + gap + p.across > usable || more >= best) continue;\n      best = more;\n      put = () => { row.lanes.push({ ...p, at: row.used + gap, items: [{ ...p, at: 0 }] }); row.used += gap + p.across; row.along = Math.max(row.along, p.along); };\n    }\n    put();\n  });\n  let length = -gap;\n  const items = rows.sort((a, b) => a.lanes[0].order - b.lanes[0].order).flatMap((row) => {\n    const start = length + gap;\n    length = start + row.along;\n    return row.lanes.flatMap((lane) => lane.items.map((p: any) => ({ name: p.name, over: p.over, at: [start + p.at + p.along / 2, lane.at + p.across / 2] })));\n  });\n\n  // ---- Spread them out: the long strip in the order it is sewn, then the rest\n  const sheets: Assembly[] = [];\n  let across = 0;\n  for (const column of [pieces.slice(0, 4), pieces.slice(4)]) {\n    const wide = Math.max(...column.map(({ box: b }) => b[2] - b[0]));\n    let up = 0;\n    for (const piece of column) {\n      const b = piece.box, move = [across + wide / 2 - (b[0] + b[2]) / 2, up - b[1]];\n      const geometry = poly(piece.rim.map((e) => e.cut)).translate(move[0], move[1]);\n      sheets.push(new Assembly({ geometry, color: \"#EBDDBE\", tags: [\"paper\", piece.name], metadata: { piece: { ...piece, move } } }));\n      up += b[3] - b[1] + 60;\n    }\n    across += wide + 60;\n  }\n  return new Assembly({ geometry: sheets, metadata: { fabric: { length, sideways, items }, sofa: { seats: ridges.length + 1, left, right } } }).skipDisjointPostprocess();\n}\n",
+              "compiledCode": "\"use strict\";\n/**\n * The pieces of the cover laid out flat. They are measured from the seams of\n * the 3D cover, so they follow the size of the sofa and edges that are sewn\n * together match. Also works out how the pieces lie on the fabric.\n */\nfunction run(cover, // the quilted panel, which carries its seams as points\npuffAllowance = 7, // extra fabric the squares take up as they puff out, %\nseamAllowance = 12) {\n    const far = (a, b) => Math.hypot(...a.map((v, n) => v - b[n]));\n    const mix = (a, b, t = 0.5) => a.map((v, n) => v + (b[n] - v) * t);\n    const unit = (a, b) => [(b[0] - a[0]) / far(a, b), (b[1] - a[1]) / far(a, b)];\n    const end = (s) => s[s.length - 1];\n    const lengthOf = (s) => s.slice(1).reduce((sum, p, n) => sum + far(p, s[n]), 0);\n    const { strip, arm, corner, half, ridges, left, right } = cover.metadata.pattern;\n    const at = (s, r) => (r ? end(s[r - 1]) : s[0][0]); // where a column seam meets cross seam r\n    // Notches are numbered in sewing order. Ends of the long strip: against a side, or around the corner\n    // of a raised arm. Then the other end of the arm, against its front.\n    const low = { no: { 1: 4, 3: 5, 4: 6, 6: 7, 7: 8, 9: 9, 10: 10, 11: 11 }, dot: { 2: \"A\", 5: \"B\", 8: \"C\" } };\n    const turn = { no: { 3: 16, 4: 17, 6: 18, 7: 19, half: 20, 9: 21, 10: 22, 11: 23, 1: 24 }, dot: { 2: \"D\", 5: \"E\", 8: \"F\" } };\n    const tip = { no: { 6: 25, 7: 26, 9: 27, 10: 28, 11: 29 }, dot: { 5: \"D\", 8: \"G\" } };\n    const onSeat = [...new Set([1, strip.length - 2, ...ridges.flatMap((i) => [i - 1, i + 1])])];\n    const inner = (lines) => lines.slice(1, -1).map((_, i) => i + 1);\n    // Pieces made of squares. Rows: the cross seams from the bottom edge to the top. Numbers: the notches there.\n    const squares = {\n        FRONT: { lines: strip, rows: [0, 1, 2], numbers: [12, 1], joins: [\"JOIN TO BOTTOM\", \"JOIN TO SEAT\"], arm: \"FRONT\" },\n        SEAT: { lines: strip, rows: [2, 3, 4, 5], numbers: [1, 2], joins: [\"JOIN TO FRONT\", \"JOIN TO BACK\"], arm: \"INSIDE\", ties: [[3, onSeat], [4, onSeat]] },\n        BACK: { lines: strip, rows: [5, 6, 7, 8], numbers: [2, 3], joins: [\"JOIN TO SEAT\", \"JOIN TO REAR\"], arm: \"INSIDE\", ties: [[6, inner(strip)]] },\n        REAR: { lines: strip, rows: [12, 11, 10, 9, 8], numbers: [13, 3], joins: [\"ZIP TO BOTTOM\", \"JOIN TO BACK\"], arm: \"OUTSIDE\", flip: true },\n        \"ARM INSIDE\": { lines: arm, rows: [5, 6, 7, 8], numbers: [(i) => turn.no[i === 1 ? 3 : 4], 15], joins: [\"JOIN TO SEAT\", \"JOIN TO ARM OUTSIDE\"], next: \"BACK\", ties: [[6, inner(arm)]], flip: true },\n        \"ARM OUTSIDE\": { lines: arm, rows: [12, 11, 10, 9, 8], numbers: [30, 15], joins: [\"ZIP TO BOTTOM\", \"JOIN TO ARM INSIDE\"], next: \"REAR\" },\n    };\n    const fromSquares = (name) => {\n        const { lines, rows, numbers, joins, next, ties = [] } = squares[name];\n        const cols = lines.length - 1, top = rows.length - 1, m = Math.floor((cols - 1) / 2);\n        const span = (i, r) => lines[i][Math.min(rows[r], rows[r + 1])];\n        const flat = lines.map((s, i) => {\n            let y = 0;\n            return rows.map((_, r) => [s[0][0][0], r ? (y += lengthOf(span(i, r - 1))) : 0]);\n        });\n        // Shift the corners until every square has the sides and diagonals it has in 3D\n        const links = [];\n        for (let i = 0; i <= cols; i++)\n            for (let r = 0; r <= top; r++) {\n                const c = (di, dr) => at(lines[i + di], rows[r + dr]);\n                if (r < top)\n                    links.push({ a: flat[i][r], b: flat[i][r + 1], len: lengthOf(span(i, r)), edge: i % cols === 0 });\n                if (i < cols)\n                    links.push({ a: flat[i][r], b: flat[i + 1][r], len: far(c(0, 0), c(1, 0)), edge: r % top === 0 });\n                if (r === top || i === cols)\n                    continue;\n                const bend = (lengthOf(span(i, r)) + lengthOf(span(i + 1, r))) / (far(c(0, 0), c(0, 1)) + far(c(1, 0), c(1, 1)));\n                for (const [s, t] of [[0, 1], [1, 0]]) {\n                    const p = c(s, 0), q = c(t, 1);\n                    links.push({ a: flat[i + s][r], b: flat[i + t][r + 1], len: Math.hypot(p[0] - q[0], bend * Math.hypot(p[1] - q[1], p[2] - q[2])), edge: false });\n                }\n            }\n        const rounds = 8000;\n        for (let n = 0; n < rounds; n++) {\n            const soft = 0.15 * (1 - n / rounds); // the edges end exact, so pieces that are sewn together match\n            for (const { a, b, len, edge } of links) {\n                const d = far(a, b), f = ((d - len) / d) * (edge ? 0.5 : soft);\n                const dx = (b[0] - a[0]) * f, dy = (b[1] - a[1]) * f;\n                a[0] += dx;\n                a[1] += dy;\n                b[0] -= dx;\n                b[1] -= dy;\n            }\n            if (lines === arm || left !== right)\n                continue;\n            for (let i = 0; i <= cols / 2; i++)\n                for (let r = 0; r <= top; r++) {\n                    const p = flat[i][r], q = flat[cols - i][r], x = (q[0] - p[0]) / 2, y = (p[1] + q[1]) / 2;\n                    p[0] = -x;\n                    p[1] = y;\n                    q[0] = x;\n                    q[1] = y;\n                }\n        }\n        // Turn it so the piece lies level\n        const k0 = rows[0] ? top : 0, [ux, uy] = unit(flat[0][k0], flat[cols][k0]);\n        for (const p of flat.flat())\n            [p[0], p[1]] = [p[0] * ux + p[1] * uy, p[1] * ux - p[0] * uy];\n        /** One end of the piece, bottom to top. Where an arm turns the corner, the backrest runs on to the mitre. */\n        const side = (right_) => {\n            const seam = flat[right_ ? cols : 0], turns = next ? right_ : !!(right_ ? right : left);\n            const { no, dot } = turns ? turn : next ? tip : low;\n            const path = [], above = [], below = [], quilt = [];\n            if (!turns || rows[0] < 5) {\n                seam.forEach((p, r) => path.push({ p, out: 0, row: r, notch: no[rows[r]], dot: dot[rows[r]] }));\n                return { path, above, below, quilt };\n            }\n            const [x, y] = unit(seam[0], end(seam)), sign = right_ ? 1 : -1, start = end(arm)[0][0][0];\n            const put = (out, up) => [seam[0][0] + x * up + sign * y * out, seam[0][1] + y * up - sign * x * out];\n            let up = 0;\n            rows.forEach((row, r) => {\n                path.push({ p: put(at(corner, row)[0] - start, up), out: at(corner, row)[0] - start, row: r, notch: no[row], dot: dot[row] });\n                if (r === top)\n                    return;\n                const k = Math.min(row, rows[r + 1]), line = end(arm)[k];\n                corner[k].slice(1, -1).forEach((p, n) => path.push({ p: put(p[0] - start, up + lengthOf(line.slice(0, n + 2))), out: p[0] - start }));\n                up += lengthOf(line);\n            });\n            // The column seam halfway around the corner starts at the bottom edge, or on the mitre\n            const mid = half - start, k = path.findIndex((e) => e.out >= mid);\n            const foot = k ? mix(path[k - 1].p, path[k].p, (mid - path[k - 1].out) / (path[k].out - path[k - 1].out)) : put(mid, 0);\n            if (k)\n                path.splice(k, 0, { p: foot, out: mid, notch: no.half });\n            else\n                below.push(seam[0], foot);\n            above.push(end(seam), put(mid, up));\n            quilt.push(seam, [foot, put(mid, up)]);\n            return { path, above, below, quilt };\n        };\n        const [L, R] = [side(false), side(true)], on = (s, r) => s.path.find((e) => e.row === r).p;\n        const edge = (no) => (p, n) => ({ p, notch: typeof no === \"number\" ? no : no(n + 1), times: no < 4 ? no : 1 });\n        const [bottom, upper] = [0, top].map((r) => [\n            ...(r ? L.above : L.below).slice().reverse(), ...flat.slice(1, -1).map((s) => s[r]), ...(r ? R.above : R.below),\n        ].map(edge(numbers[r ? 1 : 0])));\n        const tall = rows.slice(1).map((_, r) => flat[m][r + 1][1] - flat[m][r][1]), t = tall.indexOf(Math.max(...tall));\n        const beside = (s) => (s.quilt.length ? [0, 1] : [t, t + 1]).map((r) => on(s, r)); // where the words go\n        const sideWords = (right_) => \"JOIN TO \" + (next ? (right_ ? next : \"ARM FRONT\") : (right_ ? right : left) ? \"ARM \" + squares[name].arm : \"SIDE\");\n        const c = (i, r) => flat[i][r], g = Math.min(m + 1, cols - 1);\n        return {\n            rim: [...R.path, ...upper.reverse(), ...L.path.slice().reverse(), ...bottom],\n            quilting: [\n                ...rows.slice(1, -1).map((_, r) => [...(L.quilt.length ? [on(L, r + 1)] : []), ...flat.map((s) => s[r + 1]), ...(R.quilt.length ? [on(R, r + 1)] : [])]),\n                ...flat.slice(1, -1), ...L.quilt, ...R.quilt,\n            ],\n            ties: ties.flatMap(([row, at]) => at.map((i) => flat[i][rows.indexOf(row)])),\n            notes: [\n                [joins[0], c(m, 0), c(m + 1, 0)], [joins[1], c(m + 1, top), c(m, top)],\n                [sideWords(true), ...beside(R)], [sideWords(false), ...beside(L).reverse()],\n                ...(name === \"SEAT\" ? ridges.map((i) => [\"RAISED SEPARATOR\", c(i, 2), c(i, 3)]) : []),\n            ],\n            title: [mix(c(m, t), c(m + 1, t)), mix(c(m, t + 1), c(m + 1, t + 1)), mix(c(m, t), c(m, t + 1)), mix(c(m + 1, t), c(m + 1, t + 1))],\n            grain: [mix(c(g, 0), c(g + 1, 0)), mix(c(g, top), c(g + 1, top)), mix(mix(c(g, t), c(g + 1, t)), mix(c(g, t + 1), c(g + 1, t + 1)))],\n            level: mix(mix(c(m, t ? 0 : 1), c(m + 1, t ? 0 : 1)), mix(c(m, t ? 1 : 2), c(m + 1, t ? 1 : 2))),\n            fold: false,\n        };\n    };\n    // ---- The end pieces, seen from the side: how far back and how high each corner is\n    const profile = (s) => {\n        const c = Array.from({ length: 13 }, (_, r) => at(s, r).slice(1)), roll = s[7].map((p) => p.slice(1));\n        const rear = (c[7][0] + c[9][0]) / 2, n = roll.findIndex((p) => p[0] > rear); // the last upright line\n        return { c, roll, rear, n };\n    };\n    const level = (a, b, y) => [y, a[1] + ((y - a[0]) * (b[1] - a[1])) / (b[0] - a[0])];\n    const plumb = (a, b, z) => [a[0] + ((z - a[1]) * (b[0] - a[0])) / (b[1] - a[1]), z];\n    const endPiece = () => {\n        const { c, roll, rear, n } = profile(right ? strip[0] : end(strip)), uprights = [c[3][0], c[4][0], c[5][0], rear];\n        const floor = uprights.map((y) => level(c[1], c[11], y)), face = plumb(c[6], c[7], c[9][1]);\n        const seat = level(c[5], c[10], rear), high = level(face, c[9], rear);\n        const edge = (r) => ({ p: c[r], notch: low.no[r], dot: low.dot[r] }), g = (c[5][0] + rear) / 2;\n        return {\n            rim: [\n                edge(0), ...uprights.map((y) => ({ p: [y, 0], notch: 14 })), ...[12, 11, 10, 9, 8].map(edge),\n                ...roll.slice(1, -1).reverse().map((p) => ({ p })), ...[7, 6, 5, 4, 3, 2, 1].map(edge),\n            ],\n            quilting: [\n                [c[1], ...floor, c[11]], [c[5], seat, c[10]], [face, high, c[9]],\n                ...[3, 4, 5].map((r, k) => [c[r], floor[k], [c[r][0], 0]]), [level(roll[n - 1], roll[n], rear), high, seat, floor[3], [rear, 0]],\n            ],\n            ties: [],\n            notes: [\n                [\"JOIN TO FRONT\", c[1], c[0]], [\"JOIN TO SEAT\", c[4], c[3]], [\"JOIN TO BACK\", roll[23], roll[n]],\n                [\"JOIN TO REAR\", c[11], c[10]], [\"ZIP TO BOTTOM\", [c[3][0], 0], [c[4][0], 0]],\n            ],\n            title: [[(c[4][0] + c[5][0]) / 2, 0], floor[1].map((v, k) => (k ? v : (c[4][0] + c[5][0]) / 2)), mix(c[4], [c[4][0], 0]), mix(c[5], [c[5][0], 0])],\n            grain: [[g, 0], [g, c[8][1]], [g, (floor[2][1] + c[5][1]) / 2]],\n            level: [(c[0][0] + c[12][0]) / 2, (floor[2][1] + c[5][1]) / 2],\n            fold: false,\n        };\n    };\n    const armFront = () => {\n        const { c, roll, rear, n } = profile(arm[0]), foot = [c[5][0], 0], knee = [c[5][0], at(strip[0], 1)[2]];\n        const edge = (r) => ({ p: c[r], notch: tip.no[r], dot: tip.dot[r] }), g = (c[5][0] + rear) / 2;\n        const lines = [[knee, c[11]], [plumb(c[5], c[6], c[10][1]), c[10]], [plumb(c[6], c[7], c[9][1]), c[9]]];\n        return {\n            rim: [\n                { p: foot }, { p: [rear, 0], notch: 12 }, ...[12, 11, 10, 9, 8].map(edge),\n                ...roll.slice(1, -1).reverse().map((p) => ({ p })), ...[7, 6, 5].map(edge), { p: knee, notch: turn.no[1] },\n            ],\n            quilting: [...lines.map(([a, b]) => [a, level(a, b, rear), b]), [level(roll[n - 1], roll[n], rear), [rear, 0]]],\n            ties: [],\n            notes: [\n                [\"JOIN TO BOTTOM\", [rear, 0], c[12]], [\"JOIN TO FRONT\", knee, foot], [\"JOIN TO ARM INSIDE\", roll[23], roll[n]], [\"JOIN TO ARM OUTSIDE\", c[11], c[10]],\n            ],\n            title: [[(c[5][0] + c[12][0]) / 2, 0], [(c[5][0] + c[12][0]) / 2, knee[1]], mix(foot, knee), mix(c[12], c[11])],\n            grain: [[g, 0], [g, c[8][1]], [g, (c[10][1] + c[9][1]) / 2]],\n            level: [(c[5][0] + c[12][0]) / 2, (c[10][1] + c[9][1]) / 2],\n            fold: false,\n        };\n    };\n    /** A plain rectangle, or half of one to cut on the fold if both ends of the sofa are the same. */\n    const bottomPiece = () => {\n        const fold = left === right, w = at(corner, 12)[0], [y0, y1] = [0, 12].map((r) => at(strip[0], r)[1]), start = end(arm)[0][0][0];\n        const shift = y1 - w; // from across the arm to along the sofa\n        const halfRim = (sign) => {\n            const armed = sign > 0 ? right : left, x = strip.map((s) => s[0][0][0] * sign).filter((v) => v > 1 && v < w - 1).sort((a, b) => a - b);\n            const p = (v, y) => [v * sign, y], { c, rear } = profile(sign > 0 ? end(strip) : strip[0]);\n            const front = armed ? [...x, profile(arm[0]).rear - shift] : x, back = armed ? [...x, half] : x;\n            const along = armed ? [...arm.slice(1).map((s) => s[0][0][0] + shift), half + shift] : [c[3][0], c[4][0], c[5][0], rear];\n            return [\n                ...front.map((v) => ({ p: p(v, y0), notch: 12 })), { p: p(w, y0) },\n                ...along.map((y) => ({ p: p(w, y), notch: armed ? 30 : 14 })), { p: p(w, y1) },\n                ...back.reverse().map((v) => ({ p: p(v, y1), notch: 13 })),\n            ];\n        };\n        const middle = strip.some((s) => Math.abs(s[0][0][0]) < 1), near = strip.map((s) => s[0][0][0]).filter((v) => v > (fold ? -1 : -1e9) && v < w);\n        const [a, b] = fold ? [Math.max(0, near[0]), near[1] ?? w] : [near[near.length >> 1], near[(near.length >> 1) + 1]];\n        const sideWords = (armed) => (armed ? \"ZIP TO ARM OUTSIDE\" : \"ZIP TO SIDE\"), y = [0.4, 0.6].map((t) => y0 + (y1 - y0) * t);\n        const heart = fold ? w * 0.45 : 0, wide = fold ? 0.33 : Math.min(0.5, 220 / w), g = fold ? w * 0.82 : w * 0.6;\n        return {\n            rim: fold ? [{ p: [0, y0] }, ...halfRim(1), { p: [0, y1] }]\n                : [...(middle ? [{ p: [0, y0], notch: 12 }] : []), ...halfRim(1), ...(middle ? [{ p: [0, y1], notch: 13 }] : []), ...halfRim(-1).reverse()],\n            quilting: [], ties: [],\n            notes: [\n                [\"JOIN TO FRONT\", [a, y0], [b, y0]], [\"ZIP TO REAR\", [b, y1], [a, y1]], [sideWords(right), [w, y[0]], [w, y[1]]],\n                ...(right ? [[\"JOIN TO ARM FRONT\", [start, y0], [w, y0]]] : []),\n                ...(fold ? [] : [[sideWords(left), [-w, y[1]], [-w, y[0]]], ...(left ? [[\"JOIN TO ARM FRONT\", [-w, y0], [-start, y0]]] : [])]),\n            ],\n            title: [[heart, y0], [heart, y1], [heart - w * wide, (y0 + y1) / 2], [heart + w * wide, (y0 + y1) / 2]],\n            grain: [[g, y0], [g, y1], [g, (y0 + y1) / 2]],\n            level: [heart, y0 + (y1 - y0) * 0.28],\n            fold,\n        };\n    };\n    // ---- Put every piece the way it is seen from outside, and add the seam allowance\n    const ends = left + right, S = seamAllowance;\n    const names = [\"FRONT\", \"SEAT\", \"BACK\", \"REAR\", ...(ends < 2 ? [\"SIDE\"] : []), ...(ends ? [\"ARM INSIDE\", \"ARM OUTSIDE\", \"ARM FRONT\"] : []), \"BOTTOM\"];\n    const poly = (pts) => {\n        let pen = replicad.draw(pts[0]);\n        for (const p of pts.slice(1))\n            pen = pen.lineTo(p);\n        return pen.close();\n    };\n    const finish = (name, n) => {\n        const raw = squares[name] ? fromSquares(name) : name === \"SIDE\" ? endPiece() : name === \"ARM FRONT\" ? armFront() : bottomPiece();\n        const isArm = name.startsWith(\"ARM\"), copies = isArm ? ends : name === \"SIDE\" ? 2 - ends : 1;\n        // Drawn for the right-hand end of the sofa; turned over if the piece is only used at the other end\n        const flip = !!squares[name]?.flip !== (isArm ? !right : name === \"SIDE\" ? !!right : name === \"BOTTOM\" && !raw.fold);\n        const scale = 1 + (name === \"BOTTOM\" ? 0 : puffAllowance / 100), o = mix(raw.title[0], raw.title[1]);\n        const place = (p) => [(p[0] - o[0]) * scale * (flip ? -1 : 1), (p[1] - o[1]) * scale];\n        const rim = (flip ? raw.rim.slice().reverse() : raw.rim).map((e) => ({ ...e, p: place(e.p) }));\n        const cut = rim.map(({ p }, k) => {\n            const u = unit(rim[(k + rim.length - 1) % rim.length].p, p), v = unit(p, rim[(k + 1) % rim.length].p);\n            const by = S / (1 + u[0] * v[0] + u[1] * v[1]), q = [p[0] + (u[1] + v[1]) * by, p[1] - (u[0] + v[0]) * by];\n            return raw.fold && k % (rim.length - 1) === 0 ? [p[0], q[1]] : q;\n        });\n        const [x, y] = [0, 1].map((k) => cut.map((p) => p[k])), box = [Math.min(...x), Math.min(...y), Math.max(...x), Math.max(...y)];\n        return {\n            name, no: n + 1, of: names.length, copies, fold: raw.fold, seam: S, box, rim: rim.map(({ out, row, ...e }, k) => ({ ...e, cut: cut[k] })),\n            quilting: raw.quilting.map((s) => s.map(place)), ties: raw.ties.map(place), grain: raw.grain.map(place), level: place(raw.level), title: raw.title.map(place),\n            notes: raw.notes.map(([words, a, b]) => (flip ? [words, place(b), place(a)] : [words, place(a), place(b)])),\n        };\n    };\n    const pieces = names.map(finish);\n    // ---- Lay them on the fabric, all the same way up so the pile matches. If any is wider than\n    // the goods, they all lie sideways. Each piece goes where it adds the least length.\n    const usable = 1350, gap = 10, sideways = pieces.some(({ name, box: b }) => name !== \"BOTTOM\" && b[2] - b[0] > usable);\n    if (sideways)\n        for (const p of pieces) { // the grain arrow lies along the sofa, inside the piece\n            const [x, y] = p.level, pts = p.rim.map((e) => e.p);\n            const room = pts.map((a, n) => [a, pts[(n + 1) % pts.length]]).filter(([a, b]) => (a[1] - y) * (b[1] - y) < 0).map(([a, b]) => Math.abs(plumb(a, b, y)[0] - x));\n            const long = Math.min(450, Math.min(...room) - 20);\n            p.grain = [[x - long, y], [x + long, y], [x, y]];\n        }\n    const rows = [];\n    pieces.slice(0, -1).flatMap((p, order) => Array.from({ length: p.copies }, (_, k) => {\n        const [w, h] = [p.box[2] - p.box[0], p.box[3] - p.box[1]];\n        return { name: p.name, over: k > 0, order, along: sideways ? w : h, across: sideways ? h : w };\n    })).sort((a, b) => b.across - a.across).forEach((p) => {\n        let best = p.along + gap, put = () => { rows.push({ along: p.along, used: p.across, lanes: [{ ...p, at: 0, items: [{ ...p, at: 0 }] }] }); };\n        for (const row of rows) {\n            for (const lane of row.lanes) {\n                const to = lane.along + gap + p.along, more = Math.max(0, to - row.along);\n                if (lane.across < p.across || more >= best)\n                    continue;\n                best = more;\n                put = () => { lane.items.push({ ...p, at: lane.along + gap }); lane.along = to; row.along = Math.max(row.along, to); };\n            }\n            const more = Math.max(0, p.along - row.along);\n            if (row.used + gap + p.across > usable || more >= best)\n                continue;\n            best = more;\n            put = () => { row.lanes.push({ ...p, at: row.used + gap, items: [{ ...p, at: 0 }] }); row.used += gap + p.across; row.along = Math.max(row.along, p.along); };\n        }\n        put();\n    });\n    let length = -gap;\n    const items = rows.sort((a, b) => a.lanes[0].order - b.lanes[0].order).flatMap((row) => {\n        const start = length + gap;\n        length = start + row.along;\n        return row.lanes.flatMap((lane) => lane.items.map((p) => ({ name: p.name, over: p.over, at: [start + p.at + p.along / 2, lane.at + p.across / 2] })));\n    });\n    // ---- Spread them out: the long strip in the order it is sewn, then the rest\n    const sheets = [];\n    let across = 0;\n    for (const column of [pieces.slice(0, 4), pieces.slice(4)]) {\n        const wide = Math.max(...column.map(({ box: b }) => b[2] - b[0]));\n        let up = 0;\n        for (const piece of column) {\n            const b = piece.box, move = [across + wide / 2 - (b[0] + b[2]) / 2, up - b[1]];\n            const geometry = poly(piece.rim.map((e) => e.cut)).translate(move[0], move[1]);\n            sheets.push(new Assembly({ geometry, color: \"#EBDDBE\", tags: [\"paper\", piece.name], metadata: { piece: { ...piece, move } } }));\n            up += b[3] - b[1] + 60;\n        }\n        across += wide + 60;\n    }\n    return new Assembly({ geometry: sheets, metadata: { fabric: { length, sideways, items }, sofa: { seats: ridges.length + 1, left, right } } }).skipDisjointPostprocess();\n}\n"
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "cover",
+              "ap1ID": "id-17179",
+              "ap2ID": "id-17182"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-17182",
+              "ap2ID": "id-17177"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.55,
+          "y": 0.6,
+          "uniqueID": "id-17191",
+          "name": "Cover Materials",
+          "ioValues": [
+            {
+              "name": "Main_Panel",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Flat_Pieces",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-17193",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0253,
+              "y": 0.1534,
+              "uniqueID": "id-17195",
+              "name": "Main_Panel",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0253,
+              "y": 0.2454,
+              "uniqueID": "id-17198",
+              "name": "Flat_Pieces",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Code",
+              "x": 0.22,
+              "y": 0.65,
+              "uniqueID": "id-17201",
+              "ioValues": [
+                {
+                  "name": "pieces",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "interpreterVersion": 1,
+              "code": "// Fabric to buy: the length of the cutting layout, rounded up to a whole yard.\nfunction run(pieces: Assembly): number {\n  return Math.ceil((pieces as any).metadata.fabric.length / 914.4);\n}\n",
+              "compiledCode": "\"use strict\";\n// Fabric to buy: the length of the cutting layout, rounded up to a whole yard.\nfunction run(pieces) {\n    return Math.ceil(pieces.metadata.fabric.length / 914.4);\n}\n"
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.4,
+              "y": 0.4,
+              "uniqueID": "id-17214",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Cover fabric: soft upholstery velvet with no stiff backing, 300 to 400 g/m², 137 cm (54 in) wide, per yard",
+                  "currentEquation": "Cover fabric: soft upholstery velvet with no stiff backing, 300 to 400 g/m², 137 cm (54 in) wide, per yard"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 15
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 0
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": ""
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Cover fabric: soft upholstery velvet with no stiff backing, 300 to 400 g/m², 137 cm (54 in) wide, per yard",
+                "numberNeeded": 15,
+                "costUSD": 0,
+                "source": ""
+              }
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.58,
+              "y": 0.4,
+              "uniqueID": "id-17221",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Wadding: polyester batting, 480 g/m² (14 oz/yd²), about 40 mm (1.5 in) thick, 137 cm (54 in) wide, per yard",
+                  "currentEquation": "Wadding: polyester batting, 480 g/m² (14 oz/yd²), about 40 mm (1.5 in) thick, 137 cm (54 in) wide, per yard"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 15
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 0
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": ""
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Wadding: polyester batting, 480 g/m² (14 oz/yd²), about 40 mm (1.5 in) thick, 137 cm (54 in) wide, per yard",
+                "numberNeeded": 15,
+                "costUSD": 0,
+                "source": ""
+              }
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.76,
+              "y": 0.4,
+              "uniqueID": "id-17228",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard",
+                  "currentEquation": "Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 15
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 0
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": ""
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard",
+                "numberNeeded": 15,
+                "costUSD": 0,
+                "source": ""
+              }
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-17195",
+              "ap2ID": "id-17214"
+            },
+            {
+              "ap2Name": "pieces",
+              "ap1ID": "id-17198",
+              "ap2ID": "id-17201"
+            },
+            {
+              "ap2Name": "Number Needed",
+              "ap1ID": "id-17201",
+              "ap2ID": "id-17214"
+            },
+            {
+              "ap2Name": "Number Needed",
+              "ap1ID": "id-17201",
+              "ap2ID": "id-17221"
+            },
+            {
+              "ap2Name": "Number Needed",
+              "ap1ID": "id-17201",
+              "ap2ID": "id-17228"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-17214",
+              "ap2ID": "id-17221"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-17221",
+              "ap2ID": "id-17228"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-17228",
+              "ap2ID": "id-17193"
+            }
+          ],
+          "fileTypeVersion": 1
         }
       ],
       "allConnectors": [
         {
-          "ap2Name": "Shape 1",
+          "ap2Name": "Main_Panel",
           "ap1ID": "id-13476",
-          "ap2ID": "id-13623"
+          "ap2ID": "id-14139"
         },
         {
           "ap2Name": "Main_Panel",
           "ap1ID": "id-13476",
-          "ap2ID": "id-14139"
+          "ap2ID": "id-17175"
+        },
+        {
+          "ap2Name": "Main_Panel",
+          "ap1ID": "id-13476",
+          "ap2ID": "id-17191"
         },
         {
           "ap2Name": "Width",
@@ -2054,6 +2194,16 @@
           "ap2Name": "Shape3",
           "ap1ID": "id-16520",
           "ap2ID": "id-13623"
+        },
+        {
+          "ap2Name": "Flat_Pieces",
+          "ap1ID": "id-17175",
+          "ap2ID": "id-17191"
+        },
+        {
+          "ap2Name": "Shape 1",
+          "ap1ID": "id-17191",
+          "ap2ID": "id-13623"
         }
       ],
       "fileTypeVersion": 1
@@ -2112,7 +2262,7 @@
       "ioValues": [
         {
           "name": "Width",
-          "ioValue": 1020
+          "ioValue": 3060
         },
         {
           "name": "Depth",
@@ -2128,11 +2278,11 @@
         },
         {
           "name": "Columns",
-          "ioValue": 5
+          "ioValue": 15
         },
         {
           "name": "Column_Width",
-          "ioValue": 188
+          "ioValue": 193.42857142857142
         }
       ],
       "topLevel": false,
@@ -2203,7 +2353,7 @@
           "ioValues": [
             {
               "name": "Width",
-              "ioValue": 1020
+              "ioValue": 3060
             },
             {
               "name": "Depth",
@@ -2263,7 +2413,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 940,
+                  "ioValue": 2975,
                   "currentEquation": "Width - 80 - 5 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -2302,7 +2452,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0,
+                  "ioValue": -2.5,
                   "currentEquation": "2.5 * (Left_Arm - Right_Arm)"
                 },
                 {
@@ -2338,7 +2488,7 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 940,
+                  "ioValue": 992,
                   "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
@@ -2353,7 +2503,7 @@
                 },
                 {
                   "name": "Li",
-                  "ioValue": 37,
+                  "ioValue": 39,
                   "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
@@ -2382,12 +2532,12 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 940 × 910 × 196 mm (37 × 35.8 × 7.7 in)",
+                  "ioValue": "Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 992 × 910 × 196 mm (39 × 35.8 × 7.7 in)",
                   "currentEquation": "New Item"
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 1
+                  "ioValue": 3
                 },
                 {
                   "name": "Cost (USD)",
@@ -2400,8 +2550,8 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 940 × 910 × 196 mm (37 × 35.8 × 7.7 in)",
-                "numberNeeded": 1,
+                "BOMitemName": "Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 992 × 910 × 196 mm (39 × 35.8 × 7.7 in)",
+                "numberNeeded": 3,
                 "costUSD": 0,
                 "source": "https://foamorder.com/foam/upholstery-sheets"
               }
@@ -2463,7 +2613,7 @@
           "ioValues": [
             {
               "name": "Width",
-              "ioValue": 1020
+              "ioValue": 3060
             },
             {
               "name": "Depth",
@@ -2536,7 +2686,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 940,
+                  "ioValue": 2975,
                   "currentEquation": "Width - 80 - 5 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -2574,7 +2724,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0,
+                  "ioValue": -2.5,
                   "currentEquation": "2.5 * (Left_Arm - Right_Arm)"
                 },
                 {
@@ -2611,7 +2761,7 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 940,
+                  "ioValue": 992,
                   "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
@@ -2621,7 +2771,7 @@
                 },
                 {
                   "name": "Li",
-                  "ioValue": 37,
+                  "ioValue": 39,
                   "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
@@ -2645,12 +2795,12 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 940 × 480 × 190 mm (37 × 18.9 × 7.5 in)",
+                  "ioValue": "Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 992 × 480 × 190 mm (39 × 18.9 × 7.5 in)",
                   "currentEquation": "New Item"
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 1
+                  "ioValue": 3
                 },
                 {
                   "name": "Cost (USD)",
@@ -2663,8 +2813,8 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 940 × 480 × 190 mm (37 × 18.9 × 7.5 in)",
-                "numberNeeded": 1,
+                "BOMitemName": "Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 992 × 480 × 190 mm (39 × 18.9 × 7.5 in)",
+                "numberNeeded": 3,
                 "costUSD": 0,
                 "source": "https://foamorder.com/foam/upholstery-sheets"
               }
@@ -2726,7 +2876,7 @@
           "ioValues": [
             {
               "name": "Width",
-              "ioValue": 1020
+              "ioValue": 3060
             },
             {
               "name": "Depth",
@@ -2786,7 +2936,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 940,
+                  "ioValue": 2785,
                   "currentEquation": "Width - 80 - 195 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -2824,7 +2974,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0,
+                  "ioValue": -97.5,
                   "currentEquation": "97.5 * (Left_Arm - Right_Arm)"
                 },
                 {
@@ -2861,7 +3011,7 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 940,
+                  "ioValue": 928,
                   "currentEquation": "round((Width - 80 - 195 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
@@ -2871,7 +3021,7 @@
                 },
                 {
                   "name": "Li",
-                  "ioValue": 37,
+                  "ioValue": 36.5,
                   "currentEquation": "round((Width - 80 - 195 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
@@ -2903,16 +3053,16 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 940 × 720 × 70 mm (37 × 28.3 × 2.8 in)",
+                  "ioValue": "Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 928 × 720 × 70 mm (36.5 × 28.3 × 2.8 in)",
                   "currentEquation": "New Item"
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 1
+                  "ioValue": 3
                 },
                 {
                   "name": "Cost (USD)",
-                  "ioValue": 90.14
+                  "ioValue": 89.03
                 },
                 {
                   "name": "Source Link",
@@ -2921,9 +3071,9 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 940 × 720 × 70 mm (37 × 28.3 × 2.8 in)",
-                "numberNeeded": 1,
-                "costUSD": 90.14,
+                "BOMitemName": "Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 928 × 720 × 70 mm (36.5 × 28.3 × 2.8 in)",
+                "numberNeeded": 3,
+                "costUSD": 89.03,
                 "source": "https://perfectfit.com/products/high-resiliency-foam-sheets"
               }
             },
@@ -2989,7 +3139,7 @@
           "ioValues": [
             {
               "name": "Width",
-              "ioValue": 1020
+              "ioValue": 3060
             },
             {
               "name": "Depth",
@@ -3062,7 +3212,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 940,
+                  "ioValue": 2755,
                   "currentEquation": "Width - 80 - 225 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -3100,7 +3250,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0,
+                  "ioValue": -112.5,
                   "currentEquation": "112.5 * (Left_Arm - Right_Arm)"
                 },
                 {
@@ -3137,7 +3287,7 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 940,
+                  "ioValue": 918,
                   "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
@@ -3147,7 +3297,7 @@
                 },
                 {
                   "name": "Li",
-                  "ioValue": 37,
+                  "ioValue": 36.2,
                   "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
@@ -3171,12 +3321,12 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 940 × 380 × 30 mm (37 × 15 × 1.2 in)",
+                  "ioValue": "Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 918 × 380 × 30 mm (36.2 × 15 × 1.2 in)",
                   "currentEquation": "New Item"
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 1
+                  "ioValue": 3
                 },
                 {
                   "name": "Cost (USD)",
@@ -3189,8 +3339,8 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 940 × 380 × 30 mm (37 × 15 × 1.2 in)",
-                "numberNeeded": 1,
+                "BOMitemName": "Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 918 × 380 × 30 mm (36.2 × 15 × 1.2 in)",
+                "numberNeeded": 3,
                 "costUSD": 0,
                 "source": "https://www.foambymail.com/product/super-soft-foam.html"
               }
@@ -3280,6 +3430,10 @@
             {
               "name": "Shape8",
               "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape9",
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
         },
@@ -3292,7 +3446,7 @@
           "ioValues": [
             {
               "name": "Width",
-              "ioValue": 1020
+              "ioValue": 3060
             },
             {
               "name": "Depth",
@@ -3352,7 +3506,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 940,
+                  "ioValue": 2755,
                   "currentEquation": "Width - 80 - 225 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -3387,7 +3541,7 @@
               "ioValues": [
                 {
                   "name": "Rim_Width",
-                  "ioValue": 940,
+                  "ioValue": 2755,
                   "currentEquation": "Width - 80 - 225 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -3436,7 +3590,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 584,
+                      "ioValue": 2581.5714285714284,
                       "currentEquation": "Rim_Width + 20 - Column_Width * (2 - Left_Arm - Right_Arm)"
                     },
                     {
@@ -3458,7 +3612,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
+                      "ioValue": 96.71428571428571,
                       "currentEquation": "Column_Width / 2 * (Right_Arm - Left_Arm)"
                     },
                     {
@@ -3480,7 +3634,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 880,
+                      "ioValue": 2735,
                       "currentEquation": "Rim_Width - 60 + 40 * (Left_Arm + Right_Arm)"
                     },
                     {
@@ -3502,7 +3656,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0,
+                      "ioValue": 20,
                       "currentEquation": "20 * (Right_Arm - Left_Arm)"
                     },
                     {
@@ -3614,7 +3768,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0,
+                  "ioValue": -112.5,
                   "currentEquation": "112.5 * (Left_Arm - Right_Arm)"
                 },
                 {
@@ -3651,7 +3805,7 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 940,
+                  "ioValue": 918,
                   "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
@@ -3661,7 +3815,7 @@
                 },
                 {
                   "name": "Li",
-                  "ioValue": 37,
+                  "ioValue": 36.2,
                   "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
@@ -3693,16 +3847,16 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 940 × 675 × 75 mm (37 × 26.6 × 3 in)",
+                  "ioValue": "Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 918 × 675 × 75 mm (36.2 × 26.6 × 3 in)",
                   "currentEquation": "New Item"
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 1
+                  "ioValue": 3
                 },
                 {
                   "name": "Cost (USD)",
-                  "ioValue": 90.55
+                  "ioValue": 88.46
                 },
                 {
                   "name": "Source Link",
@@ -3711,9 +3865,9 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 940 × 675 × 75 mm (37 × 26.6 × 3 in)",
-                "numberNeeded": 1,
-                "costUSD": 90.55,
+                "BOMitemName": "Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 918 × 675 × 75 mm (36.2 × 26.6 × 3 in)",
+                "numberNeeded": 3,
+                "costUSD": 88.46,
                 "source": "https://perfectfit.com/products/high-resiliency-foam-sheets"
               }
             },
@@ -3837,7 +3991,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 356,
+                      "ioValue": 366.85714285714283,
                       "currentEquation": "2 * Column_Width - 20"
                     },
                     {
@@ -3968,7 +4122,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 470,
+                  "ioValue": -522.8571428571429,
                   "currentEquation": "Left_Arm * (272 - Column_Width) - (Width - 80) / 2 + Columns / Sections * Column_Width"
                 },
                 {
@@ -3992,7 +4146,7 @@
               "ioValues": [
                 {
                   "name": "Number",
-                  "ioValue": 1,
+                  "ioValue": 2,
                   "currentEquation": "max(Sections - 1, 1)"
                 },
                 {
@@ -4001,7 +4155,7 @@
                 },
                 {
                   "name": "distX",
-                  "ioValue": 940,
+                  "ioValue": 967.1428571428571,
                   "currentEquation": "Columns / Sections * Column_Width"
                 },
                 {
@@ -4164,11 +4318,11 @@
                     },
                     {
                       "name": "count",
-                      "ioValue": 1
+                      "ioValue": 2
                     },
                     {
                       "name": "distX",
-                      "ioValue": 940
+                      "ioValue": 967.1428571428571
                     },
                     {
                       "name": "distY",
@@ -4354,7 +4508,7 @@
                 },
                 {
                   "name": "W",
-                  "ioValue": 356,
+                  "ioValue": 367,
                   "currentEquation": "round(2 * Column_Width - 20)"
                 },
                 {
@@ -4364,7 +4518,7 @@
                 },
                 {
                   "name": "Wi",
-                  "ioValue": 14,
+                  "ioValue": 14.4,
                   "currentEquation": "round((2 * Column_Width - 20) / 25.4, 1)"
                 }
               ],
@@ -4399,16 +4553,16 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 356 × 60 mm (26.6 × 14 × 2.4 in)",
+                  "ioValue": "Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 367 × 60 mm (26.6 × 14.4 × 2.4 in)",
                   "currentEquation": "New Item"
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 1
+                  "ioValue": 2
                 },
                 {
                   "name": "Cost (USD)",
-                  "ioValue": 27.43
+                  "ioValue": 28.27
                 },
                 {
                   "name": "Source Link",
@@ -4417,9 +4571,9 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 356 × 60 mm (26.6 × 14 × 2.4 in)",
-                "numberNeeded": 1,
-                "costUSD": 27.43,
+                "BOMitemName": "Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 367 × 60 mm (26.6 × 14.4 × 2.4 in)",
+                "numberNeeded": 2,
+                "costUSD": 28.27,
                 "source": "https://perfectfit.com/products/high-resiliency-foam-sheets"
               }
             },
@@ -4435,7 +4589,7 @@
                 },
                 {
                   "name": "show",
-                  "ioValue": 0,
+                  "ioValue": 2,
                   "currentEquation": "Sections - 1"
                 }
               ],
@@ -4579,7 +4733,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 370,
+                      "ioValue": 1390,
                       "currentEquation": "Width / 2 - 140"
                     },
                     {
@@ -4776,7 +4930,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 260,
+                      "ioValue": 1280,
                       "currentEquation": "Width / 2 - 250"
                     },
                     {
@@ -5000,7 +5154,7 @@
                 },
                 {
                   "name": "rightArm",
-                  "ioValue": false,
+                  "ioValue": true,
                   "currentEquation": "Right_Arm"
                 },
                 {
@@ -5174,6 +5328,11 @@
           "ap2Name": "Shape5",
           "ap1ID": "id-16770",
           "ap2ID": "id-13829"
+        },
+        {
+          "ap2Name": "Shape8",
+          "ap1ID": "id-16905",
+          "ap2ID": "id-13829"
         }
       ],
       "fileTypeVersion": 1
@@ -5187,7 +5346,7 @@
       "ioValues": [
         {
           "name": "Width",
-          "ioValue": 1020
+          "ioValue": 3060
         },
         {
           "name": "Depth",
@@ -5203,15 +5362,15 @@
         },
         {
           "name": "Columns",
-          "ioValue": 5
+          "ioValue": 15
         },
         {
           "name": "Sections",
-          "ioValue": 1
+          "ioValue": 3
         },
         {
           "name": "Column_Width",
-          "ioValue": 188
+          "ioValue": 193.42857142857142
         },
         {
           "name": "Left_Arm",
@@ -5219,7 +5378,7 @@
         },
         {
           "name": "Right_Arm",
-          "ioValue": false
+          "ioValue": true
         }
       ],
       "topLevel": false,
@@ -5290,7 +5449,7 @@
           "ioValues": [
             {
               "name": "Length",
-              "ioValue": 900,
+              "ioValue": 2940,
               "currentEquation": "Width - 120"
             }
           ],
@@ -5341,7 +5500,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 900,
+                  "ioValue": 2940,
                   "currentEquation": "Length"
                 }
               ]
@@ -5382,7 +5541,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -450,
+                  "ioValue": -1470,
                   "currentEquation": "0 - Length / 2"
                 },
                 {
@@ -5421,12 +5580,12 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "12 mm hardwood dowel, cut to 900 mm (tufting rod)",
+                  "ioValue": "12 mm hardwood dowel, cut to 1033 mm (tufting rod)",
                   "currentEquation": "12 mm hardwood dowel, 1 m (tufting tie rod, cut to length)"
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 1
+                  "ioValue": 3
                 },
                 {
                   "name": "Cost (USD)",
@@ -5438,8 +5597,8 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "12 mm hardwood dowel, cut to 900 mm (tufting rod)",
-                "numberNeeded": 1,
+                "BOMitemName": "12 mm hardwood dowel, cut to 1033 mm (tufting rod)",
+                "numberNeeded": 3,
                 "costUSD": 0,
                 "source": ""
               }
@@ -5453,7 +5612,7 @@
               "ioValues": [
                 {
                   "name": "Cut",
-                  "ioValue": 900,
+                  "ioValue": 1033,
                   "currentEquation": "round((Width - 120 + 80 * (Sections - 1)) / Sections)"
                 }
               ],
@@ -5791,6 +5950,10 @@
             },
             {
               "name": "Shape3",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape4",
               "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
@@ -6330,7 +6493,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -282,
+                  "ioValue": -1296.5714285714287,
                   "currentEquation": "Column_Width + 272 * Left_Arm - (Width - 80) / 2"
                 },
                 {
@@ -6355,7 +6518,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 282,
+                  "ioValue": 1024.5714285714287,
                   "currentEquation": "(Width - 80) / 2 - 272 * Right_Arm - Column_Width"
                 },
                 {
@@ -6556,7 +6719,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 282,
+                      "ioValue": -716.2857142857143,
                       "currentEquation": "Left_Arm * (272 - Column_Width) - (Width - 80) / 2 + (Columns / Sections - 1) * Column_Width"
                     },
                     {
@@ -6581,7 +6744,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 658,
+                      "ioValue": -329.42857142857156,
                       "currentEquation": "Left_Arm * (272 - Column_Width) - (Width - 80) / 2 + (Columns / Sections + 1) * Column_Width"
                     },
                     {
@@ -6627,7 +6790,7 @@
                   "ioValues": [
                     {
                       "name": "Number",
-                      "ioValue": 1,
+                      "ioValue": 2,
                       "currentEquation": "max(Sections - 1, 1)"
                     },
                     {
@@ -6636,7 +6799,7 @@
                     },
                     {
                       "name": "distX",
-                      "ioValue": 940,
+                      "ioValue": 967.1428571428571,
                       "currentEquation": "Columns / Sections * Column_Width"
                     },
                     {
@@ -6799,11 +6962,11 @@
                         },
                         {
                           "name": "count",
-                          "ioValue": 1
+                          "ioValue": 2
                         },
                         {
                           "name": "distX",
-                          "ioValue": 940
+                          "ioValue": 967.1428571428571
                         },
                         {
                           "name": "distY",
@@ -6973,7 +7136,7 @@
                     },
                     {
                       "name": "show",
-                      "ioValue": 0,
+                      "ioValue": 2,
                       "currentEquation": "Sections - 1"
                     }
                   ],
@@ -7328,7 +7491,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -282,
+                  "ioValue": -1296.5714285714287,
                   "currentEquation": "Column_Width + 272 * Left_Arm - (Width - 80) / 2"
                 },
                 {
@@ -7352,7 +7515,7 @@
               "ioValues": [
                 {
                   "name": "Number",
-                  "ioValue": 4,
+                  "ioValue": 13,
                   "currentEquation": "Columns - 1 - Left_Arm - Right_Arm"
                 },
                 {
@@ -7361,7 +7524,7 @@
                 },
                 {
                   "name": "distX",
-                  "ioValue": 188,
+                  "ioValue": 193.42857142857142,
                   "currentEquation": "Column_Width"
                 },
                 {
@@ -7524,11 +7687,11 @@
                     },
                     {
                       "name": "count",
-                      "ioValue": 4
+                      "ioValue": 13
                     },
                     {
                       "name": "distX",
-                      "ioValue": 188
+                      "ioValue": 193.42857142857142
                     },
                     {
                       "name": "distY",
@@ -7771,6 +7934,802 @@
             }
           ],
           "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.55,
+          "y": 0.85,
+          "uniqueID": "id-17022",
+          "name": "Arm Ties",
+          "ioValues": [
+            {
+              "name": "Button_and_Twine",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-17024",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0253,
+              "y": 0.1534,
+              "uniqueID": "id-17026",
+              "name": "Button_and_Twine",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.18,
+              "y": 0.3,
+              "uniqueID": "id-17029",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": -90
+                }
+              ]
+            },
+            {
+              "atomType": "GitHubMolecule",
+              "x": 0.3,
+              "y": 0.3,
+              "uniqueID": "id-17050",
+              "name": "Linear-Pattern",
+              "ioValues": [
+                {
+                  "name": "Number",
+                  "ioValue": 2
+                },
+                {
+                  "name": "Geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "distX",
+                  "ioValue": 0
+                },
+                {
+                  "name": "distY",
+                  "ioValue": 215.85000000000002,
+                  "currentEquation": "(Depth - 355) * 0.33 + 3"
+                },
+                {
+                  "name": "distZ",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-17036",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.2798,
+                  "y": 0.2117,
+                  "uniqueID": "id-17037",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 10
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 10
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0253,
+                  "y": 0.1534,
+                  "uniqueID": "id-17038",
+                  "name": "Number",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0253,
+                  "y": 0.2454,
+                  "uniqueID": "id-17039",
+                  "name": "Geometry",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0253,
+                  "y": 0.3374,
+                  "uniqueID": "id-17040",
+                  "name": "distX",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0253,
+                  "y": 0.4295,
+                  "uniqueID": "id-17041",
+                  "name": "distY",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0253,
+                  "y": 0.5215,
+                  "uniqueID": "id-17042",
+                  "name": "distZ",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Readme",
+                  "x": 0.7795,
+                  "y": 0.2788,
+                  "uniqueID": "id-17043",
+                  "name": "README",
+                  "ioValues": [
+                    {
+                      "name": "value",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "readMeText": "Readme text here",
+                  "global": true
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.38,
+                  "y": 0.2896,
+                  "uniqueID": "id-17044",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 10
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.6035,
+                  "y": 0.2143,
+                  "uniqueID": "id-17045",
+                  "ioValues": [
+                    {
+                      "name": "shape",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "count",
+                      "ioValue": 5
+                    },
+                    {
+                      "name": "distX",
+                      "ioValue": 20
+                    },
+                    {
+                      "name": "distY",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "distZ",
+                      "ioValue": 0
+                    }
+                  ],
+                  "interpreterVersion": 1,
+                  "code": "\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(\n  shape: Assembly,\n  count: number = 5,\n  distX: number = 10,\n  distY: number = 0,\n  distZ: number = 0           \n) {\n  let shapesArray = [];\n  for (let i = 0; i < count; i++) {\n    const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i)\n        leaf.plane = leaf.plane.translateZ(distZ * i)\n      } else {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i)\n      }\n      return leaf;\n    })\n    shapesArray.push(offsetAssembly)\n  }\n  return shapesArray;\n}\n",
+                  "compiledCode": "\"use strict\";\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(shape, count = 5, distX = 10, distY = 0, distZ = 0) {\n    let shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i);\n                leaf.plane = leaf.plane.translateZ(distZ * i);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i);\n            }\n            return leaf;\n        });\n        shapesArray.push(offsetAssembly);\n    }\n    return shapesArray;\n}\n"
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.4012,
+                  "y": 0.6829,
+                  "uniqueID": "id-17046",
+                  "ioValues": [
+                    {
+                      "name": "shape",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "count",
+                      "ioValue": 2
+                    },
+                    {
+                      "name": "distX",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "distY",
+                      "ioValue": 215.85000000000002
+                    },
+                    {
+                      "name": "distZ",
+                      "ioValue": 0
+                    }
+                  ],
+                  "interpreterVersion": 1,
+                  "code": "\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(\n  shape: Assembly,\n  count: number = 5,\n  distX: number = 10,\n  distY: number = 0,\n  distZ: number = 0\n) {\n  let shapesArray = [];\n  for (let i = 0; i < count; i++) {\n    const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i)\n        leaf.plane = leaf.plane.translateZ(distZ * i)\n      } else {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i)\n      }\n      return leaf;\n    })\n    shapesArray.push(offsetAssembly)\n  }\n  return shapesArray;\n}\n",
+                  "compiledCode": "\"use strict\";\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(shape, count = 5, distX = 10, distY = 0, distZ = 0) {\n    let shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i);\n                leaf.plane = leaf.plane.translateZ(distZ * i);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i);\n            }\n            return leaf;\n        });\n        shapesArray.push(offsetAssembly);\n    }\n    return shapesArray;\n}\n"
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.459,
+                  "y": 0.4143,
+                  "uniqueID": "id-17047",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 3
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 9
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.5247,
+                  "y": 0.4743,
+                  "uniqueID": "id-17048",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": true
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape 2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.679,
+                  "y": 0.2171,
+                  "uniqueID": "id-17049",
+                  "ioValues": [
+                    {
+                      "name": "Shape",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Number",
+                      "ioValue": 5
+                    },
+                    {
+                      "name": "distX",
+                      "ioValue": 10
+                    },
+                    {
+                      "name": "distY",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "distZ",
+                      "ioValue": 0
+                    }
+                  ],
+                  "interpreterVersion": 0,
+                  "code": "// Example Code\nconst Inputs = [\n  { inputName: \"Shape\", type: \"geometry\", defaultValue: null },\n  { inputName: \"Number\", type: \"number\", defaultValue: 5 },\n  { inputName: \"distX\", type: \"number\", defaultValue: 10 },\n    { inputName: \"distY\", type: \"number\", defaultValue: 0 },\n    { inputName: \"distZ\", type: \"number\", defaultValue: 0 }\n];\n\nlet shapesArray = [];\nfor (let i = 0; i < Number; i++) {\n    let rotatedShape = await Move(Shape, distX * i, distY * i,distZ * i);\n    shapesArray.push(rotatedShape);\n}\n\nlet assembledShape = await Assembly(shapesArray)\n\nreturn assembledShape;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n    /**\n    To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n    If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n    Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n    https://replicad.xyz/docs/introapp/UserGuide.html \n    Return a replicad object that includes geometry, color, tags and plane. \n\n\n    Example Code Atom:\n\n      Inputs:[shape, x];\n\n      let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n\n      return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n\n      - See more examples at _______ \n\n\n    */\n"
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-17037",
+                  "ap2ID": "id-17044"
+                },
+                {
+                  "ap2Name": "count",
+                  "ap1ID": "id-17038",
+                  "ap2ID": "id-17046"
+                },
+                {
+                  "ap2Name": "shape",
+                  "ap1ID": "id-17039",
+                  "ap2ID": "id-17046"
+                },
+                {
+                  "ap2Name": "distX",
+                  "ap1ID": "id-17040",
+                  "ap2ID": "id-17046"
+                },
+                {
+                  "ap2Name": "distY",
+                  "ap1ID": "id-17041",
+                  "ap2ID": "id-17046"
+                },
+                {
+                  "ap2Name": "distZ",
+                  "ap1ID": "id-17042",
+                  "ap2ID": "id-17046"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-17044",
+                  "ap2ID": "id-17047"
+                },
+                {
+                  "ap2Name": "Shape 2",
+                  "ap1ID": "id-17044",
+                  "ap2ID": "id-17048"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-17046",
+                  "ap2ID": "id-17036"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-17047",
+                  "ap2ID": "id-17048"
+                },
+                {
+                  "ap2Name": "shape",
+                  "ap1ID": "id-17048",
+                  "ap2ID": "id-17045"
+                }
+              ],
+              "parentRepo": {
+                "owner": "alzatin",
+                "repoName": "Linear-Pattern",
+                "privateRepo": false,
+                "dateModified": "2026-06-03T16:57:00Z"
+              },
+              "lastReloadedFromGithubAt": 1797699386649,
+              "unitsKey": "MM",
+              "fileTypeVersion": 1,
+              "scaleToProjectUnits": true
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.18,
+              "y": 0.6,
+              "uniqueID": "id-17099",
+              "name": "Arm Rod",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-17101",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Circle",
+                  "x": 0.1,
+                  "y": 0.4,
+                  "uniqueID": "id-17103",
+                  "ioValues": [
+                    {
+                      "name": "diameter",
+                      "ioValue": 12
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.22,
+                  "y": 0.4,
+                  "uniqueID": "id-17106",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 530,
+                      "currentEquation": "Depth - 470"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.35,
+                  "y": 0.4,
+                  "uniqueID": "id-17110",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 90
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.48,
+                  "y": 0.4,
+                  "uniqueID": "id-17116",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 96
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 372.925,
+                      "currentEquation": "(Depth - 470) / 2 + ((Depth - 355) * 0.33 + 3) / 2"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Color",
+                  "x": 0.6,
+                  "y": 0.4,
+                  "uniqueID": "id-17122",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "selectedColor": "Custom",
+                  "customColor": "#cfab7c"
+                },
+                {
+                  "atomType": "Equation",
+                  "x": 0.48,
+                  "y": 0.7,
+                  "uniqueID": "id-17125",
+                  "name": "'12 mm hardwood dowel, cut to ' + Cut + ' mm (tufting rod)'",
+                  "ioValues": [
+                    {
+                      "name": "Cut",
+                      "ioValue": 530,
+                      "currentEquation": "Depth - 470"
+                    }
+                  ],
+                  "currentEquation": "'12 mm hardwood dowel, cut to ' + Cut + ' mm (tufting rod)'"
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.75,
+                  "y": 0.5,
+                  "uniqueID": "id-17130",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "12 mm hardwood dowel, cut to 530 mm (tufting rod)",
+                      "currentEquation": "New Item"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 1
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": ""
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "12 mm hardwood dowel, cut to 530 mm (tufting rod)",
+                    "numberNeeded": 1,
+                    "costUSD": 0,
+                    "source": ""
+                  }
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-17103",
+                  "ap2ID": "id-17106"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-17106",
+                  "ap2ID": "id-17110"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-17110",
+                  "ap2ID": "id-17116"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-17116",
+                  "ap2ID": "id-17122"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-17122",
+                  "ap2ID": "id-17130"
+                },
+                {
+                  "ap2Name": "Item Name",
+                  "ap1ID": "id-17125",
+                  "ap2ID": "id-17130"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-17130",
+                  "ap2ID": "id-17101"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Assembly",
+              "x": 0.42,
+              "y": 0.45,
+              "uniqueID": "id-17137",
+              "ioValues": [
+                {
+                  "name": "makeDisjoint",
+                  "ioValue": true
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.62,
+              "y": 0.3,
+              "uniqueID": "id-17143",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 1244,
+                  "currentEquation": "Width / 2 - 286"
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 212.3,
+                  "currentEquation": "(Depth - 355) * 0.34 - 7"
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 459,
+                  "currentEquation": "Seat_Height + 48 + (Height - Seat_Height - 50) * 0.1"
+                }
+              ]
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.55,
+              "y": 0.65,
+              "uniqueID": "id-17149",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": 180
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.68,
+              "y": 0.65,
+              "uniqueID": "id-17155",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": -1244,
+                  "currentEquation": "286 - Width / 2"
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 428.15000000000003,
+                  "currentEquation": "(Depth - 355) * 0.67 - 4"
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 459,
+                  "currentEquation": "Seat_Height + 48 + (Height - Seat_Height - 50) * 0.1"
+                }
+              ]
+            },
+            {
+              "atomType": "Code",
+              "x": 0.82,
+              "y": 0.5,
+              "uniqueID": "id-17161",
+              "ioValues": [
+                {
+                  "name": "right",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "left",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "rightArm",
+                  "ioValue": true,
+                  "currentEquation": "Right_Arm"
+                },
+                {
+                  "name": "leftArm",
+                  "ioValue": false,
+                  "currentEquation": "Left_Arm"
+                }
+              ],
+              "interpreterVersion": 1,
+              "code": "/** Keeps the arms that are switched on, or nothing at all. */\nfunction run(right: Assembly, left: Assembly, rightArm: number = 0, leftArm: number = 0): Assembly {\n  const shown = [rightArm && right, leftArm && left].filter(Boolean) as Assembly[];\n  const arms = shown.length === 1 ? shown[0] : new Assembly({ geometry: shown });\n  return arms.skipDisjointPostprocess();\n}\n",
+              "compiledCode": "\"use strict\";\n/** Keeps the arms that are switched on, or nothing at all. */\nfunction run(right, left, rightArm = 0, leftArm = 0) {\n    const shown = [rightArm && right, leftArm && left].filter(Boolean);\n    const arms = shown.length === 1 ? shown[0] : new Assembly({ geometry: shown });\n    return arms.skipDisjointPostprocess();\n}\n"
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-17026",
+              "ap2ID": "id-17029"
+            },
+            {
+              "ap2Name": "Geometry",
+              "ap1ID": "id-17029",
+              "ap2ID": "id-17050"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-17050",
+              "ap2ID": "id-17137"
+            },
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-17099",
+              "ap2ID": "id-17137"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-17137",
+              "ap2ID": "id-17143"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-17137",
+              "ap2ID": "id-17149"
+            },
+            {
+              "ap2Name": "right",
+              "ap1ID": "id-17143",
+              "ap2ID": "id-17161"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-17149",
+              "ap2ID": "id-17155"
+            },
+            {
+              "ap2Name": "left",
+              "ap1ID": "id-17155",
+              "ap2ID": "id-17161"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-17161",
+              "ap2ID": "id-17024"
+            }
+          ],
+          "fileTypeVersion": 1
         }
       ],
       "allConnectors": [
@@ -7788,6 +8747,11 @@
           "ap2Name": "Button_and_Twine",
           "ap1ID": "id-13895",
           "ap2ID": "id-16058"
+        },
+        {
+          "ap2Name": "Button_and_Twine",
+          "ap1ID": "id-13895",
+          "ap2ID": "id-17022"
         },
         {
           "ap2Name": "number or geometry",
@@ -7812,6 +8776,11 @@
         {
           "ap2Name": "Shape 1",
           "ap1ID": "id-16058",
+          "ap2ID": "id-14035"
+        },
+        {
+          "ap2Name": "Shape2",
+          "ap1ID": "id-17022",
           "ap2ID": "id-14035"
         }
       ],
