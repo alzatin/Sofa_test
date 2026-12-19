@@ -1300,7 +1300,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
+      "x": 0.0253,
       "y": 0.1261,
       "uniqueID": "id-13510",
       "name": "Width",
@@ -1309,7 +1309,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
+      "x": 0.0253,
       "y": 0.2018,
       "uniqueID": "id-13513",
       "name": "Depth",
@@ -1318,7 +1318,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
+      "x": 0.0253,
       "y": 0.2775,
       "uniqueID": "id-13516",
       "name": "Height",
@@ -1327,7 +1327,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
+      "x": 0.0253,
       "y": 0.3532,
       "uniqueID": "id-13519",
       "name": "Seat_Height",
@@ -1336,7 +1336,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
+      "x": 0.0253,
       "y": 0.4288,
       "uniqueID": "id-13522",
       "name": "Columns",
@@ -1387,7 +1387,7 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
+          "x": 0.0253,
           "y": 0.1261,
           "uniqueID": "id-13637",
           "name": "Width",
@@ -1396,7 +1396,7 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
+          "x": 0.0253,
           "y": 0.2018,
           "uniqueID": "id-13640",
           "name": "Depth",
@@ -1405,7 +1405,7 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
+          "x": 0.0253,
           "y": 0.2775,
           "uniqueID": "id-13643",
           "name": "Height",
@@ -1414,7 +1414,7 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
+          "x": 0.0253,
           "y": 0.3532,
           "uniqueID": "id-13646",
           "name": "Seat_Height",
@@ -1423,7 +1423,7 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
+          "x": 0.0253,
           "y": 0.4288,
           "uniqueID": "id-13649",
           "name": "Columns",
@@ -1432,8 +1432,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.1306,
-          "y": 0.1333,
+          "x": 0.1339,
+          "y": 0.1369,
           "uniqueID": "id-13652",
           "name": "Base Block",
           "ioValues": [
@@ -2425,8 +2425,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.5553,
-          "y": 0.5581,
+          "x": 0.5588,
+          "y": 0.5446,
           "uniqueID": "id-13829",
           "ioValues": [
             {
@@ -5228,7 +5228,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
+      "x": 0.0253,
       "y": 0.5045,
       "uniqueID": "id-14127",
       "name": "Puff_Allowance",
@@ -5237,7 +5237,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
+      "x": 0.0253,
       "y": 0.5802,
       "uniqueID": "id-14130",
       "name": "Seam_Allowance",
