@@ -2,3 +2,7 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
+|12 mm hardwood dowel, 1 m (tufting tie rod, cut to length)|1|$0.00||
+|25 mm fabric-covered upholstery button with loop back|4|$0.00||
+|Waxed button-tufting twine, 600 mm length|4|$0.00||
+|Total: |9|$0.00| |
