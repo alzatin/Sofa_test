@@ -20,22 +20,33 @@
 
 
 
- # Single-seat foam sofa
+ # One-piece foam sofa
 
 Based on the Ligne Roset Kashima. There is no frame: foam blocks are glued together, a quilted cover goes over them, and buttons pull the cover into the foam. The layout inside was worked out from photos, and nothing has been built yet. Try the foam and the quilting on small samples before buying everything.
 
-## Changing the size
+## Length, arms and size
 
-Change Width, Depth, Height, Seat_Height and Columns at the top level. The foam sizes, the amount of fabric, the buttons and the sewing pattern all follow. Each quilted square is (Width - 80) / Columns wide, 188 mm at the default size.
+Set these at the top level. The foam, fabric, buttons, rods, zip and sewing pattern all follow.
+
+| Input | What it does |
+|---|---|
+| Sections | How many seats. 3 makes one sofa three times as long, with a raised separator between the seats. |
+| Left_Arm, Right_Arm | Turns the backrest around that end as a raised arm. Left and right are as seen from the front. The arm takes up about 310 mm of the end seat, so the sofa keeps its length. |
+| Width | The width of one seat. The sofa is Width × Sections long. |
+| Depth, Height, Seat_Height | The outside size. Keep Height at least 190 mm above Seat_Height. |
+| Columns | Quilted squares across one seat. |
+| Puff_Allowance, Seam_Allowance | Extra fabric, for the sewing pattern only. |
 
 ## Foam
 
 | Part | Foam | Why |
 |---|---|---|
 | Base block | Firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD | Holds the shape and carries the rest |
-| Back block | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD | Stands up on its own but gives when you lean back |
-| Seat cushion and seat rim | High-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD | Takes your weight and springs back |
-| Back cushion | Very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD | Lets the buttons sink in |
+| Back block and arm block | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD | Stand up on their own but give when you lean on them |
+| Seat cushion, seat rim and separators | High-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD | Take your weight and spring back |
+| Back cushion and arm cushion | Very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD | Let the buttons sink in |
+
+On a longer sofa, the base, back and seat layers are cut as one block per seat and glued end to end.
 
 ILD says how firm foam is. Higher is firmer. Ligne Roset lists two foams for the structure (21 and 28 kg/m³) and two for the seat and back (36 and 26 kg/m³), but not which block uses which. That split is a guess, and the ILD numbers are converted from its firmness figures with an estimate.
 
@@ -49,24 +60,30 @@ Three layers are quilted together before the cover is sewn:
 
 The pieces are cut 7% larger than the finished cover (Puff_Allowance), which should make each square puff up about 30 mm. This is an estimate. Sew the test square on the guide sheet first, and change Puff_Allowance if it comes out too flat or too full.
 
+The bottom is a plain canvas cloth. It is sewn to the front, and a zip joins it to the rear and both ends so the cover can come off.
+
 ## Buttons
 
-The back has covered buttons that show, tied to a rod inside the back block. The seat has flat buttons hidden under the cover, where the quilting lines cross. Twine pulls each of them down to one of two rods under the base.
+Covered buttons show on the back, the seat and the insides of the arms. Twine pulls each one in and is tied to a 12 mm wooden rod. There is one rod inside the back, one inside each arm, and two under the base for the seat. On a longer sofa, the back and base rods are several dowels each. Overlap them by 80 mm and bind them together.
 
 ## Printing the sewing pattern
 
 1. Open Quilted Cover, then Cover Pattern, and select the Export atom.
 2. Press Download File. Take ".txt" off the end of the file name, so that it ends in ".html".
-3. Open the file in Chrome and print it at 100%, or save it as a PDF for a print shop. The sheets are 1219 x 914 mm, for a 36 in roll, and get longer for wide sofas.
+3. Open the file in Chrome and print it at 100%, or save it as a PDF for a print shop. The sheets are 1219 x 914 mm, for a 36 in roll, and get longer for long sofas.
 4. Check that the line at the bottom of each sheet measures 100 mm.
 
-Download it again after changing the size.
+On a long sofa, BOTTOM is too deep for a 36 in roll. Print that sheet on a 42 in roll, or mark it straight onto the canvas, since it is a plain rectangle.
+
+Download the pattern again after changing the size.
 
 ## Sources
 
 - [Kashima armchair, Ligne Roset](https://www.ligne-roset.com/us/p/armchairs/armchair-kashima-4757)
+- [Kashima 1-arm sofa, Ligne Roset](https://www.ligne-roset.com/us/p/sofas/1-arm-sofa-kashima-4920)
 - [Foams used in the Kashima, UK tearsheet](https://ligne-roset-westend.co.uk/wp-content/uploads/specs/kashima-sofa-tearsheet.pdf)
 - [Bultex foam data sheet, used to convert the firmness](https://www.mamoussesurmesure.com/media/pdf/Bultex%2032.pdf)
+
 
 __GEOMETRY_INPUT__
 
