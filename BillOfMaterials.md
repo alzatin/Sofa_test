@@ -2,7 +2,17 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|12 mm hardwood dowel, 1 m (tufting tie rod, cut to length)|1|$0.00||
+|Cover fabric: soft upholstery velvet with no stiff backing, 300 to 400 g/m², 137 cm (54 in) wide, per yard|5|$0.00||
+|Wadding: polyester batting, 480 g/m² (14 oz/yd²), about 40 mm (1.5 in) thick, 137 cm (54 in) wide, per yard|5|$0.00||
+|Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard|5|$0.00||
+|12 mm hardwood dowel, cut to 900 mm (tufting rod)|3|$0.00||
 |25 mm fabric-covered upholstery button with loop back|4|$0.00||
 |Waxed button-tufting twine, 600 mm length|4|$0.00||
-|Total: |9|$0.00| |
+|25 mm flat sew-through button, plastic (hidden, pulls the seat in)|8|$0.00||
+|Waxed button-tufting twine, 1 m length|8|$0.00||
+|Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 940 × 910 × 196 mm (37 × 35.8 × 7.7 in)|1|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 940 × 480 × 190 mm (37 × 18.9 × 7.5 in)|1|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 940 × 720 × 70 mm (37 × 28.3 × 2.8 in)|1|$90.14|https://perfectfit.com/products/high-resiliency-foam-sheets|
+|Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 940 × 675 × 75 mm (37 × 26.6 × 3 in)|1|$90.55|https://perfectfit.com/products/high-resiliency-foam-sheets|
+|Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 940 × 380 × 30 mm (37 × 15 × 1.2 in)|1|$0.00|https://www.foambymail.com/product/super-soft-foam.html|
+|Total: |47|$180.69| |

@@ -142,7 +142,7 @@
             },
             {
               "atomType": "Code",
-              "x": 0.1306,
+              "x": 0.3757,
               "y": 0.5,
               "uniqueID": "id-13480",
               "ioValues": [
@@ -229,12 +229,158 @@
               "name": "Columns",
               "type": "number",
               "options": []
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.4,
+              "y": 0.8,
+              "uniqueID": "id-15040",
+              "name": "ceil(((Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance + 66 > 1350 ? 3 * (Width - 80) * (1 + Puff_Allowance / 100) + 2 * (Depth - 80) * (1 + Puff_Allowance / 100) + 10 * Seam_Allowance + 170 : (Depth + 4 * Height - 110) * (1 + Puff_Allowance / 100) + 12 * Seam_Allowance + 50) / 914.4)",
+              "currentEquation": "ceil(((Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance + 66 > 1350 ? 3 * (Width - 80) * (1 + Puff_Allowance / 100) + 2 * (Depth - 80) * (1 + Puff_Allowance / 100) + 10 * Seam_Allowance + 170 : (Depth + 4 * Height - 110) * (1 + Puff_Allowance / 100) + 12 * Seam_Allowance + 50) / 914.4)"
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.5,
+              "y": 0.5,
+              "uniqueID": "id-15044",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Cover fabric: soft upholstery velvet with no stiff backing, 300 to 400 g/m², 137 cm (54 in) wide, per yard",
+                  "currentEquation": "Cover fabric: soft upholstery velvet with no stiff backing, 300 to 400 g/m², 137 cm (54 in) wide, per yard"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 5
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 0
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": ""
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Cover fabric: soft upholstery velvet with no stiff backing, 300 to 400 g/m², 137 cm (54 in) wide, per yard",
+                "numberNeeded": 5,
+                "costUSD": 0,
+                "source": ""
+              }
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.65,
+              "y": 0.5,
+              "uniqueID": "id-15051",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Wadding: polyester batting, 480 g/m² (14 oz/yd²), about 40 mm (1.5 in) thick, 137 cm (54 in) wide, per yard",
+                  "currentEquation": "Wadding: polyester batting, 480 g/m² (14 oz/yd²), about 40 mm (1.5 in) thick, 137 cm (54 in) wide, per yard"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 5
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 0
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": ""
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Wadding: polyester batting, 480 g/m² (14 oz/yd²), about 40 mm (1.5 in) thick, 137 cm (54 in) wide, per yard",
+                "numberNeeded": 5,
+                "costUSD": 0,
+                "source": ""
+              }
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.8,
+              "y": 0.5,
+              "uniqueID": "id-15058",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard",
+                  "currentEquation": "Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 5
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 0
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": ""
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard",
+                "numberNeeded": 5,
+                "costUSD": 0,
+                "source": ""
+              }
             }
           ],
           "allConnectors": [
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "geometry",
               "ap1ID": "id-13480",
+              "ap2ID": "id-15044"
+            },
+            {
+              "ap2Name": "Number Needed",
+              "ap1ID": "id-15040",
+              "ap2ID": "id-15044"
+            },
+            {
+              "ap2Name": "Number Needed",
+              "ap1ID": "id-15040",
+              "ap2ID": "id-15051"
+            },
+            {
+              "ap2Name": "Number Needed",
+              "ap1ID": "id-15040",
+              "ap2ID": "id-15058"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-15044",
+              "ap2ID": "id-15051"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-15051",
+              "ap2ID": "id-15058"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-15058",
               "ap2ID": "id-13478"
             }
           ],
@@ -3198,7 +3344,7 @@
             },
             {
               "atomType": "Rectangle",
-              "x": 0.1306,
+              "x": 0.3227,
               "y": 0.5,
               "uniqueID": "id-13665",
               "ioValues": [
@@ -3216,7 +3362,7 @@
             },
             {
               "atomType": "Extrude",
-              "x": 0.343,
+              "x": 0.447,
               "y": 0.5,
               "uniqueID": "id-13669",
               "ioValues": [
@@ -3233,7 +3379,7 @@
             },
             {
               "atomType": "Move",
-              "x": 0.5553,
+              "x": 0.5714,
               "y": 0.5,
               "uniqueID": "id-13673",
               "ioValues": [
@@ -3258,7 +3404,7 @@
             },
             {
               "atomType": "Color",
-              "x": 0.7677,
+              "x": 0.6957,
               "y": 0.5,
               "uniqueID": "id-13679",
               "ioValues": [
@@ -3268,6 +3414,83 @@
                 }
               ],
               "selectedColor": "Grey"
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.6,
+              "y": 0.75,
+              "uniqueID": "id-14914",
+              "name": "'Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to ' + L + ' × ' + W + ' × ' + T + ' mm (' + Li + ' × ' + Wi + ' × ' + Ti + ' in)'",
+              "ioValues": [
+                {
+                  "name": "L",
+                  "ioValue": 940,
+                  "currentEquation": "Width - 80"
+                },
+                {
+                  "name": "W",
+                  "ioValue": 910,
+                  "currentEquation": "Depth - 90"
+                },
+                {
+                  "name": "T",
+                  "ioValue": 196,
+                  "currentEquation": "Seat_Height - 184"
+                },
+                {
+                  "name": "Li",
+                  "ioValue": 37,
+                  "currentEquation": "round((Width - 80) / 25.4, 1)"
+                },
+                {
+                  "name": "Wi",
+                  "ioValue": 35.8,
+                  "currentEquation": "round((Depth - 90) / 25.4, 1)"
+                },
+                {
+                  "name": "Ti",
+                  "ioValue": 7.7,
+                  "currentEquation": "round((Seat_Height - 184) / 25.4, 1)"
+                }
+              ],
+              "currentEquation": "'Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to ' + L + ' × ' + W + ' × ' + T + ' mm (' + Li + ' × ' + Wi + ' × ' + Ti + ' in)'"
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.82,
+              "y": 0.5,
+              "uniqueID": "id-14965",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 940 × 910 × 196 mm (37 × 35.8 × 7.7 in)",
+                  "currentEquation": "New Item"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 1
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 0
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": "https://foamorder.com/foam/upholstery-sheets",
+                  "currentEquation": "https://foamorder.com/foam/upholstery-sheets"
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 940 × 910 × 196 mm (37 × 35.8 × 7.7 in)",
+                "numberNeeded": 1,
+                "costUSD": 0,
+                "source": "https://foamorder.com/foam/upholstery-sheets"
+              }
             }
           ],
           "allConnectors": [
@@ -3287,8 +3510,18 @@
               "ap2ID": "id-13679"
             },
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "geometry",
               "ap1ID": "id-13679",
+              "ap2ID": "id-14965"
+            },
+            {
+              "ap2Name": "Item Name",
+              "ap1ID": "id-14914",
+              "ap2ID": "id-14965"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-14965",
               "ap2ID": "id-13654"
             }
           ],
@@ -3370,7 +3603,7 @@
             },
             {
               "atomType": "Rectangle",
-              "x": 0.1306,
+              "x": 0.3227,
               "y": 0.5,
               "uniqueID": "id-13698",
               "ioValues": [
@@ -3387,7 +3620,7 @@
             },
             {
               "atomType": "Extrude",
-              "x": 0.343,
+              "x": 0.447,
               "y": 0.5,
               "uniqueID": "id-13702",
               "ioValues": [
@@ -3404,7 +3637,7 @@
             },
             {
               "atomType": "Move",
-              "x": 0.5553,
+              "x": 0.5714,
               "y": 0.5,
               "uniqueID": "id-13706",
               "ioValues": [
@@ -3430,7 +3663,7 @@
             },
             {
               "atomType": "Color",
-              "x": 0.7677,
+              "x": 0.6957,
               "y": 0.5,
               "uniqueID": "id-13712",
               "ioValues": [
@@ -3440,6 +3673,73 @@
                 }
               ],
               "selectedColor": "Light Blue"
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.6,
+              "y": 0.75,
+              "uniqueID": "id-14972",
+              "name": "'Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + L + ' × ' + W + ' × 190 mm (' + Li + ' × ' + Wi + ' × 7.5 in)'",
+              "ioValues": [
+                {
+                  "name": "L",
+                  "ioValue": 940,
+                  "currentEquation": "Width - 80"
+                },
+                {
+                  "name": "W",
+                  "ioValue": 480,
+                  "currentEquation": "Height - Seat_Height + 120"
+                },
+                {
+                  "name": "Li",
+                  "ioValue": 37,
+                  "currentEquation": "round((Width - 80) / 25.4, 1)"
+                },
+                {
+                  "name": "Wi",
+                  "ioValue": 18.9,
+                  "currentEquation": "round((Height - Seat_Height + 120) / 25.4, 1)"
+                }
+              ],
+              "currentEquation": "'Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + L + ' × ' + W + ' × 190 mm (' + Li + ' × ' + Wi + ' × 7.5 in)'"
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.82,
+              "y": 0.5,
+              "uniqueID": "id-14980",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 940 × 480 × 190 mm (37 × 18.9 × 7.5 in)",
+                  "currentEquation": "New Item"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 1
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 0
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": "https://foamorder.com/foam/upholstery-sheets",
+                  "currentEquation": "https://foamorder.com/foam/upholstery-sheets"
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 940 × 480 × 190 mm (37 × 18.9 × 7.5 in)",
+                "numberNeeded": 1,
+                "costUSD": 0,
+                "source": "https://foamorder.com/foam/upholstery-sheets"
+              }
             }
           ],
           "allConnectors": [
@@ -3459,8 +3759,18 @@
               "ap2ID": "id-13712"
             },
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "geometry",
               "ap1ID": "id-13712",
+              "ap2ID": "id-14980"
+            },
+            {
+              "ap2Name": "Item Name",
+              "ap1ID": "id-14972",
+              "ap2ID": "id-14980"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-14980",
               "ap2ID": "id-13684"
             }
           ],
@@ -3529,7 +3839,7 @@
             },
             {
               "atomType": "Rectangle",
-              "x": 0.1306,
+              "x": 0.3227,
               "y": 0.5,
               "uniqueID": "id-13728",
               "ioValues": [
@@ -3547,7 +3857,7 @@
             },
             {
               "atomType": "Extrude",
-              "x": 0.343,
+              "x": 0.447,
               "y": 0.5,
               "uniqueID": "id-13732",
               "ioValues": [
@@ -3563,7 +3873,7 @@
             },
             {
               "atomType": "Move",
-              "x": 0.5553,
+              "x": 0.5714,
               "y": 0.5,
               "uniqueID": "id-13736",
               "ioValues": [
@@ -3589,7 +3899,7 @@
             },
             {
               "atomType": "Color",
-              "x": 0.7677,
+              "x": 0.6957,
               "y": 0.5,
               "uniqueID": "id-13742",
               "ioValues": [
@@ -3599,6 +3909,81 @@
                 }
               ],
               "selectedColor": "Yellow"
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.6,
+              "y": 0.75,
+              "uniqueID": "id-14987",
+              "name": "'Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to ' + L + ' × ' + W + ' × 70 mm (' + Li + ' × ' + Wi + ' × 2.8 in)'",
+              "ioValues": [
+                {
+                  "name": "L",
+                  "ioValue": 940,
+                  "currentEquation": "Width - 80"
+                },
+                {
+                  "name": "W",
+                  "ioValue": 720,
+                  "currentEquation": "Depth - 280"
+                },
+                {
+                  "name": "Li",
+                  "ioValue": 37,
+                  "currentEquation": "round((Width - 80) / 25.4, 1)"
+                },
+                {
+                  "name": "Wi",
+                  "ioValue": 28.3,
+                  "currentEquation": "round((Depth - 280) / 25.4, 1)"
+                }
+              ],
+              "currentEquation": "'Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to ' + L + ' × ' + W + ' × 70 mm (' + Li + ' × ' + Wi + ' × 2.8 in)'"
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.6,
+              "y": 0.9,
+              "uniqueID": "id-14995",
+              "name": "round(4.49 * (Width - 80) * (Depth - 280) * 70 / 25.4^3 / 144, 2)",
+              "currentEquation": "round(4.49 * (Width - 80) * (Depth - 280) * 70 / 25.4^3 / 144, 2)"
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.82,
+              "y": 0.5,
+              "uniqueID": "id-14999",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 940 × 720 × 70 mm (37 × 28.3 × 2.8 in)",
+                  "currentEquation": "New Item"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 1
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 90.14
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": "https://perfectfit.com/products/high-resiliency-foam-sheets",
+                  "currentEquation": "https://perfectfit.com/products/high-resiliency-foam-sheets"
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 940 × 720 × 70 mm (37 × 28.3 × 2.8 in)",
+                "numberNeeded": 1,
+                "costUSD": 90.14,
+                "source": "https://perfectfit.com/products/high-resiliency-foam-sheets"
+              }
             }
           ],
           "allConnectors": [
@@ -3618,8 +4003,23 @@
               "ap2ID": "id-13742"
             },
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "geometry",
               "ap1ID": "id-13742",
+              "ap2ID": "id-14999"
+            },
+            {
+              "ap2Name": "Item Name",
+              "ap1ID": "id-14987",
+              "ap2ID": "id-14999"
+            },
+            {
+              "ap2Name": "Cost (USD)",
+              "ap1ID": "id-14995",
+              "ap2ID": "id-14999"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-14999",
               "ap2ID": "id-13717"
             }
           ],
@@ -3701,7 +4101,7 @@
             },
             {
               "atomType": "Rectangle",
-              "x": 0.1306,
+              "x": 0.3919,
               "y": 0.5,
               "uniqueID": "id-13761",
               "ioValues": [
@@ -3718,7 +4118,7 @@
             },
             {
               "atomType": "Extrude",
-              "x": 0.343,
+              "x": 0.5162,
               "y": 0.5,
               "uniqueID": "id-13765",
               "ioValues": [
@@ -3735,7 +4135,7 @@
             },
             {
               "atomType": "Move",
-              "x": 0.5553,
+              "x": 0.6405,
               "y": 0.5,
               "uniqueID": "id-13769",
               "ioValues": [
@@ -3771,6 +4171,73 @@
                 }
               ],
               "selectedColor": "Sand"
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.6,
+              "y": 0.75,
+              "uniqueID": "id-15025",
+              "name": "'Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to ' + L + ' × ' + W + ' × 30 mm (' + Li + ' × ' + Wi + ' × 1.2 in)'",
+              "ioValues": [
+                {
+                  "name": "L",
+                  "ioValue": 940,
+                  "currentEquation": "Width - 80"
+                },
+                {
+                  "name": "W",
+                  "ioValue": 380,
+                  "currentEquation": "Height - Seat_Height + 20"
+                },
+                {
+                  "name": "Li",
+                  "ioValue": 37,
+                  "currentEquation": "round((Width - 80) / 25.4, 1)"
+                },
+                {
+                  "name": "Wi",
+                  "ioValue": 15,
+                  "currentEquation": "round((Height - Seat_Height + 20) / 25.4, 1)"
+                }
+              ],
+              "currentEquation": "'Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to ' + L + ' × ' + W + ' × 30 mm (' + Li + ' × ' + Wi + ' × 1.2 in)'"
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.82,
+              "y": 0.5,
+              "uniqueID": "id-15033",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 940 × 380 × 30 mm (37 × 15 × 1.2 in)",
+                  "currentEquation": "New Item"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 1
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 0
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": "https://www.foambymail.com/product/super-soft-foam.html",
+                  "currentEquation": "https://www.foambymail.com/product/super-soft-foam.html"
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 940 × 380 × 30 mm (37 × 15 × 1.2 in)",
+                "numberNeeded": 1,
+                "costUSD": 0,
+                "source": "https://www.foambymail.com/product/super-soft-foam.html"
+              }
             }
           ],
           "allConnectors": [
@@ -3790,8 +4257,18 @@
               "ap2ID": "id-13775"
             },
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "geometry",
               "ap1ID": "id-13775",
+              "ap2ID": "id-15033"
+            },
+            {
+              "ap2Name": "Item Name",
+              "ap1ID": "id-15025",
+              "ap2ID": "id-15033"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-15033",
               "ap2ID": "id-13747"
             }
           ],
@@ -3909,8 +4386,8 @@
             },
             {
               "atomType": "Rectangle",
-              "x": 0.1306,
-              "y": 0.6,
+              "x": 0.1984,
+              "y": 0.6222,
               "uniqueID": "id-14066",
               "ioValues": [
                 {
@@ -3927,8 +4404,8 @@
             },
             {
               "atomType": "Extrude",
-              "x": 0.3005,
-              "y": 0.6,
+              "x": 0.3227,
+              "y": 0.6222,
               "uniqueID": "id-14070",
               "ioValues": [
                 {
@@ -3943,8 +4420,8 @@
             },
             {
               "atomType": "Molecule",
-              "x": 0.3005,
-              "y": 0.4,
+              "x": 0.3227,
+              "y": 0.5,
               "uniqueID": "id-14074",
               "name": "Seat Pocket",
               "ioValues": [
@@ -4163,7 +4640,7 @@
             },
             {
               "atomType": "Difference",
-              "x": 0.4704,
+              "x": 0.447,
               "y": 0.5,
               "uniqueID": "id-14113",
               "ioValues": [
@@ -4179,7 +4656,7 @@
             },
             {
               "atomType": "Move",
-              "x": 0.6403,
+              "x": 0.5714,
               "y": 0.5,
               "uniqueID": "id-14117",
               "ioValues": [
@@ -4205,7 +4682,7 @@
             },
             {
               "atomType": "Color",
-              "x": 0.8101,
+              "x": 0.6957,
               "y": 0.5,
               "uniqueID": "id-14123",
               "ioValues": [
@@ -4215,6 +4692,81 @@
                 }
               ],
               "selectedColor": "Orange"
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.6,
+              "y": 0.75,
+              "uniqueID": "id-15006",
+              "name": "'Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block ' + L + ' × ' + W + ' × 75 mm (' + Li + ' × ' + Wi + ' × 3 in)'",
+              "ioValues": [
+                {
+                  "name": "L",
+                  "ioValue": 940,
+                  "currentEquation": "Width - 80"
+                },
+                {
+                  "name": "W",
+                  "ioValue": 675,
+                  "currentEquation": "Depth - 325"
+                },
+                {
+                  "name": "Li",
+                  "ioValue": 37,
+                  "currentEquation": "round((Width - 80) / 25.4, 1)"
+                },
+                {
+                  "name": "Wi",
+                  "ioValue": 26.6,
+                  "currentEquation": "round((Depth - 325) / 25.4, 1)"
+                }
+              ],
+              "currentEquation": "'Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block ' + L + ' × ' + W + ' × 75 mm (' + Li + ' × ' + Wi + ' × 3 in)'"
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.6,
+              "y": 0.9,
+              "uniqueID": "id-15014",
+              "name": "round(4.49 * (Width - 80) * (Depth - 325) * 75 / 25.4^3 / 144, 2)",
+              "currentEquation": "round(4.49 * (Width - 80) * (Depth - 325) * 75 / 25.4^3 / 144, 2)"
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.82,
+              "y": 0.5,
+              "uniqueID": "id-15018",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 940 × 675 × 75 mm (37 × 26.6 × 3 in)",
+                  "currentEquation": "New Item"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 1
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 90.55
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": "https://perfectfit.com/products/high-resiliency-foam-sheets",
+                  "currentEquation": "https://perfectfit.com/products/high-resiliency-foam-sheets"
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 940 × 675 × 75 mm (37 × 26.6 × 3 in)",
+                "numberNeeded": 1,
+                "costUSD": 90.55,
+                "source": "https://perfectfit.com/products/high-resiliency-foam-sheets"
+              }
             }
           ],
           "allConnectors": [
@@ -4244,8 +4796,23 @@
               "ap2ID": "id-14123"
             },
             {
-              "ap2Name": "number or geometry",
+              "ap2Name": "geometry",
               "ap1ID": "id-14123",
+              "ap2ID": "id-15018"
+            },
+            {
+              "ap2Name": "Item Name",
+              "ap1ID": "id-15006",
+              "ap2ID": "id-15018"
+            },
+            {
+              "ap2Name": "Cost (USD)",
+              "ap1ID": "id-15014",
+              "ap2ID": "id-15018"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-15018",
               "ap2ID": "id-14052"
             }
           ],
@@ -4465,8 +5032,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.1306,
-          "y": 0.6104,
+          "x": 0.3257,
+          "y": 0.8,
           "uniqueID": "id-13859",
           "name": "Tie Rod",
           "ioValues": [
@@ -4501,8 +5068,8 @@
             },
             {
               "atomType": "Circle",
-              "x": 0.1306,
-              "y": 0.5,
+              "x": 0.1342,
+              "y": 0.625,
               "uniqueID": "id-13866",
               "ioValues": [
                 {
@@ -4513,8 +5080,8 @@
             },
             {
               "atomType": "Extrude",
-              "x": 0.2722,
-              "y": 0.5,
+              "x": 0.227,
+              "y": 0.625,
               "uniqueID": "id-13869",
               "ioValues": [
                 {
@@ -4530,8 +5097,8 @@
             },
             {
               "atomType": "Rotate",
-              "x": 0.4138,
-              "y": 0.5,
+              "x": 0.3514,
+              "y": 0.625,
               "uniqueID": "id-13873",
               "ioValues": [
                 {
@@ -4554,8 +5121,8 @@
             },
             {
               "atomType": "Move",
-              "x": 0.5553,
-              "y": 0.5,
+              "x": 0.4757,
+              "y": 0.625,
               "uniqueID": "id-13879",
               "ioValues": [
                 {
@@ -4579,8 +5146,8 @@
             },
             {
               "atomType": "Color",
-              "x": 0.6969,
-              "y": 0.5,
+              "x": 0.6,
+              "y": 0.625,
               "uniqueID": "id-13885",
               "ioValues": [
                 {
@@ -4592,8 +5159,8 @@
             },
             {
               "atomType": "Add-BOM-Tag",
-              "x": 0.8384,
-              "y": 0.5,
+              "x": 0.7243,
+              "y": 0.625,
               "uniqueID": "id-13888",
               "name": "Add BOM Tag",
               "ioValues": [
@@ -4603,7 +5170,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "12 mm hardwood dowel, 1 m (tufting tie rod, cut to length)",
+                  "ioValue": "12 mm hardwood dowel, cut to 900 mm (tufting rod)",
                   "currentEquation": "12 mm hardwood dowel, 1 m (tufting tie rod, cut to length)"
                 },
                 {
@@ -4620,11 +5187,19 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "12 mm hardwood dowel, 1 m (tufting tie rod, cut to length)",
+                "BOMitemName": "12 mm hardwood dowel, cut to 900 mm (tufting rod)",
                 "numberNeeded": 1,
                 "costUSD": 0,
                 "source": ""
               }
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.6,
+              "y": 0.75,
+              "uniqueID": "id-14910",
+              "name": "'12 mm hardwood dowel, cut to ' + Length + ' mm (tufting rod)'",
+              "currentEquation": "'12 mm hardwood dowel, cut to ' + Length + ' mm (tufting rod)'"
             }
           ],
           "allConnectors": [
@@ -4657,14 +5232,19 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-13888",
               "ap2ID": "id-13861"
+            },
+            {
+              "ap2Name": "Item Name",
+              "ap1ID": "id-14910",
+              "ap2ID": "id-13888"
             }
           ],
           "fileTypeVersion": 1
         },
         {
           "atomType": "Molecule",
-          "x": 0.1306,
-          "y": 0.4104,
+          "x": 0.2014,
+          "y": 0.65,
           "uniqueID": "id-13895",
           "name": "Button and Twine",
           "topLevel": false,
@@ -5031,8 +5611,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.343,
-          "y": 0.6104,
+          "x": 0.45,
+          "y": 0.4806,
           "uniqueID": "id-13959",
           "ioValues": [
             {
@@ -5057,8 +5637,8 @@
         },
         {
           "atomType": "Move",
-          "x": 0.343,
-          "y": 0.4104,
+          "x": 0.3257,
+          "y": 0.65,
           "uniqueID": "id-13965",
           "ioValues": [
             {
@@ -5084,8 +5664,8 @@
         },
         {
           "atomType": "GitHubMolecule",
-          "x": 0.5553,
-          "y": 0.466,
+          "x": 0.45,
+          "y": 0.65,
           "uniqueID": "id-13986",
           "name": "Linear-Pattern",
           "ioValues": [
@@ -5427,8 +6007,8 @@
         },
         {
           "atomType": "Assembly",
-          "x": 0.7677,
-          "y": 0.5,
+          "x": 0.5743,
+          "y": 0.65,
           "uniqueID": "id-14035",
           "ioValues": [
             {
@@ -5446,8 +6026,984 @@
             {
               "name": "Shape3",
               "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape4",
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.45,
+          "y": 0.8,
+          "uniqueID": "id-14737",
+          "name": "Seat Ties",
+          "ioValues": [
+            {
+              "name": "Tie_Rod",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-14739",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0208,
+              "y": 0.1261,
+              "uniqueID": "id-14741",
+              "name": "Tie_Rod",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.3,
+              "y": 0.5,
+              "uniqueID": "id-14744",
+              "name": "Tie Row",
+              "ioValues": [
+                {
+                  "name": "Tie_Rod",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-14746",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0208,
+                  "y": 0.1261,
+                  "uniqueID": "id-14748",
+                  "name": "Tie_Rod",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Molecule",
+                  "x": 0.1,
+                  "y": 0.6,
+                  "uniqueID": "id-14751",
+                  "name": "Hidden Button and Twine",
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-14753",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.2,
+                      "y": 0.35,
+                      "uniqueID": "id-14755",
+                      "name": "Hidden Button",
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-14757",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Circle",
+                          "x": 0.1,
+                          "y": 0.5,
+                          "uniqueID": "id-14759",
+                          "ioValues": [
+                            {
+                              "name": "diameter",
+                              "ioValue": 25
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Extrude",
+                          "x": 0.25,
+                          "y": 0.5,
+                          "uniqueID": "id-14762",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "height",
+                              "ioValue": 4
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.4,
+                          "y": 0.5,
+                          "uniqueID": "id-14766",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": -4
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Color",
+                          "x": 0.55,
+                          "y": 0.5,
+                          "uniqueID": "id-14772",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ],
+                          "selectedColor": "Custom",
+                          "customColor": "#3b3f46"
+                        },
+                        {
+                          "atomType": "Add-BOM-Tag",
+                          "x": 0.7,
+                          "y": 0.5,
+                          "uniqueID": "id-14775",
+                          "name": "Add BOM Tag",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Item Name",
+                              "ioValue": "25 mm flat sew-through button, plastic (hidden, pulls the seat in)",
+                              "currentEquation": "25 mm flat sew-through button, plastic (hidden, pulls the seat in)"
+                            },
+                            {
+                              "name": "Number Needed",
+                              "ioValue": 1
+                            },
+                            {
+                              "name": "Cost (USD)",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "Source Link",
+                              "ioValue": ""
+                            }
+                          ],
+                          "BOMitem": {
+                            "BOMitemName": "25 mm flat sew-through button, plastic (hidden, pulls the seat in)",
+                            "numberNeeded": 1,
+                            "costUSD": 0,
+                            "source": ""
+                          }
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-14759",
+                          "ap2ID": "id-14762"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-14762",
+                          "ap2ID": "id-14766"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-14766",
+                          "ap2ID": "id-14772"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-14772",
+                          "ap2ID": "id-14775"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-14775",
+                          "ap2ID": "id-14757"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Molecule",
+                      "x": 0.2,
+                      "y": 0.65,
+                      "uniqueID": "id-14782",
+                      "name": "Seat Twine",
+                      "topLevel": false,
+                      "allAtoms": [
+                        {
+                          "atomType": "Output",
+                          "x": 0.98,
+                          "y": 0.5,
+                          "uniqueID": "id-14784",
+                          "ioValues": [
+                            {
+                              "name": "number or geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Circle",
+                          "x": 0.1,
+                          "y": 0.5,
+                          "uniqueID": "id-14786",
+                          "ioValues": [
+                            {
+                              "name": "diameter",
+                              "ioValue": 3
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Extrude",
+                          "x": 0.25,
+                          "y": 0.5,
+                          "uniqueID": "id-14789",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "height",
+                              "ioValue": 258,
+                              "currentEquation": "Seat_Height - 122"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Move",
+                          "x": 0.4,
+                          "y": 0.5,
+                          "uniqueID": "id-14793",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "xDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "yDist",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "zDist",
+                              "ioValue": -262,
+                              "currentEquation": "118 - Seat_Height"
+                            }
+                          ]
+                        },
+                        {
+                          "atomType": "Color",
+                          "x": 0.55,
+                          "y": 0.5,
+                          "uniqueID": "id-14799",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            }
+                          ],
+                          "selectedColor": "Custom",
+                          "customColor": "#fffcf7"
+                        },
+                        {
+                          "atomType": "Add-BOM-Tag",
+                          "x": 0.7,
+                          "y": 0.5,
+                          "uniqueID": "id-14802",
+                          "name": "Add BOM Tag",
+                          "ioValues": [
+                            {
+                              "name": "geometry",
+                              "ioValue": "__GEOMETRY_INPUT__"
+                            },
+                            {
+                              "name": "Item Name",
+                              "ioValue": "Waxed button-tufting twine, 1 m length",
+                              "currentEquation": "Waxed button-tufting twine, 1 m length"
+                            },
+                            {
+                              "name": "Number Needed",
+                              "ioValue": 1
+                            },
+                            {
+                              "name": "Cost (USD)",
+                              "ioValue": 0
+                            },
+                            {
+                              "name": "Source Link",
+                              "ioValue": ""
+                            }
+                          ],
+                          "BOMitem": {
+                            "BOMitemName": "Waxed button-tufting twine, 1 m length",
+                            "numberNeeded": 1,
+                            "costUSD": 0,
+                            "source": ""
+                          }
+                        }
+                      ],
+                      "allConnectors": [
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-14786",
+                          "ap2ID": "id-14789"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-14789",
+                          "ap2ID": "id-14793"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-14793",
+                          "ap2ID": "id-14799"
+                        },
+                        {
+                          "ap2Name": "geometry",
+                          "ap1ID": "id-14799",
+                          "ap2ID": "id-14802"
+                        },
+                        {
+                          "ap2Name": "number or geometry",
+                          "ap1ID": "id-14802",
+                          "ap2ID": "id-14784"
+                        }
+                      ],
+                      "fileTypeVersion": 1
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.55,
+                      "y": 0.5,
+                      "uniqueID": "id-14809",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": true
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape3",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-14755",
+                      "ap2ID": "id-14809"
+                    },
+                    {
+                      "ap2Name": "Shape2",
+                      "ap1ID": "id-14782",
+                      "ap2ID": "id-14809"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-14809",
+                      "ap2ID": "id-14753"
+                    }
+                  ],
+                  "fileTypeVersion": 1
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.32,
+                  "y": 0.6,
+                  "uniqueID": "id-14815",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -282,
+                      "currentEquation": "(2 - Columns) / 2 * (Width - 80) / Columns"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 268,
+                      "currentEquation": "Seat_Height - 112"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "GitHubMolecule",
+                  "x": 0.5,
+                  "y": 0.6,
+                  "uniqueID": "id-14836",
+                  "name": "Linear-Pattern",
+                  "ioValues": [
+                    {
+                      "name": "Number",
+                      "ioValue": 4,
+                      "currentEquation": "Columns - 1"
+                    },
+                    {
+                      "name": "Geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "distX",
+                      "ioValue": 188,
+                      "currentEquation": "(Width - 80) / Columns"
+                    },
+                    {
+                      "name": "distY",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "distZ",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ],
+                  "topLevel": false,
+                  "allAtoms": [
+                    {
+                      "atomType": "Output",
+                      "x": 0.98,
+                      "y": 0.5,
+                      "uniqueID": "id-14822",
+                      "ioValues": [
+                        {
+                          "name": "number or geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Rectangle",
+                      "x": 0.2798,
+                      "y": 0.2117,
+                      "uniqueID": "id-14823",
+                      "ioValues": [
+                        {
+                          "name": "x length",
+                          "ioValue": 10
+                        },
+                        {
+                          "name": "y length",
+                          "ioValue": 10
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0208,
+                      "y": 0.1261,
+                      "uniqueID": "id-14824",
+                      "name": "Number",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0208,
+                      "y": 0.2018,
+                      "uniqueID": "id-14825",
+                      "name": "Geometry",
+                      "type": "geometry",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0208,
+                      "y": 0.2775,
+                      "uniqueID": "id-14826",
+                      "name": "distX",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0208,
+                      "y": 0.3532,
+                      "uniqueID": "id-14827",
+                      "name": "distY",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Input",
+                      "x": 0.0208,
+                      "y": 0.4288,
+                      "uniqueID": "id-14828",
+                      "name": "distZ",
+                      "type": "number",
+                      "options": []
+                    },
+                    {
+                      "atomType": "Readme",
+                      "x": 0.7795,
+                      "y": 0.2788,
+                      "uniqueID": "id-14829",
+                      "name": "README",
+                      "ioValues": [
+                        {
+                          "name": "value",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ],
+                      "readMeText": "Readme text here",
+                      "global": true
+                    },
+                    {
+                      "atomType": "Extrude",
+                      "x": 0.38,
+                      "y": 0.2896,
+                      "uniqueID": "id-14830",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "height",
+                          "ioValue": 10
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Code",
+                      "x": 0.6035,
+                      "y": 0.2143,
+                      "uniqueID": "id-14831",
+                      "ioValues": [
+                        {
+                          "name": "shape",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "count",
+                          "ioValue": 5
+                        },
+                        {
+                          "name": "distX",
+                          "ioValue": 20
+                        },
+                        {
+                          "name": "distY",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "distZ",
+                          "ioValue": 0
+                        }
+                      ],
+                      "interpreterVersion": 1,
+                      "code": "\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(\n  shape: Assembly,\n  count: number = 5,\n  distX: number = 10,\n  distY: number = 0,\n  distZ: number = 0           \n) {\n  let shapesArray = [];\n  for (let i = 0; i < count; i++) {\n    const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i)\n        leaf.plane = leaf.plane.translateZ(distZ * i)\n      } else {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i)\n      }\n      return leaf;\n    })\n    shapesArray.push(offsetAssembly)\n  }\n  return shapesArray;\n}\n",
+                      "compiledCode": "\"use strict\";\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(shape, count = 5, distX = 10, distY = 0, distZ = 0) {\n    let shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i);\n                leaf.plane = leaf.plane.translateZ(distZ * i);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i);\n            }\n            return leaf;\n        });\n        shapesArray.push(offsetAssembly);\n    }\n    return shapesArray;\n}\n"
+                    },
+                    {
+                      "atomType": "Code",
+                      "x": 0.4012,
+                      "y": 0.6829,
+                      "uniqueID": "id-14832",
+                      "ioValues": [
+                        {
+                          "name": "shape",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "count",
+                          "ioValue": 4
+                        },
+                        {
+                          "name": "distX",
+                          "ioValue": 188
+                        },
+                        {
+                          "name": "distY",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "distZ",
+                          "ioValue": 0
+                        }
+                      ],
+                      "interpreterVersion": 1,
+                      "code": "\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(\n  shape: Assembly,\n  count: number = 5,\n  distX: number = 10,\n  distY: number = 0,\n  distZ: number = 0\n) {\n  let shapesArray = [];\n  for (let i = 0; i < count; i++) {\n    const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i)\n        leaf.plane = leaf.plane.translateZ(distZ * i)\n      } else {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i)\n      }\n      return leaf;\n    })\n    shapesArray.push(offsetAssembly)\n  }\n  return shapesArray;\n}\n",
+                      "compiledCode": "\"use strict\";\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(shape, count = 5, distX = 10, distY = 0, distZ = 0) {\n    let shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i);\n                leaf.plane = leaf.plane.translateZ(distZ * i);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i);\n            }\n            return leaf;\n        });\n        shapesArray.push(offsetAssembly);\n    }\n    return shapesArray;\n}\n"
+                    },
+                    {
+                      "atomType": "Move",
+                      "x": 0.459,
+                      "y": 0.4143,
+                      "uniqueID": "id-14833",
+                      "ioValues": [
+                        {
+                          "name": "geometry",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "xDist",
+                          "ioValue": 3
+                        },
+                        {
+                          "name": "yDist",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "zDist",
+                          "ioValue": 9
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Assembly",
+                      "x": 0.5247,
+                      "y": 0.4743,
+                      "uniqueID": "id-14834",
+                      "ioValues": [
+                        {
+                          "name": "makeDisjoint",
+                          "ioValue": true
+                        },
+                        {
+                          "name": "Shape 1",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Shape 2",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        }
+                      ]
+                    },
+                    {
+                      "atomType": "Code",
+                      "x": 0.679,
+                      "y": 0.2171,
+                      "uniqueID": "id-14835",
+                      "ioValues": [
+                        {
+                          "name": "Shape",
+                          "ioValue": "__GEOMETRY_INPUT__"
+                        },
+                        {
+                          "name": "Number",
+                          "ioValue": 5
+                        },
+                        {
+                          "name": "distX",
+                          "ioValue": 10
+                        },
+                        {
+                          "name": "distY",
+                          "ioValue": 0
+                        },
+                        {
+                          "name": "distZ",
+                          "ioValue": 0
+                        }
+                      ],
+                      "interpreterVersion": 0,
+                      "code": "// Example Code\nconst Inputs = [\n  { inputName: \"Shape\", type: \"geometry\", defaultValue: null },\n  { inputName: \"Number\", type: \"number\", defaultValue: 5 },\n  { inputName: \"distX\", type: \"number\", defaultValue: 10 },\n    { inputName: \"distY\", type: \"number\", defaultValue: 0 },\n    { inputName: \"distZ\", type: \"number\", defaultValue: 0 }\n];\n\nlet shapesArray = [];\nfor (let i = 0; i < Number; i++) {\n    let rotatedShape = await Move(Shape, distX * i, distY * i,distZ * i);\n    shapesArray.push(rotatedShape);\n}\n\nlet assembledShape = await Assembly(shapesArray)\n\nreturn assembledShape;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n    /**\n    To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n    If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n    Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n    https://replicad.xyz/docs/introapp/UserGuide.html \n    Return a replicad object that includes geometry, color, tags and plane. \n\n\n    Example Code Atom:\n\n      Inputs:[shape, x];\n\n      let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n\n      return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n\n      - See more examples at _______ \n\n\n    */\n"
+                    }
+                  ],
+                  "allConnectors": [
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-14823",
+                      "ap2ID": "id-14830"
+                    },
+                    {
+                      "ap2Name": "count",
+                      "ap1ID": "id-14824",
+                      "ap2ID": "id-14832"
+                    },
+                    {
+                      "ap2Name": "shape",
+                      "ap1ID": "id-14825",
+                      "ap2ID": "id-14832"
+                    },
+                    {
+                      "ap2Name": "distX",
+                      "ap1ID": "id-14826",
+                      "ap2ID": "id-14832"
+                    },
+                    {
+                      "ap2Name": "distY",
+                      "ap1ID": "id-14827",
+                      "ap2ID": "id-14832"
+                    },
+                    {
+                      "ap2Name": "distZ",
+                      "ap1ID": "id-14828",
+                      "ap2ID": "id-14832"
+                    },
+                    {
+                      "ap2Name": "geometry",
+                      "ap1ID": "id-14830",
+                      "ap2ID": "id-14833"
+                    },
+                    {
+                      "ap2Name": "Shape 2",
+                      "ap1ID": "id-14830",
+                      "ap2ID": "id-14834"
+                    },
+                    {
+                      "ap2Name": "number or geometry",
+                      "ap1ID": "id-14832",
+                      "ap2ID": "id-14822"
+                    },
+                    {
+                      "ap2Name": "Shape 1",
+                      "ap1ID": "id-14833",
+                      "ap2ID": "id-14834"
+                    },
+                    {
+                      "ap2Name": "shape",
+                      "ap1ID": "id-14834",
+                      "ap2ID": "id-14831"
+                    }
+                  ],
+                  "parentRepo": {
+                    "owner": "alzatin",
+                    "repoName": "Linear-Pattern",
+                    "privateRepo": false,
+                    "dateModified": "2026-06-03T16:57:00Z"
+                  },
+                  "lastReloadedFromGithubAt": 1797690442547,
+                  "unitsKey": "MM",
+                  "fileTypeVersion": 1,
+                  "scaleToProjectUnits": true
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.7,
+                  "y": 0.45,
+                  "uniqueID": "id-14885",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": true
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-14748",
+                  "ap2ID": "id-14885"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14751",
+                  "ap2ID": "id-14815"
+                },
+                {
+                  "ap2Name": "Geometry",
+                  "ap1ID": "id-14815",
+                  "ap2ID": "id-14836"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-14836",
+                  "ap2ID": "id-14885"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-14885",
+                  "ap2ID": "id-14746"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Move",
+              "x": 0.5,
+              "y": 0.35,
+              "uniqueID": "id-14891",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 428.15000000000003,
+                  "currentEquation": "(Depth - 355) * 0.67 - 4"
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 10
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.5,
+              "y": 0.65,
+              "uniqueID": "id-14897",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 212.3,
+                  "currentEquation": "(Depth - 355) * 0.34 - 7"
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 40
+                }
+              ]
+            },
+            {
+              "atomType": "Assembly",
+              "x": 0.7,
+              "y": 0.5,
+              "uniqueID": "id-14903",
+              "ioValues": [
+                {
+                  "name": "makeDisjoint",
+                  "ioValue": true
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "Tie_Rod",
+              "ap1ID": "id-14741",
+              "ap2ID": "id-14744"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-14744",
+              "ap2ID": "id-14891"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-14744",
+              "ap2ID": "id-14897"
+            },
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-14891",
+              "ap2ID": "id-14903"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-14897",
+              "ap2ID": "id-14903"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-14903",
+              "ap2ID": "id-14739"
+            }
+          ],
+          "fileTypeVersion": 1
         }
       ],
       "allConnectors": [
@@ -5455,6 +7011,11 @@
           "ap2Name": "geometry",
           "ap1ID": "id-13859",
           "ap2ID": "id-13959"
+        },
+        {
+          "ap2Name": "Tie_Rod",
+          "ap1ID": "id-13859",
+          "ap2ID": "id-14737"
         },
         {
           "ap2Name": "geometry",
@@ -5480,6 +7041,11 @@
           "ap2Name": "number or geometry",
           "ap1ID": "id-14035",
           "ap2ID": "id-13842"
+        },
+        {
+          "ap2Name": "Shape3",
+          "ap1ID": "id-14737",
+          "ap2ID": "id-14035"
         }
       ],
       "fileTypeVersion": 1
