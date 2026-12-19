@@ -62,8 +62,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.1642,
-      "y": 0.247,
+      "x": 0.1676,
+      "y": 0.253,
       "uniqueID": "id-13472",
       "name": "Quilted Cover",
       "ioValues": [
@@ -374,8 +374,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.3818,
-          "y": 0.631,
+          "x": 0.3854,
+          "y": 0.619,
           "uniqueID": "id-14139",
           "name": "Cover Pattern",
           "ioValues": [
@@ -495,8 +495,8 @@
             },
             {
               "atomType": "Code",
-              "x": 0.6622,
-              "y": 0.6369,
+              "x": 0.6639,
+              "y": 0.622,
               "uniqueID": "id-15078",
               "ioValues": [
                 {
@@ -535,8 +535,8 @@
             },
             {
               "atomType": "Export",
-              "x": 0.7993,
-              "y": 0.6726,
+              "x": 0.811,
+              "y": 0.6518,
               "uniqueID": "id-15093",
               "ioValues": [
                 {
@@ -1142,8 +1142,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.2234,
-          "y": 0.2787,
+          "x": 0.258,
+          "y": 0.1786,
           "uniqueID": "id-16520",
           "name": "End Panels",
           "topLevel": false,
@@ -1776,8 +1776,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.4,
-          "y": 0.8,
+          "x": 0.2876,
+          "y": 0.8155,
           "uniqueID": "id-17175",
           "name": "Flat Pieces",
           "ioValues": [
@@ -2217,8 +2217,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.1372,
-      "y": 0.497,
+      "x": 0.1389,
+      "y": 0.5089,
       "uniqueID": "id-13633",
       "name": "Foam Core",
       "ioValues": [
@@ -5301,8 +5301,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.1284,
-      "y": 0.6994,
+      "x": 0.1323,
+      "y": 0.7024,
       "uniqueID": "id-13840",
       "name": "Button Tufting",
       "ioValues": [
