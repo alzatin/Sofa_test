@@ -8860,6 +8860,14 @@
       "uniqueID": "id-16012",
       "name": "(Width * Sections - 80 - 272 * (Left_Arm + Right_Arm)) / (Columns * Sections - Left_Arm - Right_Arm)",
       "currentEquation": "(Width * Sections - 80 - 272 * (Left_Arm + Right_Arm)) / (Columns * Sections - Left_Arm - Right_Arm)"
+    },
+    {
+      "atomType": "Equation",
+      "x": 0.72,
+      "y": 0.8,
+      "uniqueID": "id-17239",
+      "name": "'Current size: ' + Sections + ' × ' + Width + ' mm long, ' + Depth + ' mm deep, ' + Height + ' mm high.'",
+      "currentEquation": "'Current size: ' + Sections + ' × ' + Width + ' mm long, ' + Depth + ' mm deep, ' + Height + ' mm high.'"
     }
   ],
   "allConnectors": [
@@ -8992,6 +9000,11 @@
       "ap2Name": "Column_Width",
       "ap1ID": "id-16012",
       "ap2ID": "id-13840"
+    },
+    {
+      "ap2Name": "value",
+      "ap1ID": "id-17239",
+      "ap2ID": "id-15099"
     }
   ],
   "unitsKey": "MM",
