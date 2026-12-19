@@ -2,18 +2,22 @@
 # Bill Of Materials 
  |Part|Number Needed|Price|Source| 
  |----|----------|-----|-----|
-|Cover fabric: soft upholstery velvet with no stiff backing, 300 to 400 g/m², 137 cm (54 in) wide, per yard|5|$0.00||
-|Wadding: polyester batting, 480 g/m² (14 oz/yd²), about 40 mm (1.5 in) thick, 137 cm (54 in) wide, per yard|5|$0.00||
-|Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard|5|$0.00||
-|Bottom cloth: strong plain cotton canvas, about 300 g/m² (9 oz/yd²), cut to 970 × 950 mm (38.2 × 37.4 in)|1|$0.00||
-|Zip: heavy chain zip (size 8 or 10) sold by length, with two sliders, 2.8 m (3.1 yd)|1|$0.00||
-|12 mm hardwood dowel, cut to 900 mm (tufting rod)|3|$0.00||
-|25 mm fabric-covered upholstery button with loop back|8|$0.00||
-|Waxed button-tufting twine, 600 mm length|4|$0.00||
-|Waxed button-tufting twine, 1 m length|4|$0.00||
-|Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 940 × 910 × 196 mm (37 × 35.8 × 7.7 in)|1|$0.00|https://foamorder.com/foam/upholstery-sheets|
-|Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 940 × 480 × 190 mm (37 × 18.9 × 7.5 in)|1|$0.00|https://foamorder.com/foam/upholstery-sheets|
-|Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 940 × 720 × 70 mm (37 × 28.3 × 2.8 in)|1|$90.14|https://perfectfit.com/products/high-resiliency-foam-sheets|
-|Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 940 × 675 × 75 mm (37 × 26.6 × 3 in)|1|$90.55|https://perfectfit.com/products/high-resiliency-foam-sheets|
-|Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 940 × 380 × 30 mm (37 × 15 × 1.2 in)|1|$0.00|https://www.foambymail.com/product/super-soft-foam.html|
-|Total: |41|$180.69| |
+|Cover fabric: soft upholstery velvet with no stiff backing, 300 to 400 g/m², 137 cm (54 in) wide, per yard|11|$0.00||
+|Wadding: polyester batting, 480 g/m² (14 oz/yd²), about 40 mm (1.5 in) thick, 137 cm (54 in) wide, per yard|11|$0.00||
+|Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard|11|$0.00||
+|Bottom cloth: strong plain cotton canvas, about 300 g/m² (9 oz/yd²), cut to 1990 × 950 mm (78.3 × 37.4 in)|1|$0.00||
+|Zip: heavy chain zip (size 8 or 10) sold by length, with two sliders, 3.8 m (4.2 yd)|1|$0.00||
+|12 mm hardwood dowel, cut to 1000 mm (tufting rod)|6|$0.00||
+|25 mm fabric-covered upholstery button with loop back|18|$0.00||
+|Waxed button-tufting twine, 600 mm length|10|$0.00||
+|12 mm hardwood dowel, cut to 530 mm (tufting rod)|1|$0.00||
+|Waxed button-tufting twine, 1 m length|8|$0.00||
+|Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 978 × 910 × 196 mm (38.5 × 35.8 × 7.7 in)|2|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 978 × 480 × 190 mm (38.5 × 18.9 × 7.5 in)|2|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|Arm block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 720 × 480 × 190 mm (28.3 × 18.9 × 7.5 in)|1|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 883 × 720 × 70 mm (34.7 × 28.3 × 2.8 in)|2|$84.63|https://perfectfit.com/products/high-resiliency-foam-sheets|
+|Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 355 × 60 mm (26.6 × 14 × 2.4 in)|1|$27.37|https://perfectfit.com/products/high-resiliency-foam-sheets|
+|Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 868 × 675 × 75 mm (34.2 × 26.6 × 3 in)|2|$83.56|https://perfectfit.com/products/high-resiliency-foam-sheets|
+|Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 868 × 380 × 30 mm (34.2 × 15 × 1.2 in)|2|$0.00|https://www.foambymail.com/product/super-soft-foam.html|
+|Arm cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 720 × 380 × 30 mm (28.3 × 15 × 1.2 in)|1|$0.00|https://www.foambymail.com/product/super-soft-foam.html|
+|Total: |91|$195.56| |

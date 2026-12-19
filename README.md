@@ -85,7 +85,7 @@ Download the pattern again after changing the size.
 - [Bultex foam data sheet, used to convert the firmness](https://www.mamoussesurmesure.com/media/pdf/Bultex%2032.pdf)
 
 
-Current size: 1 × 1020 mm long, 1000 mm deep, 740 mm high.
+Current size: 2 × 1020 mm long, 1000 mm deep, 740 mm high.
 
 
 
