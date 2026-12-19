@@ -13,6 +13,9 @@
 - **Columns** (number)
 - **Puff_Allowance** (number)
 - **Seam_Allowance** (number)
+- **Sections** (number)
+- **Left_Arm** (boolean)
+- **Right_Arm** (boolean)
 
 
 
