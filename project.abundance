@@ -8788,7 +8788,7 @@
     {
       "atomType": "Input",
       "x": 0.0253,
-      "y": 0.7056,
+      "y": 0.6875,
       "uniqueID": "id-14130",
       "name": "Seam_Allowance",
       "type": "number",
