@@ -17,5 +17,53 @@
 
 
 
- 
+ # Single-seat foam sofa
+
+Based on the Ligne Roset Kashima. There is no frame: foam blocks are glued together, a quilted cover goes over them, and buttons pull the cover into the foam. The layout inside was worked out from photos, and nothing has been built yet. Try the foam and the quilting on small samples before buying everything.
+
+## Changing the size
+
+Change Width, Depth, Height, Seat_Height and Columns at the top level. The foam sizes, the amount of fabric, the buttons and the sewing pattern all follow. Each quilted square is (Width - 80) / Columns wide, 188 mm at the default size.
+
+## Foam
+
+| Part | Foam | Why |
+|---|---|---|
+| Base block | Firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD | Holds the shape and carries the rest |
+| Back block | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD | Stands up on its own but gives when you lean back |
+| Seat cushion and seat rim | High-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD | Takes your weight and springs back |
+| Back cushion | Very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD | Lets the buttons sink in |
+
+ILD says how firm foam is. Higher is firmer. Ligne Roset lists two foams for the structure (21 and 28 kg/m³) and two for the seat and back (36 and 26 kg/m³), but not which block uses which. That split is a guess, and the ILD numbers are converted from its firmness figures with an estimate.
+
+## Cover
+
+Three layers are quilted together before the cover is sewn:
+
+- **Fabric:** soft upholstery velvet, 300 to 400 g/m², with no stiff coating on the back.
+- **Wadding:** polyester, 480 g/m² (14 oz/yd²), about 40 mm thick when loose. Two layers of 7 oz/yd² also work.
+- **Liner:** thin, tightly woven cloth that does not stretch, 100 to 150 g/m². Because it does not stretch, the puff goes outwards.
+
+The pieces are cut 7% larger than the finished cover (Puff_Allowance), which should make each square puff up about 30 mm. This is an estimate. Sew the test square on the guide sheet first, and change Puff_Allowance if it comes out too flat or too full.
+
+## Buttons
+
+The back has covered buttons that show, tied to a rod inside the back block. The seat has flat buttons hidden under the cover, where the quilting lines cross. Twine pulls each of them down to one of two rods under the base.
+
+## Printing the sewing pattern
+
+1. Open Quilted Cover, then Cover Pattern, and select the Export atom.
+2. Press Download File. Take ".txt" off the end of the file name, so that it ends in ".html".
+3. Open the file in Chrome and print it at 100%, or save it as a PDF for a print shop. The sheets are 1219 x 914 mm, for a 36 in roll, and get longer for wide sofas.
+4. Check that the line at the bottom of each sheet measures 100 mm.
+
+Download it again after changing the size.
+
+## Sources
+
+- [Kashima armchair, Ligne Roset](https://www.ligne-roset.com/us/p/armchairs/armchair-kashima-4757)
+- [Foams used in the Kashima, UK tearsheet](https://ligne-roset-westend.co.uk/wp-content/uploads/specs/kashima-sofa-tearsheet.pdf)
+- [Bultex foam data sheet, used to convert the firmness](https://www.mamoussesurmesure.com/media/pdf/Bultex%2032.pdf)
+
+
 
