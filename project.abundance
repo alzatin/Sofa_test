@@ -190,11 +190,31 @@
                 {
                   "name": "nest",
                   "ioValue": 120
+                },
+                {
+                  "name": "sections",
+                  "ioValue": 1,
+                  "currentEquation": "Sections"
+                },
+                {
+                  "name": "ridge",
+                  "ioValue": 0.6,
+                  "currentEquation": "0.6"
+                },
+                {
+                  "name": "leftArm",
+                  "ioValue": false,
+                  "currentEquation": "Left_Arm"
+                },
+                {
+                  "name": "rightArm",
+                  "ioValue": false,
+                  "currentEquation": "Right_Arm"
                 }
               ],
               "interpreterVersion": 1,
-              "code": "/**\n * Main quilted panel of the cover. One piece runs up the front, over the seat\n * and back, and down the rear. Each column is a smooth loft from a stitched\n * seam, through a puffed middle, to the next seam.\n */\nfunction run(\n  width: number = 940,\n  depth: number = 1000,\n  height: number = 740,\n  armHeight: number = 430, // the front edge of the seat puffs up to about 50 below this\n  columns: number = 5,\n  puff: number = 40, // how far the quilting stands out from its seams\n  nest: number = 120, // how far the back of the seat sinks below the arms\n): Assembly {\n  const D = depth, H = height, A = armHeight;\n  const back = D - 355; // front of the backrest\n  // Cross seams seen from the side: [y, z, how y and z shift in the sunken middle]\n  const seams = [\n    [0, 0, 0, 0], [0, A * 0.48, 0, 0], [15, A - 13, 0, -0.18],\n    [back * 0.34, A, 0, -0.65], [back * 0.67, A, 0, -0.9], [back, A, 0.19, -1],\n    [back + 8, A + (H - A) * 0.1, 0.21, 0], // button row\n    [back + 20, H - 120, 0.16, 0],\n    [D - 15, H - 2, 0, 0], [D, H * 0.73, 0, 0], [D, A - puff, 0, 0],\n    [D, A * 0.48, 0, 0], [D, 0, 0, 0],\n  ];\n  const last = seams.length - 1;\n  const roll = 7; // the span that rolls over the top of the backrest\n\n  /** Outline of the panel at x. sink: 0 at the arms, 1 in the middle. */\n  const section = (x: number, sink: number, middle: boolean) => {\n    const inset = puff * (middle ? 0.5 : 1);\n    const bulge = puff * (middle ? 0.5 : 0.25);\n    const raw = seams.map(([y, z, dy, dz]) => [y + dy * nest * sink, z + dz * nest * sink]);\n    const pts = raw.map((p, i) => {\n      if (i === 0) return [p[0] + inset, 0];\n      if (i === last) return [p[0] - inset, 0];\n      const a = raw[i - 1], b = raw[i + 1];\n      const len = Math.hypot(b[0] - a[0], b[1] - a[1]);\n      return [p[0] + (inset * (b[1] - a[1])) / len, p[1] - (inset * (b[0] - a[0])) / len];\n    });\n    let pen = replicad.draw(pts[0]);\n    for (let i = 0; i < last; i++) {\n      const a = pts[i], b = pts[i + 1];\n      const dy = b[0] - a[0], dz = b[1] - a[1];\n      const k = ((4 / 3) * bulge) / Math.hypot(dy, dz);\n      let c1 = [a[0] + dy / 3 - dz * k, a[1] + dz / 3 + dy * k];\n      let c2 = [b[0] - dy / 3 - dz * k, b[1] - dz / 3 + dy * k];\n      if (i === roll) {\n        c1 = [a[0] - 15, b[1] + 1.5 * bulge];\n        c2 = [a[0] + dy * 0.45, b[1] + 2 * bulge];\n      }\n      pen = pen.cubicBezierCurveTo(b, c1, c2);\n    }\n    return pen.close().sketchOnPlane(\"YZ\", x);\n  };\n\n  const w = width / columns;\n  const x = (i: number) => (i - columns / 2) * w;\n  const sink = (i: number) => Math.min(1, i, columns - i);\n  let panel: any = null;\n  for (let i = 0; i < columns; i++) {\n    const column = section(x(i), sink(i), false).loftWith(\n      [\n        section(x(i + 0.5), Math.pow(sink(i + 0.5), 0.7), true),\n        section(x(i + 1), sink(i + 1), false),\n      ],\n      { ruled: false },\n    );\n    panel = panel ? panel.fuse(column) : column;\n  }\n  return new Assembly({ geometry: panel, color: \"#7B5239\", tags: [\"cover\"] });\n}",
-              "compiledCode": "\"use strict\";\n/**\n * Main quilted panel of the cover. One piece runs up the front, over the seat\n * and back, and down the rear. Each column is a smooth loft from a stitched\n * seam, through a puffed middle, to the next seam.\n */\nfunction run(width = 940, depth = 1000, height = 740, armHeight = 430, // the front edge of the seat puffs up to about 50 below this\ncolumns = 5, puff = 40, // how far the quilting stands out from its seams\nnest = 120) {\n    const D = depth, H = height, A = armHeight;\n    const back = D - 355; // front of the backrest\n    // Cross seams seen from the side: [y, z, how y and z shift in the sunken middle]\n    const seams = [\n        [0, 0, 0, 0], [0, A * 0.48, 0, 0], [15, A - 13, 0, -0.18],\n        [back * 0.34, A, 0, -0.65], [back * 0.67, A, 0, -0.9], [back, A, 0.19, -1],\n        [back + 8, A + (H - A) * 0.1, 0.21, 0], // button row\n        [back + 20, H - 120, 0.16, 0],\n        [D - 15, H - 2, 0, 0], [D, H * 0.73, 0, 0], [D, A - puff, 0, 0],\n        [D, A * 0.48, 0, 0], [D, 0, 0, 0],\n    ];\n    const last = seams.length - 1;\n    const roll = 7; // the span that rolls over the top of the backrest\n    /** Outline of the panel at x. sink: 0 at the arms, 1 in the middle. */\n    const section = (x, sink, middle) => {\n        const inset = puff * (middle ? 0.5 : 1);\n        const bulge = puff * (middle ? 0.5 : 0.25);\n        const raw = seams.map(([y, z, dy, dz]) => [y + dy * nest * sink, z + dz * nest * sink]);\n        const pts = raw.map((p, i) => {\n            if (i === 0)\n                return [p[0] + inset, 0];\n            if (i === last)\n                return [p[0] - inset, 0];\n            const a = raw[i - 1], b = raw[i + 1];\n            const len = Math.hypot(b[0] - a[0], b[1] - a[1]);\n            return [p[0] + (inset * (b[1] - a[1])) / len, p[1] - (inset * (b[0] - a[0])) / len];\n        });\n        let pen = replicad.draw(pts[0]);\n        for (let i = 0; i < last; i++) {\n            const a = pts[i], b = pts[i + 1];\n            const dy = b[0] - a[0], dz = b[1] - a[1];\n            const k = ((4 / 3) * bulge) / Math.hypot(dy, dz);\n            let c1 = [a[0] + dy / 3 - dz * k, a[1] + dz / 3 + dy * k];\n            let c2 = [b[0] - dy / 3 - dz * k, b[1] - dz / 3 + dy * k];\n            if (i === roll) {\n                c1 = [a[0] - 15, b[1] + 1.5 * bulge];\n                c2 = [a[0] + dy * 0.45, b[1] + 2 * bulge];\n            }\n            pen = pen.cubicBezierCurveTo(b, c1, c2);\n        }\n        return pen.close().sketchOnPlane(\"YZ\", x);\n    };\n    const w = width / columns;\n    const x = (i) => (i - columns / 2) * w;\n    const sink = (i) => Math.min(1, i, columns - i);\n    let panel = null;\n    for (let i = 0; i < columns; i++) {\n        const column = section(x(i), sink(i), false).loftWith([\n            section(x(i + 0.5), Math.pow(sink(i + 0.5), 0.7), true),\n            section(x(i + 1), sink(i + 1), false),\n        ], { ruled: false });\n        panel = panel ? panel.fuse(column) : column;\n    }\n    return new Assembly({ geometry: panel, color: \"#7B5239\", tags: [\"cover\"] });\n}\n"
+              "code": "/**\n * Quilted cover of the sofa in one piece: up the front, over the seat and\n * back, and down the rear. Each column is a smooth loft from a stitched seam,\n * through a puffed middle, to the next seam. A raised arm is the backrest\n * turned around a mitred corner.\n */\nfunction run(\n  width: number = 940,\n  depth: number = 1000,\n  height: number = 740,\n  armHeight: number = 430, // the front edge of the seat puffs up to about 50 below this\n  columns: number = 5, // over the whole length\n  puff: number = 40, // how far the quilting stands out from its seams\n  nest: number = 120, // how far the back of the seat sinks below the low ends\n  sections: number = 1, // seats side by side, with a raised separator between them\n  ridge: number = 0.6, // height of a separator: 0 is level with the seat, 1 with the low ends\n  leftArm: number = 0, // 1 for a raised arm on the left, seen from the front\n  rightArm: number = 0,\n): Assembly {\n  type P = number[];\n  const D = depth, H = height, A = armHeight;\n  const back = D - 355; // front of the backrest\n  // Cross seams seen from the side: [y, z, how y and z shift in the sunken middle]\n  const seams = [\n    [0, 0, 0, 0], [0, A * 0.48, 0, 0], [15, A - 13, 0, -0.18],\n    [back * 0.34, A, 0, -0.65], [back * 0.67, A, 0, -0.9], [back, A, 0.19, -1],\n    [back + 8, A + (H - A) * 0.1, 0.21, 0], // button row\n    [back + 20, H - Math.min(120, (H - A) * 0.4), 0.16, 0],\n    [D - 15, H - 2, 0, 0], [D, H * 0.73, 0, 0], [D, A - puff, 0, 0],\n    [D, A * 0.48, 0, 0], [D, 0, 0, 0],\n  ];\n  const last = seams.length - 1;\n  const crease = 5, roll = 7; // seam between seat and backrest; span that rolls over the top\n\n  /** Where the cross seams are. seat and lean: how far each sinks there, 0 to 1. */\n  const corners = (seat: number, lean: number, middle = false): P[] => {\n    const inset = puff * (middle ? 0.5 : 1);\n    const raw = seams.map(([y, z, dy, dz]) => [y + dy * nest * lean, z + dz * nest * seat]);\n    return raw.map((p, i) => {\n      if (i === 0) return [p[0] + inset, 0];\n      if (i === last) return [p[0] - inset, 0];\n      const a = raw[i - 1], b = raw[i + 1];\n      const len = Math.hypot(b[0] - a[0], b[1] - a[1]);\n      return [p[0] + (inset * (b[1] - a[1])) / len, p[1] - (inset * (b[0] - a[0])) / len];\n    });\n  };\n  /** The puffed curve from each cross seam to the next: start, two handles, end. */\n  const curves = (pts: P[], bulge: number): P[][] => pts.slice(1).map((b, i) => {\n    const a = pts[i], dy = b[0] - a[0], dz = b[1] - a[1], k = ((4 / 3) * bulge) / Math.hypot(dy, dz);\n    if (i === roll) return [a, [a[0] - 15, b[1] + 1.5 * bulge], [a[0] + dy * 0.45, b[1] + 2 * bulge], b];\n    return [a, [a[0] + dy / 3 - dz * k, a[1] + dz / 3 + dy * k], [b[0] - dy / 3 - dz * k, b[1] - dz / 3 + dy * k], b];\n  });\n  /** Outline at x, or from the crease over the backrest only. */\n  const section = (x: number, pts: P[], middle = false, from = 0) => {\n    let pen: any = replicad.draw((from ? [pts[from][0], 0] : pts[0]) as any);\n    if (from) pen = pen.lineTo(pts[from]);\n    for (const [, c1, c2, b] of curves(pts, puff * (middle ? 0.5 : 0.25)).slice(from)) pen = pen.cubicBezierCurveTo(b, c1, c2);\n    return pen.close().sketchOnPlane(\"YZ\", x);\n  };\n  const loft = (a: any, b: any, c: any) => a.loftWith([b, c], { ruled: false });\n  // Neighbouring lofts share a whole face, so they can be glued, which is much quicker than a full fuse\n  const glue = (shapes: any[]): any => {\n    if (shapes.length < 2) return shapes[0];\n    const half = shapes.length >> 1;\n    return glue(shapes.slice(0, half)).fuse(glue(shapes.slice(half)), { optimisation: \"sameFace\" });\n  };\n\n  // ---- The long strip. A raised arm takes the place of the last column.\n  const deep = corners(1, 1), [foldY, foldZ] = deep[crease];\n  const outer = width / 2 + puff, thick = D - foldY; // an arm is as thick as the backrest\n  const n = columns - leftArm - rightArm;\n  const x0 = leftArm ? thick - outer : -width / 2, x1 = rightArm ? outer - thick : width / 2;\n  const x = (i: number) => x0 + ((x1 - x0) * i) / n;\n  const ridges = Array.from({ length: sections - 1 }, (_, k) => ((k + 1) * columns) / sections - leftArm);\n  const lean = (i: number) => Math.min(1, leftArm ? 1 : i, rightArm ? 1 : n - i);\n  const seat = (i: number) => ridges.reduce((sink, at) => Math.min(sink, 1 - ridge * Math.max(0, 1 - Math.abs(i - at))), lean(i));\n  const line = (i: number) => section(x(i), corners(seat(i), lean(i)));\n  const middle = (i: number) => section(x(i), corners(Math.pow(seat(i), 0.7), Math.pow(lean(i), 0.7), true), true);\n  let cover = glue(Array.from({ length: n }, (_, i) => loft(line(i), middle(i + 0.5), line(i + 1))));\n\n  // ---- A raised arm, built as more backrest and then turned around the corner.\n  // Column seams of that backrest: [distance from its end, height of the crease]\n  const stops = [[thick, foldZ], ...[4, 3, 2].map((r) => [D - deep[r][0], deep[r][1]])];\n  const creased = (z: number, mid = false) => corners(1, 1, mid).map((p, r) => (r === crease ? [foldY, z] : p));\n  if (leftArm || rightArm) {\n    const along = (u: number, z: number, mid = false) => section(outer - u, creased(z, mid), mid, crease);\n    const lofts = (stops: P[]) => stops.slice(1).map(([u, z], i) => {\n      const [v, w] = stops[i];\n      return loft(along(v, w), along((u + v) / 2, (z + w) / 2 + (z === w ? 0 : puff / 4), true), along(u, z));\n    });\n    const wedge = (replicad.draw([outer - thick - 60, D - thick - 60]) as any).lineTo([outer + 60, D + 60]).lineTo([outer + 60, D - thick - 60])\n      .close().sketchOnPlane(\"XY\", -10).extrude(H + 200);\n    const corner = glue(lofts([[0, foldZ], [thick / 2, foldZ], [thick, foldZ]])).cut(wedge);\n    const arm = glue([corner, ...lofts(stops)]).mirror([Math.SQRT1_2, -Math.SQRT1_2, 0], [outer, D, 0]);\n    const end = corner.fuse(arm);\n    if (rightArm) cover = cover.fuse(end.clone());\n    if (leftArm) cover = cover.fuse(end.mirror(\"YZ\"));\n  }\n\n  // ---- The seams as points, for the sewing pattern: straight from corner to\n  // corner, except where they roll over the top. Arms are given as backrest.\n  const trace = (at: (y: number, z: number) => number, pts: P[]) => curves(pts, puff * 0.25).map(([a, c, d, b], i) =>\n    (i === roll ? Array.from({ length: 25 }, (_, k) => k / 24) : [0, 1]).map((t) => {\n      const [y, z] = [0, 1].map((k) => (1 - t) ** 3 * a[k] + 3 * (1 - t) ** 2 * t * c[k] + 3 * (1 - t) * t * t * d[k] + t ** 3 * b[k]);\n      return [at(y, z), y, z];\n    }));\n  const pattern = {\n    strip: Array.from({ length: n + 1 }, (_, i) => trace(() => x(i), corners(seat(i), lean(i)))),\n    // The front of the arm leans by a few mm, from the front of the seat down to the front edge of the bottom\n    arm: stops.slice().reverse().map(([u, z], i) => trace((_, h) => outer - u + (i ? 0 : (puff - D + u) * Math.max(0, 1 - h / z)), creased(z))),\n    corner: trace((y) => outer - D + y, deep), // where arm and backrest meet\n    half: outer - thick / 2, ridges, left: leftArm, right: rightArm,\n  };\n  return new Assembly({ geometry: cover, color: \"#A8754F\", tags: [\"cover\"], metadata: { pattern } });\n}\n",
+              "compiledCode": "\"use strict\";\n/**\n * Quilted cover of the sofa in one piece: up the front, over the seat and\n * back, and down the rear. Each column is a smooth loft from a stitched seam,\n * through a puffed middle, to the next seam. A raised arm is the backrest\n * turned around a mitred corner.\n */\nfunction run(width = 940, depth = 1000, height = 740, armHeight = 430, // the front edge of the seat puffs up to about 50 below this\ncolumns = 5, // over the whole length\npuff = 40, // how far the quilting stands out from its seams\nnest = 120, // how far the back of the seat sinks below the low ends\nsections = 1, // seats side by side, with a raised separator between them\nridge = 0.6, // height of a separator: 0 is level with the seat, 1 with the low ends\nleftArm = 0, // 1 for a raised arm on the left, seen from the front\nrightArm = 0) {\n    const D = depth, H = height, A = armHeight;\n    const back = D - 355; // front of the backrest\n    // Cross seams seen from the side: [y, z, how y and z shift in the sunken middle]\n    const seams = [\n        [0, 0, 0, 0], [0, A * 0.48, 0, 0], [15, A - 13, 0, -0.18],\n        [back * 0.34, A, 0, -0.65], [back * 0.67, A, 0, -0.9], [back, A, 0.19, -1],\n        [back + 8, A + (H - A) * 0.1, 0.21, 0], // button row\n        [back + 20, H - Math.min(120, (H - A) * 0.4), 0.16, 0],\n        [D - 15, H - 2, 0, 0], [D, H * 0.73, 0, 0], [D, A - puff, 0, 0],\n        [D, A * 0.48, 0, 0], [D, 0, 0, 0],\n    ];\n    const last = seams.length - 1;\n    const crease = 5, roll = 7; // seam between seat and backrest; span that rolls over the top\n    /** Where the cross seams are. seat and lean: how far each sinks there, 0 to 1. */\n    const corners = (seat, lean, middle = false) => {\n        const inset = puff * (middle ? 0.5 : 1);\n        const raw = seams.map(([y, z, dy, dz]) => [y + dy * nest * lean, z + dz * nest * seat]);\n        return raw.map((p, i) => {\n            if (i === 0)\n                return [p[0] + inset, 0];\n            if (i === last)\n                return [p[0] - inset, 0];\n            const a = raw[i - 1], b = raw[i + 1];\n            const len = Math.hypot(b[0] - a[0], b[1] - a[1]);\n            return [p[0] + (inset * (b[1] - a[1])) / len, p[1] - (inset * (b[0] - a[0])) / len];\n        });\n    };\n    /** The puffed curve from each cross seam to the next: start, two handles, end. */\n    const curves = (pts, bulge) => pts.slice(1).map((b, i) => {\n        const a = pts[i], dy = b[0] - a[0], dz = b[1] - a[1], k = ((4 / 3) * bulge) / Math.hypot(dy, dz);\n        if (i === roll)\n            return [a, [a[0] - 15, b[1] + 1.5 * bulge], [a[0] + dy * 0.45, b[1] + 2 * bulge], b];\n        return [a, [a[0] + dy / 3 - dz * k, a[1] + dz / 3 + dy * k], [b[0] - dy / 3 - dz * k, b[1] - dz / 3 + dy * k], b];\n    });\n    /** Outline at x, or from the crease over the backrest only. */\n    const section = (x, pts, middle = false, from = 0) => {\n        let pen = replicad.draw((from ? [pts[from][0], 0] : pts[0]));\n        if (from)\n            pen = pen.lineTo(pts[from]);\n        for (const [, c1, c2, b] of curves(pts, puff * (middle ? 0.5 : 0.25)).slice(from))\n            pen = pen.cubicBezierCurveTo(b, c1, c2);\n        return pen.close().sketchOnPlane(\"YZ\", x);\n    };\n    const loft = (a, b, c) => a.loftWith([b, c], { ruled: false });\n    // Neighbouring lofts share a whole face, so they can be glued, which is much quicker than a full fuse\n    const glue = (shapes) => {\n        if (shapes.length < 2)\n            return shapes[0];\n        const half = shapes.length >> 1;\n        return glue(shapes.slice(0, half)).fuse(glue(shapes.slice(half)), { optimisation: \"sameFace\" });\n    };\n    // ---- The long strip. A raised arm takes the place of the last column.\n    const deep = corners(1, 1), [foldY, foldZ] = deep[crease];\n    const outer = width / 2 + puff, thick = D - foldY; // an arm is as thick as the backrest\n    const n = columns - leftArm - rightArm;\n    const x0 = leftArm ? thick - outer : -width / 2, x1 = rightArm ? outer - thick : width / 2;\n    const x = (i) => x0 + ((x1 - x0) * i) / n;\n    const ridges = Array.from({ length: sections - 1 }, (_, k) => ((k + 1) * columns) / sections - leftArm);\n    const lean = (i) => Math.min(1, leftArm ? 1 : i, rightArm ? 1 : n - i);\n    const seat = (i) => ridges.reduce((sink, at) => Math.min(sink, 1 - ridge * Math.max(0, 1 - Math.abs(i - at))), lean(i));\n    const line = (i) => section(x(i), corners(seat(i), lean(i)));\n    const middle = (i) => section(x(i), corners(Math.pow(seat(i), 0.7), Math.pow(lean(i), 0.7), true), true);\n    let cover = glue(Array.from({ length: n }, (_, i) => loft(line(i), middle(i + 0.5), line(i + 1))));\n    // ---- A raised arm, built as more backrest and then turned around the corner.\n    // Column seams of that backrest: [distance from its end, height of the crease]\n    const stops = [[thick, foldZ], ...[4, 3, 2].map((r) => [D - deep[r][0], deep[r][1]])];\n    const creased = (z, mid = false) => corners(1, 1, mid).map((p, r) => (r === crease ? [foldY, z] : p));\n    if (leftArm || rightArm) {\n        const along = (u, z, mid = false) => section(outer - u, creased(z, mid), mid, crease);\n        const lofts = (stops) => stops.slice(1).map(([u, z], i) => {\n            const [v, w] = stops[i];\n            return loft(along(v, w), along((u + v) / 2, (z + w) / 2 + (z === w ? 0 : puff / 4), true), along(u, z));\n        });\n        const wedge = replicad.draw([outer - thick - 60, D - thick - 60]).lineTo([outer + 60, D + 60]).lineTo([outer + 60, D - thick - 60])\n            .close().sketchOnPlane(\"XY\", -10).extrude(H + 200);\n        const corner = glue(lofts([[0, foldZ], [thick / 2, foldZ], [thick, foldZ]])).cut(wedge);\n        const arm = glue([corner, ...lofts(stops)]).mirror([Math.SQRT1_2, -Math.SQRT1_2, 0], [outer, D, 0]);\n        const end = corner.fuse(arm);\n        if (rightArm)\n            cover = cover.fuse(end.clone());\n        if (leftArm)\n            cover = cover.fuse(end.mirror(\"YZ\"));\n    }\n    // ---- The seams as points, for the sewing pattern: straight from corner to\n    // corner, except where they roll over the top. Arms are given as backrest.\n    const trace = (at, pts) => curves(pts, puff * 0.25).map(([a, c, d, b], i) => (i === roll ? Array.from({ length: 25 }, (_, k) => k / 24) : [0, 1]).map((t) => {\n        const [y, z] = [0, 1].map((k) => (1 - t) ** 3 * a[k] + 3 * (1 - t) ** 2 * t * c[k] + 3 * (1 - t) * t * t * d[k] + t ** 3 * b[k]);\n        return [at(y, z), y, z];\n    }));\n    const pattern = {\n        strip: Array.from({ length: n + 1 }, (_, i) => trace(() => x(i), corners(seat(i), lean(i)))),\n        // The front of the arm leans by a few mm, from the front of the seat down to the front edge of the bottom\n        arm: stops.slice().reverse().map(([u, z], i) => trace((_, h) => outer - u + (i ? 0 : (puff - D + u) * Math.max(0, 1 - h / z)), creased(z))),\n        corner: trace((y) => outer - D + y, deep), // where arm and backrest meet\n        half: outer - thick / 2, ridges, left: leftArm, right: rightArm,\n    };\n    return new Assembly({ geometry: cover, color: \"#A8754F\", tags: [\"cover\"], metadata: { pattern } });\n}\n"
             },
             {
               "atomType": "Input",
@@ -408,115 +428,6 @@
           "fileTypeVersion": 1
         },
         {
-          "atomType": "Molecule",
-          "x": 0.1306,
-          "y": 0.4608,
-          "uniqueID": "id-13494",
-          "name": "Side Panel",
-          "ioValues": [
-            {
-              "name": "Depth",
-              "ioValue": 1000
-            },
-            {
-              "name": "Height",
-              "ioValue": 740
-            },
-            {
-              "name": "Seat_Height",
-              "ioValue": 380
-            }
-          ],
-          "topLevel": false,
-          "allAtoms": [
-            {
-              "atomType": "Output",
-              "x": 0.98,
-              "y": 0.5,
-              "uniqueID": "id-13496",
-              "ioValues": [
-                {
-                  "name": "number or geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Code",
-              "x": 0.1306,
-              "y": 0.5,
-              "uniqueID": "id-13498",
-              "ioValues": [
-                {
-                  "name": "depth",
-                  "ioValue": 1000,
-                  "currentEquation": "Depth"
-                },
-                {
-                  "name": "height",
-                  "ioValue": 740,
-                  "currentEquation": "Height"
-                },
-                {
-                  "name": "armHeight",
-                  "ioValue": 430,
-                  "currentEquation": "Seat_Height + 50"
-                },
-                {
-                  "name": "thickness",
-                  "ioValue": 40
-                },
-                {
-                  "name": "puff",
-                  "ioValue": 34
-                },
-                {
-                  "name": "edge",
-                  "ioValue": 40
-                }
-              ],
-              "interpreterVersion": 1,
-              "code": "/**\n * Quilted side panel: an L of stitched squares that puff outward from x = 0.\n * Each row of squares is a smooth loft from seam, to puffed middle, to seam.\n */\nfunction run(\n  depth: number = 1000,\n  height: number = 740,\n  armHeight: number = 430, // same as the main panel's\n  thickness: number = 40,\n  puff: number = 34,\n  edge: number = 40, // how far the panel stops short of the overall size; match the main panel's puff\n): Assembly {\n  const back = depth - 355;\n  const step = back + 22; // where the backrest starts to rise from the arm\n  const cols = [back * 0.34, back * 0.67, step, depth - 178, depth - edge];\n  const zs = [0, armHeight * 0.48, armHeight - edge, height * 0.73, height - 2 - edge];\n  // Front edge at the bottom, middle and top of each row; the last row rounds over\n  const front = [\n    [edge, edge, edge], [edge, edge, edge],\n    [step, back + 42, back + 46], [back + 46, back + 48, back + 115],\n  ];\n  const section = (z: number, y: number[], middle: boolean) => {\n    const base = thickness - puff + (middle ? puff * 0.35 : 0);\n    const bulge = puff * (middle ? 0.65 : 0.2);\n    let pen = replicad.draw([0, y[0]]).lineTo([base, y[0]]);\n    for (let i = 1; i < y.length; i++) {\n      const third = (y[i] - y[i - 1]) / 3, c = base + (4 / 3) * bulge;\n      pen = pen.cubicBezierCurveTo([base, y[i]], [c, y[i - 1] + third], [c, y[i] - third]);\n    }\n    return pen.lineTo([0, y[y.length - 1]]).close().sketchOnPlane(\"XY\", z);\n  };\n  let panel: any = null;\n  for (let r = 0; r < 4; r++) {\n    const rest = r < 2 ? cols : cols.slice(3);\n    const [bottom, middle, top] = front[r].map((y) => [y, ...rest]);\n    const row = section(zs[r], bottom, false).loftWith(\n      [section((zs[r] + zs[r + 1]) / 2, middle, true), section(zs[r + 1], top, false)],\n      { ruled: false },\n    );\n    panel = panel ? panel.fuse(row) : row;\n  }\n  return new Assembly({ geometry: panel, color: \"#7B5239\", tags: [\"cover\"] });\n}",
-              "compiledCode": "\"use strict\";\n/**\n * Quilted side panel: an L of stitched squares that puff outward from x = 0.\n * Each row of squares is a smooth loft from seam, to puffed middle, to seam.\n */\nfunction run(depth = 1000, height = 740, armHeight = 430, // same as the main panel's\nthickness = 40, puff = 34, edge = 40) {\n    const back = depth - 355;\n    const step = back + 22; // where the backrest starts to rise from the arm\n    const cols = [back * 0.34, back * 0.67, step, depth - 178, depth - edge];\n    const zs = [0, armHeight * 0.48, armHeight - edge, height * 0.73, height - 2 - edge];\n    // Front edge at the bottom, middle and top of each row; the last row rounds over\n    const front = [\n        [edge, edge, edge], [edge, edge, edge],\n        [step, back + 42, back + 46], [back + 46, back + 48, back + 115],\n    ];\n    const section = (z, y, middle) => {\n        const base = thickness - puff + (middle ? puff * 0.35 : 0);\n        const bulge = puff * (middle ? 0.65 : 0.2);\n        let pen = replicad.draw([0, y[0]]).lineTo([base, y[0]]);\n        for (let i = 1; i < y.length; i++) {\n            const third = (y[i] - y[i - 1]) / 3, c = base + (4 / 3) * bulge;\n            pen = pen.cubicBezierCurveTo([base, y[i]], [c, y[i - 1] + third], [c, y[i] - third]);\n        }\n        return pen.lineTo([0, y[y.length - 1]]).close().sketchOnPlane(\"XY\", z);\n    };\n    let panel = null;\n    for (let r = 0; r < 4; r++) {\n        const rest = r < 2 ? cols : cols.slice(3);\n        const [bottom, middle, top] = front[r].map((y) => [y, ...rest]);\n        const row = section(zs[r], bottom, false).loftWith([section((zs[r] + zs[r + 1]) / 2, middle, true), section(zs[r + 1], top, false)], { ruled: false });\n        panel = panel ? panel.fuse(row) : row;\n    }\n    return new Assembly({ geometry: panel, color: \"#7B5239\", tags: [\"cover\"] });\n}\n"
-            },
-            {
-              "atomType": "Input",
-              "x": 0.0253,
-              "y": 0.1534,
-              "uniqueID": "id-13555",
-              "name": "Depth",
-              "type": "number",
-              "options": []
-            },
-            {
-              "atomType": "Input",
-              "x": 0.0253,
-              "y": 0.2454,
-              "uniqueID": "id-13558",
-              "name": "Height",
-              "type": "number",
-              "options": []
-            },
-            {
-              "atomType": "Input",
-              "x": 0.0253,
-              "y": 0.3374,
-              "uniqueID": "id-13561",
-              "name": "Seat_Height",
-              "type": "number",
-              "options": []
-            }
-          ],
-          "allConnectors": [
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": "id-13498",
-              "ap2ID": "id-13496"
-            }
-          ],
-          "fileTypeVersion": 1
-        },
-        {
           "atomType": "Input",
           "x": 0.0253,
           "y": 0.1534,
@@ -562,318 +473,6 @@
           "options": []
         },
         {
-          "atomType": "Move",
-          "x": 0.2234,
-          "y": 0.1445,
-          "uniqueID": "id-13564",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": 470,
-              "currentEquation": "(Width - 80) / 2"
-            },
-            {
-              "name": "yDist",
-              "ioValue": 0
-            },
-            {
-              "name": "zDist",
-              "ioValue": 0
-            }
-          ]
-        },
-        {
-          "atomType": "GitHubMolecule",
-          "x": 0.3162,
-          "y": 0.2308,
-          "uniqueID": "id-13583",
-          "name": "Mirror",
-          "ioValues": [
-            {
-              "name": "Shape",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Pivot",
-              "ioValue": 90
-            },
-            {
-              "name": "Plane",
-              "ioValue": "Y",
-              "currentEquation": "Y"
-            }
-          ],
-          "topLevel": false,
-          "allAtoms": [
-            {
-              "atomType": "Output",
-              "x": 0.98,
-              "y": 0.5,
-              "uniqueID": "id-13571",
-              "ioValues": [
-                {
-                  "name": "number or geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Input",
-              "x": 0.0253,
-              "y": 0.1534,
-              "uniqueID": "id-13572",
-              "name": "Shape",
-              "type": "geometry",
-              "options": []
-            },
-            {
-              "atomType": "Code",
-              "x": 0.5916,
-              "y": 0.5807,
-              "uniqueID": "id-13573",
-              "ioValues": [
-                {
-                  "name": "shape",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "pivot",
-                  "ioValue": 90
-                },
-                {
-                  "name": "plane",
-                  "ioValue": "X",
-                  "currentEquation": "X"
-                }
-              ],
-              "interpreterVersion": 0,
-              "code": "\n      const Inputs = [\n       {inputName: \"shape\", type: \"geometry\", defaultValue: null},\n        {inputName: \"pivot\", type: \"number\", defaultValue: 90},\n        {inputName: \"plane\", type: \"string\", defaultValue: \"X\"}\n        \n        ]\n      //This defines the molecules inputs and creates variables with the same names which can be referenced in the code\n\n      //Gets the shape from the library - no need to clone or access geometry directly\n      let importedShape = library[shape]\n\n      const newPlane = new replicad.Plane().pivot(pivot, plane)\n      console.log(importedShape)\n      let mirroredShape = importedShape.geometry[0].mirror(newPlane,(0,0,0))\n\n\n      //Wrap the raw replicad geometry in our assembly format\n      let shape2 = {\n          geometry: [mirroredShape],\n          dimension: \"3D\",\n          tags: [\"createdShape\"],\n          color: '#A3CE5B',\n          plane: newPlane,\n          bom: []\n      }\n    \n      return shape2\n\n      /**\n      Built-in Functions Available:\n      - Move(geometry, x, y, z) - Move a shape in 3D space\n      - Rotate(geometry, x, y, z) - Rotate a shape around X, Y, Z axes (degrees)\n      - Scale(geometry, factor) - Scale a shape by a factor\n      - Assembly([shapes]) - Combine multiple shapes into an assembly\n      - Intersect(shape1, shape2) - Boolean intersection of two shapes\n      - GetBounds(geometry) - Get the bounding box of a shape\n      - Fillet(geometry, radius) - Round edges with specified radius\n      - Chamfer(geometry, size) - Bevel edges with specified size\n\n      To Use the Code Atom, enter your inputs to the input list as an object array:\n      const Inputs = [\n        {inputName: \"shape\", type: \"geometry\", defaultValue: null},\n        {inputName: \"dist\", type: \"number\", defaultValue: 5},\n        {inputName: \"height\", type: \"number\", defaultValue: 10}\n      ]\n\n      Access imported geometry using library[inputName] - the built-in functions handle \n      the complexity of accessing geometry arrays and maintaining metadata automatically.\n\n      Simple Example - Move a shape:\n         const Inputs = [\n          {inputName: \"shape\", type: \"geometry\", defaultValue: null},\n          {inputName: \"x\", type: \"number\", defaultValue: 5}\n        ]\n        let movedShape = await Move(library[shape], x, 0, 0)\n        return movedShape\n      */\n      "
-            },
-            {
-              "atomType": "Rectangle",
-              "x": 0.1558,
-              "y": 0.6584,
-              "uniqueID": "id-13574",
-              "ioValues": [
-                {
-                  "name": "x length",
-                  "ioValue": 10
-                },
-                {
-                  "name": "y length",
-                  "ioValue": 10
-                }
-              ]
-            },
-            {
-              "atomType": "Extrude",
-              "x": 0.272,
-              "y": 0.7981,
-              "uniqueID": "id-13575",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "height",
-                  "ioValue": 1
-                }
-              ]
-            },
-            {
-              "atomType": "Move",
-              "x": 0.4027,
-              "y": 0.7112,
-              "uniqueID": "id-13576",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "xDist",
-                  "ioValue": 0
-                },
-                {
-                  "name": "yDist",
-                  "ioValue": 10
-                },
-                {
-                  "name": "zDist",
-                  "ioValue": 0
-                }
-              ]
-            },
-            {
-              "atomType": "Input",
-              "x": 0.0253,
-              "y": 0.2454,
-              "uniqueID": "id-13577",
-              "name": "Pivot",
-              "type": "number",
-              "options": []
-            },
-            {
-              "atomType": "Assembly",
-              "x": 0.6893,
-              "y": 0.7919,
-              "uniqueID": "id-13578",
-              "ioValues": [
-                {
-                  "name": "makeDisjoint",
-                  "ioValue": true
-                },
-                {
-                  "name": "Shape 1",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Shape 3",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Readme",
-              "x": 0.8063,
-              "y": 0.7236,
-              "uniqueID": "id-13579",
-              "name": "README",
-              "ioValues": [
-                {
-                  "name": "value",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ],
-              "readMeText": "Mirror a given shape",
-              "global": true
-            },
-            {
-              "atomType": "Rotate",
-              "x": 0.4964,
-              "y": 0.7733,
-              "uniqueID": "id-13580",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "x-axis degrees",
-                  "ioValue": 0
-                },
-                {
-                  "name": "y-axis degrees",
-                  "ioValue": 30
-                },
-                {
-                  "name": "z-axis degrees",
-                  "ioValue": 0
-                }
-              ]
-            },
-            {
-              "atomType": "Code",
-              "x": 0.4972,
-              "y": 0.3292,
-              "uniqueID": "id-13581",
-              "ioValues": [
-                {
-                  "name": "shape",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "pivot",
-                  "ioValue": 90
-                },
-                {
-                  "name": "plane",
-                  "ioValue": "Y",
-                  "currentEquation": "X"
-                }
-              ],
-              "interpreterVersion": 0,
-              "code": "\n      const Inputs = [\n       {inputName: \"shape\", type: \"geometry\", defaultValue: null},\n        {inputName: \"pivot\", type: \"number\", defaultValue: 90},\n        {inputName: \"plane\", type: \"string\", defaultValue: \"X\"}\n        \n        ]\n      //This defines the molecules inputs and creates variables with the same names which can be referenced in the code\n\n      //Gets the shape from the library - no need to clone or access geometry directly\n      let importedShape = library[shape]\n\n      const newPlane = new replicad.Plane().pivot(pivot, plane)\n      console.log(importedShape)\n      let mirroredShape = importedShape.geometry[0].mirror(newPlane,(0,0,0))\n\n\n      //Wrap the raw replicad geometry in our assembly format\n      let shape2 = {\n          geometry: [mirroredShape],\n          dimension: \"3D\",\n          tags: [\"createdShape\"],\n          color: '#A3CE5B',\n          plane: newPlane,\n          bom: []\n      }\n    \n      return shape2\n\n      /**\n      Built-in Functions Available:\n      - Move(geometry, x, y, z) - Move a shape in 3D space\n      - Rotate(geometry, x, y, z) - Rotate a shape around X, Y, Z axes (degrees)\n      - Scale(geometry, factor) - Scale a shape by a factor\n      - Assembly([shapes]) - Combine multiple shapes into an assembly\n      - Intersect(shape1, shape2) - Boolean intersection of two shapes\n      - GetBounds(geometry) - Get the bounding box of a shape\n      - Fillet(geometry, radius) - Round edges with specified radius\n      - Chamfer(geometry, size) - Bevel edges with specified size\n\n      To Use the Code Atom, enter your inputs to the input list as an object array:\n      const Inputs = [\n        {inputName: \"shape\", type: \"geometry\", defaultValue: null},\n        {inputName: \"dist\", type: \"number\", defaultValue: 5},\n        {inputName: \"height\", type: \"number\", defaultValue: 10}\n      ]\n\n      Access imported geometry using library[inputName] - the built-in functions handle \n      the complexity of accessing geometry arrays and maintaining metadata automatically.\n\n      Simple Example - Move a shape:\n         const Inputs = [\n          {inputName: \"shape\", type: \"geometry\", defaultValue: null},\n          {inputName: \"x\", type: \"number\", defaultValue: 5}\n        ]\n        let movedShape = await Move(library[shape], x, 0, 0)\n        return movedShape\n      */\n      "
-            },
-            {
-              "atomType": "Input",
-              "x": 0.0253,
-              "y": 0.3374,
-              "uniqueID": "id-13582",
-              "name": "Plane",
-              "type": "string",
-              "options": []
-            }
-          ],
-          "allConnectors": [
-            {
-              "ap2Name": "shape",
-              "ap1ID": "id-13572",
-              "ap2ID": "id-13581"
-            },
-            {
-              "ap2Name": "Shape 1",
-              "ap1ID": "id-13573",
-              "ap2ID": "id-13578"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-13574",
-              "ap2ID": "id-13575"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-13575",
-              "ap2ID": "id-13576"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-13576",
-              "ap2ID": "id-13580"
-            },
-            {
-              "ap2Name": "pivot",
-              "ap1ID": "id-13577",
-              "ap2ID": "id-13581"
-            },
-            {
-              "ap2Name": "shape",
-              "ap1ID": "id-13580",
-              "ap2ID": "id-13573"
-            },
-            {
-              "ap2Name": "Shape 3",
-              "ap1ID": "id-13580",
-              "ap2ID": "id-13578"
-            },
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": "id-13581",
-              "ap2ID": "id-13571"
-            },
-            {
-              "ap2Name": "plane",
-              "ap1ID": "id-13582",
-              "ap2ID": "id-13581"
-            }
-          ],
-          "parentRepo": {
-            "owner": "alzatin",
-            "repoName": "Mirror",
-            "privateRepo": false,
-            "dateModified": "2026-01-17T18:13:56Z"
-          },
-          "lastReloadedFromGithubAt": 1797685281715,
-          "unitsKey": "Unitless",
-          "fileTypeVersion": 1,
-          "scaleToProjectUnits": true
-        },
-        {
           "atomType": "Assembly",
           "x": 0.409,
           "y": 0.317,
@@ -893,10 +492,6 @@
             },
             {
               "name": "Shape3",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "Shape4",
               "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
@@ -1733,6 +1328,640 @@
               "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.2234,
+          "y": 0.2787,
+          "uniqueID": "id-16520",
+          "name": "End Panels",
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-16522",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "GitHubMolecule",
+              "x": 0.3512,
+              "y": 0.575,
+              "uniqueID": "id-16531",
+              "name": "Mirror",
+              "ioValues": [
+                {
+                  "name": "Shape",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Pivot",
+                  "ioValue": 90
+                },
+                {
+                  "name": "Plane",
+                  "ioValue": "Y",
+                  "currentEquation": "Y"
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-16532",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0253,
+                  "y": 0.1534,
+                  "uniqueID": "id-16533",
+                  "name": "Shape",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.5916,
+                  "y": 0.5807,
+                  "uniqueID": "id-16534",
+                  "ioValues": [
+                    {
+                      "name": "shape",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "pivot",
+                      "ioValue": 90
+                    },
+                    {
+                      "name": "plane",
+                      "ioValue": "X",
+                      "currentEquation": "X"
+                    }
+                  ],
+                  "interpreterVersion": 0,
+                  "code": "\n      const Inputs = [\n       {inputName: \"shape\", type: \"geometry\", defaultValue: null},\n        {inputName: \"pivot\", type: \"number\", defaultValue: 90},\n        {inputName: \"plane\", type: \"string\", defaultValue: \"X\"}\n        \n        ]\n      //This defines the molecules inputs and creates variables with the same names which can be referenced in the code\n\n      //Gets the shape from the library - no need to clone or access geometry directly\n      let importedShape = library[shape]\n\n      const newPlane = new replicad.Plane().pivot(pivot, plane)\n      console.log(importedShape)\n      let mirroredShape = importedShape.geometry[0].mirror(newPlane,(0,0,0))\n\n\n      //Wrap the raw replicad geometry in our assembly format\n      let shape2 = {\n          geometry: [mirroredShape],\n          dimension: \"3D\",\n          tags: [\"createdShape\"],\n          color: '#A3CE5B',\n          plane: newPlane,\n          bom: []\n      }\n    \n      return shape2\n\n      /**\n      Built-in Functions Available:\n      - Move(geometry, x, y, z) - Move a shape in 3D space\n      - Rotate(geometry, x, y, z) - Rotate a shape around X, Y, Z axes (degrees)\n      - Scale(geometry, factor) - Scale a shape by a factor\n      - Assembly([shapes]) - Combine multiple shapes into an assembly\n      - Intersect(shape1, shape2) - Boolean intersection of two shapes\n      - GetBounds(geometry) - Get the bounding box of a shape\n      - Fillet(geometry, radius) - Round edges with specified radius\n      - Chamfer(geometry, size) - Bevel edges with specified size\n\n      To Use the Code Atom, enter your inputs to the input list as an object array:\n      const Inputs = [\n        {inputName: \"shape\", type: \"geometry\", defaultValue: null},\n        {inputName: \"dist\", type: \"number\", defaultValue: 5},\n        {inputName: \"height\", type: \"number\", defaultValue: 10}\n      ]\n\n      Access imported geometry using library[inputName] - the built-in functions handle \n      the complexity of accessing geometry arrays and maintaining metadata automatically.\n\n      Simple Example - Move a shape:\n         const Inputs = [\n          {inputName: \"shape\", type: \"geometry\", defaultValue: null},\n          {inputName: \"x\", type: \"number\", defaultValue: 5}\n        ]\n        let movedShape = await Move(library[shape], x, 0, 0)\n        return movedShape\n      */\n      "
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.1558,
+                  "y": 0.6584,
+                  "uniqueID": "id-16535",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 10
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 10
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.272,
+                  "y": 0.7981,
+                  "uniqueID": "id-16536",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 1
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.4027,
+                  "y": 0.7112,
+                  "uniqueID": "id-16537",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 10
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0253,
+                  "y": 0.2454,
+                  "uniqueID": "id-16538",
+                  "name": "Pivot",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.6893,
+                  "y": 0.7919,
+                  "uniqueID": "id-16539",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": true
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape 3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Readme",
+                  "x": 0.8063,
+                  "y": 0.7236,
+                  "uniqueID": "id-16540",
+                  "name": "README",
+                  "ioValues": [
+                    {
+                      "name": "value",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "readMeText": "Mirror a given shape",
+                  "global": true
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.4964,
+                  "y": 0.7733,
+                  "uniqueID": "id-16541",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 30
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.4972,
+                  "y": 0.3292,
+                  "uniqueID": "id-16542",
+                  "ioValues": [
+                    {
+                      "name": "shape",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "pivot",
+                      "ioValue": 90
+                    },
+                    {
+                      "name": "plane",
+                      "ioValue": "Y",
+                      "currentEquation": "X"
+                    }
+                  ],
+                  "interpreterVersion": 0,
+                  "code": "\n      const Inputs = [\n       {inputName: \"shape\", type: \"geometry\", defaultValue: null},\n        {inputName: \"pivot\", type: \"number\", defaultValue: 90},\n        {inputName: \"plane\", type: \"string\", defaultValue: \"X\"}\n        \n        ]\n      //This defines the molecules inputs and creates variables with the same names which can be referenced in the code\n\n      //Gets the shape from the library - no need to clone or access geometry directly\n      let importedShape = library[shape]\n\n      const newPlane = new replicad.Plane().pivot(pivot, plane)\n      console.log(importedShape)\n      let mirroredShape = importedShape.geometry[0].mirror(newPlane,(0,0,0))\n\n\n      //Wrap the raw replicad geometry in our assembly format\n      let shape2 = {\n          geometry: [mirroredShape],\n          dimension: \"3D\",\n          tags: [\"createdShape\"],\n          color: '#A3CE5B',\n          plane: newPlane,\n          bom: []\n      }\n    \n      return shape2\n\n      /**\n      Built-in Functions Available:\n      - Move(geometry, x, y, z) - Move a shape in 3D space\n      - Rotate(geometry, x, y, z) - Rotate a shape around X, Y, Z axes (degrees)\n      - Scale(geometry, factor) - Scale a shape by a factor\n      - Assembly([shapes]) - Combine multiple shapes into an assembly\n      - Intersect(shape1, shape2) - Boolean intersection of two shapes\n      - GetBounds(geometry) - Get the bounding box of a shape\n      - Fillet(geometry, radius) - Round edges with specified radius\n      - Chamfer(geometry, size) - Bevel edges with specified size\n\n      To Use the Code Atom, enter your inputs to the input list as an object array:\n      const Inputs = [\n        {inputName: \"shape\", type: \"geometry\", defaultValue: null},\n        {inputName: \"dist\", type: \"number\", defaultValue: 5},\n        {inputName: \"height\", type: \"number\", defaultValue: 10}\n      ]\n\n      Access imported geometry using library[inputName] - the built-in functions handle \n      the complexity of accessing geometry arrays and maintaining metadata automatically.\n\n      Simple Example - Move a shape:\n         const Inputs = [\n          {inputName: \"shape\", type: \"geometry\", defaultValue: null},\n          {inputName: \"x\", type: \"number\", defaultValue: 5}\n        ]\n        let movedShape = await Move(library[shape], x, 0, 0)\n        return movedShape\n      */\n      "
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0253,
+                  "y": 0.3374,
+                  "uniqueID": "id-16543",
+                  "name": "Plane",
+                  "type": "string",
+                  "options": []
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "shape",
+                  "ap1ID": "id-16533",
+                  "ap2ID": "id-16542"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-16534",
+                  "ap2ID": "id-16539"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16535",
+                  "ap2ID": "id-16536"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16536",
+                  "ap2ID": "id-16537"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16537",
+                  "ap2ID": "id-16541"
+                },
+                {
+                  "ap2Name": "pivot",
+                  "ap1ID": "id-16538",
+                  "ap2ID": "id-16542"
+                },
+                {
+                  "ap2Name": "shape",
+                  "ap1ID": "id-16541",
+                  "ap2ID": "id-16534"
+                },
+                {
+                  "ap2Name": "Shape 3",
+                  "ap1ID": "id-16541",
+                  "ap2ID": "id-16539"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-16542",
+                  "ap2ID": "id-16532"
+                },
+                {
+                  "ap2Name": "plane",
+                  "ap1ID": "id-16543",
+                  "ap2ID": "id-16542"
+                }
+              ],
+              "parentRepo": {
+                "owner": "alzatin",
+                "repoName": "Mirror",
+                "privateRepo": false,
+                "dateModified": "2026-01-17T18:13:56Z"
+              },
+              "lastReloadedFromGithubAt": 1797685281715,
+              "unitsKey": "Unitless",
+              "fileTypeVersion": 1,
+              "scaleToProjectUnits": true
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.35,
+              "y": 0.35,
+              "uniqueID": "id-16681",
+              "name": "Right End Panel",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-16683",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.25,
+                  "y": 0.5,
+                  "uniqueID": "id-16689",
+                  "ioValues": [
+                    {
+                      "name": "depth",
+                      "ioValue": 1000,
+                      "currentEquation": "Depth"
+                    },
+                    {
+                      "name": "thickness",
+                      "ioValue": 40
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 740,
+                      "currentEquation": "Height"
+                    },
+                    {
+                      "name": "armHeight",
+                      "ioValue": 430,
+                      "currentEquation": "Seat_Height + 50"
+                    },
+                    {
+                      "name": "puff",
+                      "ioValue": 34,
+                      "currentEquation": "34"
+                    },
+                    {
+                      "name": "edge",
+                      "ioValue": 40,
+                      "currentEquation": "40"
+                    },
+                    {
+                      "name": "arm",
+                      "ioValue": false,
+                      "currentEquation": "Right_Arm"
+                    }
+                  ],
+                  "interpreterVersion": 1,
+                  "code": "/**\n * Quilted panel for one end of the sofa: stitched squares that puff outward\n * from x = 0. A low end is an L that follows the seat and backrest. A raised\n * arm only needs the backrest part, which closes the front of the arm.\n * Each row of squares is a smooth loft from seam, to puffed middle, to seam.\n */\nfunction run(\n  depth: number = 1000,\n  height: number = 740,\n  armHeight: number = 430, // same as the main panel's\n  thickness: number = 40,\n  puff: number = 34,\n  edge: number = 40, // how far the panel stops short of the overall size; match the main panel's puff\n  arm: number = 0, // 1 for the front of a raised arm\n): Assembly {\n  const back = depth - 355;\n  const step = back + 22; // where the backrest starts to rise from the arm\n  const cols = [back * 0.34, back * 0.67, step, depth - 178, depth - edge];\n  const zs = [0, armHeight * 0.48, armHeight - edge, height * 0.73, height - 2 - edge];\n  // Front edge at the bottom, middle and top of each row; the last row rounds over\n  const dy = back * 0.33 + 33, dz = (height - armHeight) * 0.1 + 108;\n  const fold = back + 23 + (edge * dz) / Math.hypot(dy, dz); // main panel's seam between seat and backrest\n  const front = arm\n    ? [[fold, fold, fold], [fold, fold, fold], [fold, back + 64, back + 60], [back + 60, back + 64, back + 136]]\n    : [[edge, edge, edge], [edge, edge, edge], [step, back + 42, back + 46], [back + 46, back + 48, back + 115]];\n  const section = (z: number, y: number[], middle: boolean) => {\n    const base = thickness - puff + (middle ? puff * 0.35 : 0);\n    const bulge = puff * (middle ? 0.65 : 0.2);\n    let pen = replicad.draw([0, y[0]]).lineTo([base, y[0]]);\n    for (let i = 1; i < y.length; i++) {\n      const third = (y[i] - y[i - 1]) / 3, c = base + (4 / 3) * bulge;\n      pen = pen.cubicBezierCurveTo([base, y[i]], [c, y[i - 1] + third], [c, y[i] - third]);\n    }\n    return pen.lineTo([0, y[y.length - 1]]).close().sketchOnPlane(\"XY\", z);\n  };\n  let panel: any = null;\n  for (let r = 0; r < 4; r++) {\n    const rest = arm || r > 1 ? cols.slice(3) : cols;\n    const [bottom, middle, top] = front[r].map((y) => [y, ...rest]);\n    const row = section(zs[r], bottom, false).loftWith(\n      [section((zs[r] + zs[r + 1]) / 2, middle, true), section(zs[r + 1], top, false)],\n      { ruled: false },\n    );\n    panel = panel ? panel.fuse(row) : row;\n  }\n  return new Assembly({ geometry: panel, color: \"#A8754F\", tags: [\"cover\"] });\n}\n",
+                  "compiledCode": "\"use strict\";\n/**\n * Quilted panel for one end of the sofa: stitched squares that puff outward\n * from x = 0. A low end is an L that follows the seat and backrest. A raised\n * arm only needs the backrest part, which closes the front of the arm.\n * Each row of squares is a smooth loft from seam, to puffed middle, to seam.\n */\nfunction run(depth = 1000, height = 740, armHeight = 430, // same as the main panel's\nthickness = 40, puff = 34, edge = 40, // how far the panel stops short of the overall size; match the main panel's puff\narm = 0) {\n    const back = depth - 355;\n    const step = back + 22; // where the backrest starts to rise from the arm\n    const cols = [back * 0.34, back * 0.67, step, depth - 178, depth - edge];\n    const zs = [0, armHeight * 0.48, armHeight - edge, height * 0.73, height - 2 - edge];\n    // Front edge at the bottom, middle and top of each row; the last row rounds over\n    const dy = back * 0.33 + 33, dz = (height - armHeight) * 0.1 + 108;\n    const fold = back + 23 + (edge * dz) / Math.hypot(dy, dz); // main panel's seam between seat and backrest\n    const front = arm\n        ? [[fold, fold, fold], [fold, fold, fold], [fold, back + 64, back + 60], [back + 60, back + 64, back + 136]]\n        : [[edge, edge, edge], [edge, edge, edge], [step, back + 42, back + 46], [back + 46, back + 48, back + 115]];\n    const section = (z, y, middle) => {\n        const base = thickness - puff + (middle ? puff * 0.35 : 0);\n        const bulge = puff * (middle ? 0.65 : 0.2);\n        let pen = replicad.draw([0, y[0]]).lineTo([base, y[0]]);\n        for (let i = 1; i < y.length; i++) {\n            const third = (y[i] - y[i - 1]) / 3, c = base + (4 / 3) * bulge;\n            pen = pen.cubicBezierCurveTo([base, y[i]], [c, y[i - 1] + third], [c, y[i] - third]);\n        }\n        return pen.lineTo([0, y[y.length - 1]]).close().sketchOnPlane(\"XY\", z);\n    };\n    let panel = null;\n    for (let r = 0; r < 4; r++) {\n        const rest = arm || r > 1 ? cols.slice(3) : cols;\n        const [bottom, middle, top] = front[r].map((y) => [y, ...rest]);\n        const row = section(zs[r], bottom, false).loftWith([section((zs[r] + zs[r + 1]) / 2, middle, true), section(zs[r + 1], top, false)], { ruled: false });\n        panel = panel ? panel.fuse(row) : row;\n    }\n    return new Assembly({ geometry: panel, color: \"#A8754F\", tags: [\"cover\"] });\n}\n"
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.45,
+                  "y": 0.5,
+                  "uniqueID": "id-16698",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0,
+                      "currentEquation": "0 - 90 * Right_Arm"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.65,
+                  "y": 0.5,
+                  "uniqueID": "id-16704",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 470,
+                      "currentEquation": "Width / 2 - 40 - (Depth - 40) * Right_Arm"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 0,
+                      "currentEquation": "42 * Right_Arm"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16689",
+                  "ap2ID": "id-16698"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16698",
+                  "ap2ID": "id-16704"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-16704",
+                  "ap2ID": "id-16683"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.2,
+              "y": 0.65,
+              "uniqueID": "id-16685",
+              "name": "Left End Panel",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-16687",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.25,
+                  "y": 0.5,
+                  "uniqueID": "id-16710",
+                  "ioValues": [
+                    {
+                      "name": "depth",
+                      "ioValue": 1000,
+                      "currentEquation": "Depth"
+                    },
+                    {
+                      "name": "thickness",
+                      "ioValue": 40
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 740,
+                      "currentEquation": "Height"
+                    },
+                    {
+                      "name": "armHeight",
+                      "ioValue": 430,
+                      "currentEquation": "Seat_Height + 50"
+                    },
+                    {
+                      "name": "puff",
+                      "ioValue": 34,
+                      "currentEquation": "34"
+                    },
+                    {
+                      "name": "edge",
+                      "ioValue": 40,
+                      "currentEquation": "40"
+                    },
+                    {
+                      "name": "arm",
+                      "ioValue": false,
+                      "currentEquation": "Left_Arm"
+                    }
+                  ],
+                  "interpreterVersion": 1,
+                  "code": "/**\n * Quilted panel for one end of the sofa: stitched squares that puff outward\n * from x = 0. A low end is an L that follows the seat and backrest. A raised\n * arm only needs the backrest part, which closes the front of the arm.\n * Each row of squares is a smooth loft from seam, to puffed middle, to seam.\n */\nfunction run(\n  depth: number = 1000,\n  height: number = 740,\n  armHeight: number = 430, // same as the main panel's\n  thickness: number = 40,\n  puff: number = 34,\n  edge: number = 40, // how far the panel stops short of the overall size; match the main panel's puff\n  arm: number = 0, // 1 for the front of a raised arm\n): Assembly {\n  const back = depth - 355;\n  const step = back + 22; // where the backrest starts to rise from the arm\n  const cols = [back * 0.34, back * 0.67, step, depth - 178, depth - edge];\n  const zs = [0, armHeight * 0.48, armHeight - edge, height * 0.73, height - 2 - edge];\n  // Front edge at the bottom, middle and top of each row; the last row rounds over\n  const dy = back * 0.33 + 33, dz = (height - armHeight) * 0.1 + 108;\n  const fold = back + 23 + (edge * dz) / Math.hypot(dy, dz); // main panel's seam between seat and backrest\n  const front = arm\n    ? [[fold, fold, fold], [fold, fold, fold], [fold, back + 64, back + 60], [back + 60, back + 64, back + 136]]\n    : [[edge, edge, edge], [edge, edge, edge], [step, back + 42, back + 46], [back + 46, back + 48, back + 115]];\n  const section = (z: number, y: number[], middle: boolean) => {\n    const base = thickness - puff + (middle ? puff * 0.35 : 0);\n    const bulge = puff * (middle ? 0.65 : 0.2);\n    let pen = replicad.draw([0, y[0]]).lineTo([base, y[0]]);\n    for (let i = 1; i < y.length; i++) {\n      const third = (y[i] - y[i - 1]) / 3, c = base + (4 / 3) * bulge;\n      pen = pen.cubicBezierCurveTo([base, y[i]], [c, y[i - 1] + third], [c, y[i] - third]);\n    }\n    return pen.lineTo([0, y[y.length - 1]]).close().sketchOnPlane(\"XY\", z);\n  };\n  let panel: any = null;\n  for (let r = 0; r < 4; r++) {\n    const rest = arm || r > 1 ? cols.slice(3) : cols;\n    const [bottom, middle, top] = front[r].map((y) => [y, ...rest]);\n    const row = section(zs[r], bottom, false).loftWith(\n      [section((zs[r] + zs[r + 1]) / 2, middle, true), section(zs[r + 1], top, false)],\n      { ruled: false },\n    );\n    panel = panel ? panel.fuse(row) : row;\n  }\n  return new Assembly({ geometry: panel, color: \"#A8754F\", tags: [\"cover\"] });\n}\n",
+                  "compiledCode": "\"use strict\";\n/**\n * Quilted panel for one end of the sofa: stitched squares that puff outward\n * from x = 0. A low end is an L that follows the seat and backrest. A raised\n * arm only needs the backrest part, which closes the front of the arm.\n * Each row of squares is a smooth loft from seam, to puffed middle, to seam.\n */\nfunction run(depth = 1000, height = 740, armHeight = 430, // same as the main panel's\nthickness = 40, puff = 34, edge = 40, // how far the panel stops short of the overall size; match the main panel's puff\narm = 0) {\n    const back = depth - 355;\n    const step = back + 22; // where the backrest starts to rise from the arm\n    const cols = [back * 0.34, back * 0.67, step, depth - 178, depth - edge];\n    const zs = [0, armHeight * 0.48, armHeight - edge, height * 0.73, height - 2 - edge];\n    // Front edge at the bottom, middle and top of each row; the last row rounds over\n    const dy = back * 0.33 + 33, dz = (height - armHeight) * 0.1 + 108;\n    const fold = back + 23 + (edge * dz) / Math.hypot(dy, dz); // main panel's seam between seat and backrest\n    const front = arm\n        ? [[fold, fold, fold], [fold, fold, fold], [fold, back + 64, back + 60], [back + 60, back + 64, back + 136]]\n        : [[edge, edge, edge], [edge, edge, edge], [step, back + 42, back + 46], [back + 46, back + 48, back + 115]];\n    const section = (z, y, middle) => {\n        const base = thickness - puff + (middle ? puff * 0.35 : 0);\n        const bulge = puff * (middle ? 0.65 : 0.2);\n        let pen = replicad.draw([0, y[0]]).lineTo([base, y[0]]);\n        for (let i = 1; i < y.length; i++) {\n            const third = (y[i] - y[i - 1]) / 3, c = base + (4 / 3) * bulge;\n            pen = pen.cubicBezierCurveTo([base, y[i]], [c, y[i - 1] + third], [c, y[i] - third]);\n        }\n        return pen.lineTo([0, y[y.length - 1]]).close().sketchOnPlane(\"XY\", z);\n    };\n    let panel = null;\n    for (let r = 0; r < 4; r++) {\n        const rest = arm || r > 1 ? cols.slice(3) : cols;\n        const [bottom, middle, top] = front[r].map((y) => [y, ...rest]);\n        const row = section(zs[r], bottom, false).loftWith([section((zs[r] + zs[r + 1]) / 2, middle, true), section(zs[r + 1], top, false)], { ruled: false });\n        panel = panel ? panel.fuse(row) : row;\n    }\n    return new Assembly({ geometry: panel, color: \"#A8754F\", tags: [\"cover\"] });\n}\n"
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.45,
+                  "y": 0.5,
+                  "uniqueID": "id-16719",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0,
+                      "currentEquation": "0 - 90 * Left_Arm"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.65,
+                  "y": 0.5,
+                  "uniqueID": "id-16725",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 470,
+                      "currentEquation": "Width / 2 - 40 - (Depth - 40) * Left_Arm"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 0,
+                      "currentEquation": "42 * Left_Arm"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16710",
+                  "ap2ID": "id-16719"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16719",
+                  "ap2ID": "id-16725"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-16725",
+                  "ap2ID": "id-16687"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Assembly",
+              "x": 0.7,
+              "y": 0.5,
+              "uniqueID": "id-16731",
+              "ioValues": [
+                {
+                  "name": "makeDisjoint",
+                  "ioValue": true
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-16531",
+              "ap2ID": "id-16731"
+            },
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-16681",
+              "ap2ID": "id-16731"
+            },
+            {
+              "ap2Name": "Shape",
+              "ap1ID": "id-16685",
+              "ap2ID": "id-16531"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-16731",
+              "ap2ID": "id-16522"
+            }
+          ],
+          "fileTypeVersion": 1
         }
       ],
       "allConnectors": [
@@ -1747,11 +1976,6 @@
           "ap2ID": "id-14139"
         },
         {
-          "ap2Name": "geometry",
-          "ap1ID": "id-13494",
-          "ap2ID": "id-13564"
-        },
-        {
           "ap2Name": "Width",
           "ap1ID": "id-13525",
           "ap2ID": "id-13476"
@@ -1769,11 +1993,6 @@
         {
           "ap2Name": "Depth",
           "ap1ID": "id-13528",
-          "ap2ID": "id-13494"
-        },
-        {
-          "ap2Name": "Depth",
-          "ap1ID": "id-13528",
           "ap2ID": "id-14139"
         },
         {
@@ -1784,22 +2003,12 @@
         {
           "ap2Name": "Height",
           "ap1ID": "id-13531",
-          "ap2ID": "id-13494"
-        },
-        {
-          "ap2Name": "Height",
-          "ap1ID": "id-13531",
           "ap2ID": "id-14139"
         },
         {
           "ap2Name": "Seat_Height",
           "ap1ID": "id-13534",
           "ap2ID": "id-13476"
-        },
-        {
-          "ap2Name": "Seat_Height",
-          "ap1ID": "id-13534",
-          "ap2ID": "id-13494"
         },
         {
           "ap2Name": "Seat_Height",
@@ -1810,21 +2019,6 @@
           "ap2Name": "Columns",
           "ap1ID": "id-13537",
           "ap2ID": "id-13476"
-        },
-        {
-          "ap2Name": "Shape",
-          "ap1ID": "id-13564",
-          "ap2ID": "id-13583"
-        },
-        {
-          "ap2Name": "Shape2",
-          "ap1ID": "id-13564",
-          "ap2ID": "id-13623"
-        },
-        {
-          "ap2Name": "Shape3",
-          "ap1ID": "id-13583",
-          "ap2ID": "id-13623"
         },
         {
           "ap2Name": "geometry",
@@ -1855,6 +2049,11 @@
           "ap2Name": "number or geometry",
           "ap1ID": "id-15989",
           "ap2ID": "id-13474"
+        },
+        {
+          "ap2Name": "Shape3",
+          "ap1ID": "id-16520",
+          "ap2ID": "id-13623"
         }
       ],
       "fileTypeVersion": 1
@@ -1930,6 +2129,10 @@
         {
           "name": "Columns",
           "ioValue": 5
+        },
+        {
+          "name": "Column_Width",
+          "ioValue": 188
         }
       ],
       "topLevel": false,
@@ -2061,7 +2264,7 @@
                 {
                   "name": "x length",
                   "ioValue": 940,
-                  "currentEquation": "Width - 80"
+                  "currentEquation": "Width - 80 - 5 * (Left_Arm + Right_Arm)"
                 },
                 {
                   "name": "y length",
@@ -2099,7 +2302,8 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "2.5 * (Left_Arm - Right_Arm)"
                 },
                 {
                   "name": "yDist",
@@ -2135,7 +2339,7 @@
                 {
                   "name": "L",
                   "ioValue": 940,
-                  "currentEquation": "Width - 80"
+                  "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
                   "name": "W",
@@ -2150,7 +2354,7 @@
                 {
                   "name": "Li",
                   "ioValue": 37,
-                  "currentEquation": "round((Width - 80) / 25.4, 1)"
+                  "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
                   "name": "Wi",
@@ -2201,6 +2405,14 @@
                 "costUSD": 0,
                 "source": "https://foamorder.com/foam/upholstery-sheets"
               }
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.55,
+              "y": 0.85,
+              "uniqueID": "id-16750",
+              "name": "Sections",
+              "currentEquation": "Sections"
             }
           ],
           "allConnectors": [
@@ -2233,6 +2445,11 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-14965",
               "ap2ID": "id-13654"
+            },
+            {
+              "ap2Name": "Number Needed",
+              "ap1ID": "id-16750",
+              "ap2ID": "id-14965"
             }
           ],
           "fileTypeVersion": 1
@@ -2320,7 +2537,7 @@
                 {
                   "name": "x length",
                   "ioValue": 940,
-                  "currentEquation": "Width - 80"
+                  "currentEquation": "Width - 80 - 5 * (Left_Arm + Right_Arm)"
                 },
                 {
                   "name": "y length",
@@ -2357,7 +2574,8 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "2.5 * (Left_Arm - Right_Arm)"
                 },
                 {
                   "name": "yDist",
@@ -2394,7 +2612,7 @@
                 {
                   "name": "L",
                   "ioValue": 940,
-                  "currentEquation": "Width - 80"
+                  "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
                   "name": "W",
@@ -2404,7 +2622,7 @@
                 {
                   "name": "Li",
                   "ioValue": 37,
-                  "currentEquation": "round((Width - 80) / 25.4, 1)"
+                  "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
                   "name": "Wi",
@@ -2450,6 +2668,14 @@
                 "costUSD": 0,
                 "source": "https://foamorder.com/foam/upholstery-sheets"
               }
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.55,
+              "y": 0.85,
+              "uniqueID": "id-16754",
+              "name": "Sections",
+              "currentEquation": "Sections"
             }
           ],
           "allConnectors": [
@@ -2482,6 +2708,11 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-14980",
               "ap2ID": "id-13684"
+            },
+            {
+              "ap2Name": "Number Needed",
+              "ap1ID": "id-16754",
+              "ap2ID": "id-14980"
             }
           ],
           "fileTypeVersion": 1
@@ -2556,7 +2787,7 @@
                 {
                   "name": "x length",
                   "ioValue": 940,
-                  "currentEquation": "Width - 80"
+                  "currentEquation": "Width - 80 - 195 * (Left_Arm + Right_Arm)"
                 },
                 {
                   "name": "y length",
@@ -2593,7 +2824,8 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "97.5 * (Left_Arm - Right_Arm)"
                 },
                 {
                   "name": "yDist",
@@ -2630,7 +2862,7 @@
                 {
                   "name": "L",
                   "ioValue": 940,
-                  "currentEquation": "Width - 80"
+                  "currentEquation": "round((Width - 80 - 195 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
                   "name": "W",
@@ -2640,7 +2872,7 @@
                 {
                   "name": "Li",
                   "ioValue": 37,
-                  "currentEquation": "round((Width - 80) / 25.4, 1)"
+                  "currentEquation": "round((Width - 80 - 195 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
                   "name": "Wi",
@@ -2655,8 +2887,8 @@
               "x": 0.6,
               "y": 0.9,
               "uniqueID": "id-14995",
-              "name": "round(4.49 * (Width - 80) * (Depth - 280) * 70 / 25.4^3 / 144, 2)",
-              "currentEquation": "round(4.49 * (Width - 80) * (Depth - 280) * 70 / 25.4^3 / 144, 2)"
+              "name": "round(4.49 * (Width - 80 - 195 * (Left_Arm + Right_Arm)) / Sections * (Depth - 280) * 70 / 25.4^3 / 144, 2)",
+              "currentEquation": "round(4.49 * (Width - 80 - 195 * (Left_Arm + Right_Arm)) / Sections * (Depth - 280) * 70 / 25.4^3 / 144, 2)"
             },
             {
               "atomType": "Add-BOM-Tag",
@@ -2694,6 +2926,14 @@
                 "costUSD": 90.14,
                 "source": "https://perfectfit.com/products/high-resiliency-foam-sheets"
               }
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.55,
+              "y": 0.9,
+              "uniqueID": "id-16758",
+              "name": "Sections",
+              "currentEquation": "Sections"
             }
           ],
           "allConnectors": [
@@ -2731,6 +2971,11 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-14999",
               "ap2ID": "id-13717"
+            },
+            {
+              "ap2Name": "Number Needed",
+              "ap1ID": "id-16758",
+              "ap2ID": "id-14999"
             }
           ],
           "fileTypeVersion": 1
@@ -2818,7 +3063,7 @@
                 {
                   "name": "x length",
                   "ioValue": 940,
-                  "currentEquation": "Width - 80"
+                  "currentEquation": "Width - 80 - 225 * (Left_Arm + Right_Arm)"
                 },
                 {
                   "name": "y length",
@@ -2855,7 +3100,8 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "112.5 * (Left_Arm - Right_Arm)"
                 },
                 {
                   "name": "yDist",
@@ -2892,7 +3138,7 @@
                 {
                   "name": "L",
                   "ioValue": 940,
-                  "currentEquation": "Width - 80"
+                  "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
                   "name": "W",
@@ -2902,7 +3148,7 @@
                 {
                   "name": "Li",
                   "ioValue": 37,
-                  "currentEquation": "round((Width - 80) / 25.4, 1)"
+                  "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
                   "name": "Wi",
@@ -2948,6 +3194,14 @@
                 "costUSD": 0,
                 "source": "https://www.foambymail.com/product/super-soft-foam.html"
               }
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.55,
+              "y": 0.85,
+              "uniqueID": "id-16762",
+              "name": "Sections",
+              "currentEquation": "Sections"
             }
           ],
           "allConnectors": [
@@ -2980,6 +3234,11 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-15033",
               "ap2ID": "id-13747"
+            },
+            {
+              "ap2Name": "Number Needed",
+              "ap1ID": "id-16762",
+              "ap2ID": "id-15033"
             }
           ],
           "fileTypeVersion": 1
@@ -3017,6 +3276,10 @@
             {
               "name": "Shape7",
               "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Shape8",
+              "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
         },
@@ -3038,10 +3301,6 @@
             {
               "name": "Seat_Height",
               "ioValue": 380
-            },
-            {
-              "name": "Columns",
-              "ioValue": 5
             }
           ],
           "topLevel": false,
@@ -3086,15 +3345,6 @@
               "options": []
             },
             {
-              "atomType": "Input",
-              "x": 0.0253,
-              "y": 0.4295,
-              "uniqueID": "id-14063",
-              "name": "Columns",
-              "type": "number",
-              "options": []
-            },
-            {
               "atomType": "Rectangle",
               "x": 0.1984,
               "y": 0.6222,
@@ -3103,7 +3353,7 @@
                 {
                   "name": "x length",
                   "ioValue": 940,
-                  "currentEquation": "Width - 80"
+                  "currentEquation": "Width - 80 - 225 * (Left_Arm + Right_Arm)"
                 },
                 {
                   "name": "y length",
@@ -3138,17 +3388,12 @@
                 {
                   "name": "Rim_Width",
                   "ioValue": 940,
-                  "currentEquation": "Width - 80"
+                  "currentEquation": "Width - 80 - 225 * (Left_Arm + Right_Arm)"
                 },
                 {
                   "name": "Rim_Length",
                   "ioValue": 675,
                   "currentEquation": "Depth - 325"
-                },
-                {
-                  "name": "Column_Width",
-                  "ioValue": 188,
-                  "currentEquation": "(Width - 80) / Columns"
                 }
               ],
               "topLevel": false,
@@ -3184,15 +3429,6 @@
                   "options": []
                 },
                 {
-                  "atomType": "Input",
-                  "x": 0.0253,
-                  "y": 0.3374,
-                  "uniqueID": "id-14084",
-                  "name": "Column_Width",
-                  "type": "number",
-                  "options": []
-                },
-                {
                   "atomType": "Rectangle",
                   "x": 0.1306,
                   "y": 0.4,
@@ -3201,7 +3437,7 @@
                     {
                       "name": "x length",
                       "ioValue": 584,
-                      "currentEquation": "Rim_Width - 2 * Column_Width + 20"
+                      "currentEquation": "Rim_Width + 20 - Column_Width * (2 - Left_Arm - Right_Arm)"
                     },
                     {
                       "name": "y length",
@@ -3222,7 +3458,8 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0
+                      "ioValue": 0,
+                      "currentEquation": "Column_Width / 2 * (Right_Arm - Left_Arm)"
                     },
                     {
                       "name": "yDist",
@@ -3244,7 +3481,7 @@
                     {
                       "name": "x length",
                       "ioValue": 880,
-                      "currentEquation": "Rim_Width - 60"
+                      "currentEquation": "Rim_Width - 60 + 40 * (Left_Arm + Right_Arm)"
                     },
                     {
                       "name": "y length",
@@ -3265,7 +3502,8 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 0
+                      "ioValue": 0,
+                      "currentEquation": "20 * (Right_Arm - Left_Arm)"
                     },
                     {
                       "name": "yDist",
@@ -3376,7 +3614,8 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "112.5 * (Left_Arm - Right_Arm)"
                 },
                 {
                   "name": "yDist",
@@ -3413,7 +3652,7 @@
                 {
                   "name": "L",
                   "ioValue": 940,
-                  "currentEquation": "Width - 80"
+                  "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
                   "name": "W",
@@ -3423,7 +3662,7 @@
                 {
                   "name": "Li",
                   "ioValue": 37,
-                  "currentEquation": "round((Width - 80) / 25.4, 1)"
+                  "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
                   "name": "Wi",
@@ -3438,8 +3677,8 @@
               "x": 0.6,
               "y": 0.9,
               "uniqueID": "id-15014",
-              "name": "round(4.49 * (Width - 80) * (Depth - 325) * 75 / 25.4^3 / 144, 2)",
-              "currentEquation": "round(4.49 * (Width - 80) * (Depth - 325) * 75 / 25.4^3 / 144, 2)"
+              "name": "round(4.49 * (Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections * (Depth - 325) * 75 / 25.4^3 / 144, 2)",
+              "currentEquation": "round(4.49 * (Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections * (Depth - 325) * 75 / 25.4^3 / 144, 2)"
             },
             {
               "atomType": "Add-BOM-Tag",
@@ -3477,6 +3716,14 @@
                 "costUSD": 90.55,
                 "source": "https://perfectfit.com/products/high-resiliency-foam-sheets"
               }
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.55,
+              "y": 0.9,
+              "uniqueID": "id-16766",
+              "name": "Sections",
+              "currentEquation": "Sections"
             }
           ],
           "allConnectors": [
@@ -3524,6 +3771,1284 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-15018",
               "ap2ID": "id-14052"
+            },
+            {
+              "ap2Name": "Number Needed",
+              "ap1ID": "id-16766",
+              "ap2ID": "id-15018"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0253,
+          "y": 0.6135,
+          "uniqueID": "id-16747",
+          "name": "Column_Width",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.4,
+          "y": 0.75,
+          "uniqueID": "id-16770",
+          "name": "Seat Ridges",
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-16772",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.1,
+              "y": 0.3,
+              "uniqueID": "id-16774",
+              "name": "Ridge Shape",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-16776",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.15,
+                  "y": 0.35,
+                  "uniqueID": "id-16778",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 356,
+                      "currentEquation": "2 * Column_Width - 20"
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 675,
+                      "currentEquation": "Depth - 325"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.15,
+                  "y": 0.65,
+                  "uniqueID": "id-16782",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 60
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 675,
+                      "currentEquation": "Depth - 325"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.35,
+                  "y": 0.65,
+                  "uniqueID": "id-16786",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 60
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Loft",
+                  "x": 0.6,
+                  "y": 0.5,
+                  "uniqueID": "id-16792",
+                  "ioValues": [
+                    {
+                      "name": "smooth",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "smooth",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "closedSelection": 0
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-16778",
+                  "ap2ID": "id-16792"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16782",
+                  "ap2ID": "id-16786"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-16786",
+                  "ap2ID": "id-16792"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-16792",
+                  "ap2ID": "id-16776"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Move",
+              "x": 0.25,
+              "y": 0.3,
+              "uniqueID": "id-16798",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 470,
+                  "currentEquation": "Left_Arm * (272 - Column_Width) - (Width - 80) / 2 + Columns / Sections * Column_Width"
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 397.5,
+                  "currentEquation": "Depth / 2 - 102.5"
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 270,
+                  "currentEquation": "Seat_Height - 110"
+                }
+              ]
+            },
+            {
+              "atomType": "GitHubMolecule",
+              "x": 0.4,
+              "y": 0.3,
+              "uniqueID": "id-16819",
+              "name": "Linear-Pattern",
+              "ioValues": [
+                {
+                  "name": "Number",
+                  "ioValue": 1,
+                  "currentEquation": "max(Sections - 1, 1)"
+                },
+                {
+                  "name": "Geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "distX",
+                  "ioValue": 940,
+                  "currentEquation": "Columns / Sections * Column_Width"
+                },
+                {
+                  "name": "distY",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "distZ",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-16805",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.2798,
+                  "y": 0.2117,
+                  "uniqueID": "id-16806",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 10
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 10
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0253,
+                  "y": 0.1534,
+                  "uniqueID": "id-16807",
+                  "name": "Number",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0253,
+                  "y": 0.2454,
+                  "uniqueID": "id-16808",
+                  "name": "Geometry",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0253,
+                  "y": 0.3374,
+                  "uniqueID": "id-16809",
+                  "name": "distX",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0253,
+                  "y": 0.4295,
+                  "uniqueID": "id-16810",
+                  "name": "distY",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0253,
+                  "y": 0.5215,
+                  "uniqueID": "id-16811",
+                  "name": "distZ",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Readme",
+                  "x": 0.7795,
+                  "y": 0.2788,
+                  "uniqueID": "id-16812",
+                  "name": "README",
+                  "ioValues": [
+                    {
+                      "name": "value",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "readMeText": "Readme text here",
+                  "global": true
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.38,
+                  "y": 0.2896,
+                  "uniqueID": "id-16813",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 10
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.6035,
+                  "y": 0.2143,
+                  "uniqueID": "id-16814",
+                  "ioValues": [
+                    {
+                      "name": "shape",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "count",
+                      "ioValue": 5
+                    },
+                    {
+                      "name": "distX",
+                      "ioValue": 20
+                    },
+                    {
+                      "name": "distY",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "distZ",
+                      "ioValue": 0
+                    }
+                  ],
+                  "interpreterVersion": 1,
+                  "code": "\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(\n  shape: Assembly,\n  count: number = 5,\n  distX: number = 10,\n  distY: number = 0,\n  distZ: number = 0           \n) {\n  let shapesArray = [];\n  for (let i = 0; i < count; i++) {\n    const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i)\n        leaf.plane = leaf.plane.translateZ(distZ * i)\n      } else {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i)\n      }\n      return leaf;\n    })\n    shapesArray.push(offsetAssembly)\n  }\n  return shapesArray;\n}\n",
+                  "compiledCode": "\"use strict\";\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(shape, count = 5, distX = 10, distY = 0, distZ = 0) {\n    let shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i);\n                leaf.plane = leaf.plane.translateZ(distZ * i);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i);\n            }\n            return leaf;\n        });\n        shapesArray.push(offsetAssembly);\n    }\n    return shapesArray;\n}\n"
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.4012,
+                  "y": 0.6829,
+                  "uniqueID": "id-16815",
+                  "ioValues": [
+                    {
+                      "name": "shape",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "count",
+                      "ioValue": 1
+                    },
+                    {
+                      "name": "distX",
+                      "ioValue": 940
+                    },
+                    {
+                      "name": "distY",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "distZ",
+                      "ioValue": 0
+                    }
+                  ],
+                  "interpreterVersion": 1,
+                  "code": "\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(\n  shape: Assembly,\n  count: number = 5,\n  distX: number = 10,\n  distY: number = 0,\n  distZ: number = 0\n) {\n  let shapesArray = [];\n  for (let i = 0; i < count; i++) {\n    const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n      if (leaf.is2D()) {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i)\n        leaf.plane = leaf.plane.translateZ(distZ * i)\n      } else {\n        leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i)\n      }\n      return leaf;\n    })\n    shapesArray.push(offsetAssembly)\n  }\n  return shapesArray;\n}\n",
+                  "compiledCode": "\"use strict\";\n/**\n * =========================================================================\n *  ABUNDANCE CODE ATOM — Quick Reference\n * =========================================================================\n *\n *  HOW INPUTS WORK\n *  ---------------\n *  Every parameter of run() becomes an input port on this atom.\n *  Four types are supported:\n *\n *    number   -> numeric input / slider\n *    string   -> text input  (great for hex color codes, labels, etc.)\n *    boolean  -> true/false toggle\n *    Assembly -> geometry -- wire this to the output of another atom\n *\n *  Give a parameter a default value ( = x ) to make it optional.\n *  Mark it with ? (name?: Assembly) to make it optional with no default.\n *  Parameters without a default must be connected before the atom runs.\n *\n *  RETURN VALUE\n *  ------------\n *  Return an Assembly, an Assembly[], or a primitive (number/string/boolean).\n *  Returning an Assembly[] lets downstream atoms (BOM, cut layout...)\n *  see each piece independently.\n *\n *  GEOMETRY API  (replicad is available as a global)\n *  -------------------------------------------------\n *  Create 2-D sketches\n *    replicad.drawCircle(radius)\n *    replicad.drawRectangle(width, height)\n *    replicad.drawRoundedRectangle(width, height, cornerRadius)\n *\n *  Turn a 2-D sketch into a 3-D solid\n *    sketch.sketchOnPlane().extrude(distance)\n *    sketch.sketchOnPlane().revolve()          // rotate 360 deg around Z\n *\n *  Create 3-D primitives directly\n *    replicad.makeBaseBox(width, depth, height)\n *    replicad.makeSphere(radius)\n *    replicad.makeCylinder(radius, height)\n *\n *  Boolean operations\n *    solidA.fuse(solidB)                       // union\n *    solidA.cut(solidB)                        // difference (cut a hole)\n *    solidA.intersect(solidB)                  // intersection\n *\n *  Post-processing\n *    solid.fillet(radius)                      // round ALL edges\n *    solid.fillet(r, e => e.inPlane(\"XY\", z))  // round only top-face edges\n *    solid.chamfer(distance)                   // bevel ALL edges\n *    solid.translate(x, y, z)                  // move the solid\n *    solid.rotate(angle, [0, 0, 1])            // rotate around Z axis\n *\n *  ASSEMBLY CLASS\n *  --------------\n *  Wrap any replicad solid in an Assembly to attach display metadata:\n *    new Assembly({ geometry, color, tags, bom })\n *      geometry -> replicad solid / drawing returned by the API above\n *      color    -> hex string shown in the 3-D viewport  (\"#A3CE5B\")\n *      tags     -> string[] used for filtering in cut layout / BOM\n *      bom      -> string[] lines added to the Bill of Materials panel\n *\n *  AI PROMPT TIP\n *  -------------\n *  Copy the code in this editor into ChatGPT / Claude and say something like:\n *    \"Modify this Abundance Code Atom to create a gear with 12 teeth\"\n *    \"Change this to make a hexagonal nut instead of a round plate\"\n *  The comments above give the AI all the context it needs to produce\n *  valid, working Abundance TypeScript code.\n * =========================================================================\n */\n/**\n * A rectangular mounting plate with a circular hole in the centre.\n * All parameters have defaults so the atom produces geometry immediately\n * after creation — no connections required to get started.\n */\nfunction run(shape, count = 5, distX = 10, distY = 0, distZ = 0) {\n    let shapesArray = [];\n    for (let i = 0; i < count; i++) {\n        const offsetAssembly = new Assembly(shape).onLeafs((leaf) => {\n            if (leaf.is2D()) {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i);\n                leaf.plane = leaf.plane.translateZ(distZ * i);\n            }\n            else {\n                leaf.geometry = leaf.geometry.clone().translate(distX * i, distY * i, distZ * i);\n            }\n            return leaf;\n        });\n        shapesArray.push(offsetAssembly);\n    }\n    return shapesArray;\n}\n"
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.459,
+                  "y": 0.4143,
+                  "uniqueID": "id-16816",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 3
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 9
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.5247,
+                  "y": 0.4743,
+                  "uniqueID": "id-16817",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": true
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape 2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.679,
+                  "y": 0.2171,
+                  "uniqueID": "id-16818",
+                  "ioValues": [
+                    {
+                      "name": "Shape",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Number",
+                      "ioValue": 5
+                    },
+                    {
+                      "name": "distX",
+                      "ioValue": 10
+                    },
+                    {
+                      "name": "distY",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "distZ",
+                      "ioValue": 0
+                    }
+                  ],
+                  "interpreterVersion": 0,
+                  "code": "// Example Code\nconst Inputs = [\n  { inputName: \"Shape\", type: \"geometry\", defaultValue: null },\n  { inputName: \"Number\", type: \"number\", defaultValue: 5 },\n  { inputName: \"distX\", type: \"number\", defaultValue: 10 },\n    { inputName: \"distY\", type: \"number\", defaultValue: 0 },\n    { inputName: \"distZ\", type: \"number\", defaultValue: 0 }\n];\n\nlet shapesArray = [];\nfor (let i = 0; i < Number; i++) {\n    let rotatedShape = await Move(Shape, distX * i, distY * i,distZ * i);\n    shapesArray.push(rotatedShape);\n}\n\nlet assembledShape = await Assembly(shapesArray)\n\nreturn assembledShape;\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n    /**\n    To Use the Code Atom, enter your inputs to the input list a.e Inputs:[shape, height]\n    If your input is connected to another atom with a replicad geometry you can access its geometry by looking up its ID in your library. a.e library[Input1].geometry[0] \n    Use any replicad available methods to modify your geometry. Learn more about all of the available methods at \n    https://replicad.xyz/docs/introapp/UserGuide.html \n    Return a replicad object that includes geometry, color, tags and plane. \n\n\n    Example Code Atom:\n\n      Inputs:[shape, x];\n\n      let finalShape = library[shape].geometry[0].clone.translate[x,0,0]\n\n      return {geometry: finalShape, color: library[shape].color, plane: library[shape].plane, tags: library[shape].tags }\n\n      - See more examples at _______ \n\n\n    */\n"
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16806",
+                  "ap2ID": "id-16813"
+                },
+                {
+                  "ap2Name": "count",
+                  "ap1ID": "id-16807",
+                  "ap2ID": "id-16815"
+                },
+                {
+                  "ap2Name": "shape",
+                  "ap1ID": "id-16808",
+                  "ap2ID": "id-16815"
+                },
+                {
+                  "ap2Name": "distX",
+                  "ap1ID": "id-16809",
+                  "ap2ID": "id-16815"
+                },
+                {
+                  "ap2Name": "distY",
+                  "ap1ID": "id-16810",
+                  "ap2ID": "id-16815"
+                },
+                {
+                  "ap2Name": "distZ",
+                  "ap1ID": "id-16811",
+                  "ap2ID": "id-16815"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16813",
+                  "ap2ID": "id-16816"
+                },
+                {
+                  "ap2Name": "Shape 2",
+                  "ap1ID": "id-16813",
+                  "ap2ID": "id-16817"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-16815",
+                  "ap2ID": "id-16805"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-16816",
+                  "ap2ID": "id-16817"
+                },
+                {
+                  "ap2Name": "shape",
+                  "ap1ID": "id-16817",
+                  "ap2ID": "id-16814"
+                }
+              ],
+              "parentRepo": {
+                "owner": "alzatin",
+                "repoName": "Linear-Pattern",
+                "privateRepo": false,
+                "dateModified": "2026-06-03T16:57:00Z"
+              },
+              "lastReloadedFromGithubAt": 1797699329086,
+              "unitsKey": "MM",
+              "fileTypeVersion": 1,
+              "scaleToProjectUnits": true
+            },
+            {
+              "atomType": "Color",
+              "x": 0.55,
+              "y": 0.3,
+              "uniqueID": "id-16868",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "selectedColor": "Custom",
+              "customColor": "#d98a5f"
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.4,
+              "y": 0.6,
+              "uniqueID": "id-16871",
+              "name": "'Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block ' + L + ' × ' + W + ' × 60 mm (' + Li + ' × ' + Wi + ' × 2.4 in)'",
+              "ioValues": [
+                {
+                  "name": "L",
+                  "ioValue": 675,
+                  "currentEquation": "Depth - 325"
+                },
+                {
+                  "name": "W",
+                  "ioValue": 356,
+                  "currentEquation": "round(2 * Column_Width - 20)"
+                },
+                {
+                  "name": "Li",
+                  "ioValue": 26.6,
+                  "currentEquation": "round((Depth - 325) / 25.4, 1)"
+                },
+                {
+                  "name": "Wi",
+                  "ioValue": 14,
+                  "currentEquation": "round((2 * Column_Width - 20) / 25.4, 1)"
+                }
+              ],
+              "currentEquation": "'Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block ' + L + ' × ' + W + ' × 60 mm (' + Li + ' × ' + Wi + ' × 2.4 in)'"
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.4,
+              "y": 0.75,
+              "uniqueID": "id-16879",
+              "name": "round(4.49 * (Depth - 325) * (2 * Column_Width - 20) * 60 / 25.4^3 / 144, 2)",
+              "currentEquation": "round(4.49 * (Depth - 325) * (2 * Column_Width - 20) * 60 / 25.4^3 / 144, 2)"
+            },
+            {
+              "atomType": "Equation",
+              "x": 0.4,
+              "y": 0.9,
+              "uniqueID": "id-16883",
+              "name": "max(Sections - 1, 1)",
+              "currentEquation": "max(Sections - 1, 1)"
+            },
+            {
+              "atomType": "Add-BOM-Tag",
+              "x": 0.7,
+              "y": 0.45,
+              "uniqueID": "id-16887",
+              "name": "Add BOM Tag",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Item Name",
+                  "ioValue": "Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 356 × 60 mm (26.6 × 14 × 2.4 in)",
+                  "currentEquation": "New Item"
+                },
+                {
+                  "name": "Number Needed",
+                  "ioValue": 1
+                },
+                {
+                  "name": "Cost (USD)",
+                  "ioValue": 27.43
+                },
+                {
+                  "name": "Source Link",
+                  "ioValue": "https://perfectfit.com/products/high-resiliency-foam-sheets",
+                  "currentEquation": "https://perfectfit.com/products/high-resiliency-foam-sheets"
+                }
+              ],
+              "BOMitem": {
+                "BOMitemName": "Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 356 × 60 mm (26.6 × 14 × 2.4 in)",
+                "numberNeeded": 1,
+                "costUSD": 27.43,
+                "source": "https://perfectfit.com/products/high-resiliency-foam-sheets"
+              }
+            },
+            {
+              "atomType": "Code",
+              "x": 0.82,
+              "y": 0.45,
+              "uniqueID": "id-16894",
+              "ioValues": [
+                {
+                  "name": "part",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "show",
+                  "ioValue": 0,
+                  "currentEquation": "Sections - 1"
+                }
+              ],
+              "interpreterVersion": 1,
+              "code": "/** Passes the part on, or nothing at all when show is 0. */\nfunction run(part: Assembly, show: number = 1): Assembly {\n  const shown = show ? part : new Assembly({ geometry: [] });\n  return shown.skipDisjointPostprocess();\n}\n",
+              "compiledCode": "\"use strict\";\n/** Passes the part on, or nothing at all when show is 0. */\nfunction run(part, show = 1) {\n    const shown = show ? part : new Assembly({ geometry: [] });\n    return shown.skipDisjointPostprocess();\n}\n"
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-16774",
+              "ap2ID": "id-16798"
+            },
+            {
+              "ap2Name": "Geometry",
+              "ap1ID": "id-16798",
+              "ap2ID": "id-16819"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-16819",
+              "ap2ID": "id-16868"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-16868",
+              "ap2ID": "id-16887"
+            },
+            {
+              "ap2Name": "Item Name",
+              "ap1ID": "id-16871",
+              "ap2ID": "id-16887"
+            },
+            {
+              "ap2Name": "Cost (USD)",
+              "ap1ID": "id-16879",
+              "ap2ID": "id-16887"
+            },
+            {
+              "ap2Name": "Number Needed",
+              "ap1ID": "id-16883",
+              "ap2ID": "id-16887"
+            },
+            {
+              "ap2Name": "part",
+              "ap1ID": "id-16887",
+              "ap2ID": "id-16894"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-16894",
+              "ap2ID": "id-16772"
+            }
+          ],
+          "fileTypeVersion": 1
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.4,
+          "y": 0.92,
+          "uniqueID": "id-16905",
+          "name": "Arm Foam",
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-16907",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.1,
+              "y": 0.35,
+              "uniqueID": "id-16909",
+              "name": "Arm Block",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-16911",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.12,
+                  "y": 0.4,
+                  "uniqueID": "id-16913",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 190
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 720,
+                      "currentEquation": "Depth - 280"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.27,
+                  "y": 0.4,
+                  "uniqueID": "id-16917",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 480,
+                      "currentEquation": "Height - Seat_Height + 120"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.42,
+                  "y": 0.4,
+                  "uniqueID": "id-16921",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 370,
+                      "currentEquation": "Width / 2 - 140"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 405,
+                      "currentEquation": "(Depth - 190) / 2"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 200,
+                      "currentEquation": "Seat_Height - 180"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Color",
+                  "x": 0.57,
+                  "y": 0.4,
+                  "uniqueID": "id-16927",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "selectedColor": "Custom",
+                  "customColor": "#75dbf2"
+                },
+                {
+                  "atomType": "Equation",
+                  "x": 0.42,
+                  "y": 0.7,
+                  "uniqueID": "id-16930",
+                  "name": "'Arm block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + L + ' × ' + W + ' × 190 mm (' + Li + ' × ' + Wi + ' × 7.5 in)'",
+                  "ioValues": [
+                    {
+                      "name": "L",
+                      "ioValue": 720,
+                      "currentEquation": "Depth - 280"
+                    },
+                    {
+                      "name": "W",
+                      "ioValue": 480,
+                      "currentEquation": "Height - Seat_Height + 120"
+                    },
+                    {
+                      "name": "Li",
+                      "ioValue": 28.3,
+                      "currentEquation": "round((Depth - 280) / 25.4, 1)"
+                    },
+                    {
+                      "name": "Wi",
+                      "ioValue": 18.9,
+                      "currentEquation": "round((Height - Seat_Height + 120) / 25.4, 1)"
+                    }
+                  ],
+                  "currentEquation": "'Arm block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + L + ' × ' + W + ' × 190 mm (' + Li + ' × ' + Wi + ' × 7.5 in)'"
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.75,
+                  "y": 0.5,
+                  "uniqueID": "id-16938",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "Arm block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 720 × 480 × 190 mm (28.3 × 18.9 × 7.5 in)",
+                      "currentEquation": "New Item"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 1
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://foamorder.com/foam/upholstery-sheets",
+                      "currentEquation": "https://foamorder.com/foam/upholstery-sheets"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "Arm block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 720 × 480 × 190 mm (28.3 × 18.9 × 7.5 in)",
+                    "numberNeeded": 1,
+                    "costUSD": 0,
+                    "source": "https://foamorder.com/foam/upholstery-sheets"
+                  }
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16913",
+                  "ap2ID": "id-16917"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16917",
+                  "ap2ID": "id-16921"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16921",
+                  "ap2ID": "id-16927"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16927",
+                  "ap2ID": "id-16938"
+                },
+                {
+                  "ap2Name": "Item Name",
+                  "ap1ID": "id-16930",
+                  "ap2ID": "id-16938"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-16938",
+                  "ap2ID": "id-16911"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.1,
+              "y": 0.6,
+              "uniqueID": "id-16945",
+              "name": "Arm Cushion",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-16947",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.12,
+                  "y": 0.4,
+                  "uniqueID": "id-16949",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 30
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 720,
+                      "currentEquation": "Depth - 280"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.27,
+                  "y": 0.4,
+                  "uniqueID": "id-16953",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 380,
+                      "currentEquation": "Height - Seat_Height + 20"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.42,
+                  "y": 0.4,
+                  "uniqueID": "id-16957",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 260,
+                      "currentEquation": "Width / 2 - 250"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 405,
+                      "currentEquation": "(Depth - 190) / 2"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 270,
+                      "currentEquation": "Seat_Height - 110"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Color",
+                  "x": 0.57,
+                  "y": 0.4,
+                  "uniqueID": "id-16963",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "selectedColor": "Custom",
+                  "customColor": "#e2c66c"
+                },
+                {
+                  "atomType": "Equation",
+                  "x": 0.42,
+                  "y": 0.7,
+                  "uniqueID": "id-16966",
+                  "name": "'Arm cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to ' + L + ' × ' + W + ' × 30 mm (' + Li + ' × ' + Wi + ' × 1.2 in)'",
+                  "ioValues": [
+                    {
+                      "name": "L",
+                      "ioValue": 720,
+                      "currentEquation": "Depth - 280"
+                    },
+                    {
+                      "name": "W",
+                      "ioValue": 380,
+                      "currentEquation": "Height - Seat_Height + 20"
+                    },
+                    {
+                      "name": "Li",
+                      "ioValue": 28.3,
+                      "currentEquation": "round((Depth - 280) / 25.4, 1)"
+                    },
+                    {
+                      "name": "Wi",
+                      "ioValue": 15,
+                      "currentEquation": "round((Height - Seat_Height + 20) / 25.4, 1)"
+                    }
+                  ],
+                  "currentEquation": "'Arm cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to ' + L + ' × ' + W + ' × 30 mm (' + Li + ' × ' + Wi + ' × 1.2 in)'"
+                },
+                {
+                  "atomType": "Add-BOM-Tag",
+                  "x": 0.75,
+                  "y": 0.5,
+                  "uniqueID": "id-16974",
+                  "name": "Add BOM Tag",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "Arm cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 720 × 380 × 30 mm (28.3 × 15 × 1.2 in)",
+                      "currentEquation": "New Item"
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 1
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": "https://www.foambymail.com/product/super-soft-foam.html",
+                      "currentEquation": "https://www.foambymail.com/product/super-soft-foam.html"
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "Arm cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 720 × 380 × 30 mm (28.3 × 15 × 1.2 in)",
+                    "numberNeeded": 1,
+                    "costUSD": 0,
+                    "source": "https://www.foambymail.com/product/super-soft-foam.html"
+                  }
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16949",
+                  "ap2ID": "id-16953"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16953",
+                  "ap2ID": "id-16957"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16957",
+                  "ap2ID": "id-16963"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-16963",
+                  "ap2ID": "id-16974"
+                },
+                {
+                  "ap2Name": "Item Name",
+                  "ap1ID": "id-16966",
+                  "ap2ID": "id-16974"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-16974",
+                  "ap2ID": "id-16947"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Assembly",
+              "x": 0.3,
+              "y": 0.45,
+              "uniqueID": "id-16981",
+              "ioValues": [
+                {
+                  "name": "makeDisjoint",
+                  "ioValue": true
+                },
+                {
+                  "name": "Shape 1",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape2",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape3",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Rotate",
+              "x": 0.45,
+              "y": 0.65,
+              "uniqueID": "id-16987",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "x-axis degrees",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "y-axis degrees",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "z-axis degrees",
+                  "ioValue": 180
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.58,
+              "y": 0.65,
+              "uniqueID": "id-16993",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 810,
+                  "currentEquation": "Depth - 190"
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 0,
+                  "currentEquation": "0"
+                }
+              ]
+            },
+            {
+              "atomType": "Code",
+              "x": 0.75,
+              "y": 0.5,
+              "uniqueID": "id-16999",
+              "ioValues": [
+                {
+                  "name": "right",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "left",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "rightArm",
+                  "ioValue": false,
+                  "currentEquation": "Right_Arm"
+                },
+                {
+                  "name": "leftArm",
+                  "ioValue": false,
+                  "currentEquation": "Left_Arm"
+                }
+              ],
+              "interpreterVersion": 1,
+              "code": "/** Keeps the arms that are switched on, or nothing at all. */\nfunction run(right: Assembly, left: Assembly, rightArm: number = 0, leftArm: number = 0): Assembly {\n  const shown = [rightArm && right, leftArm && left].filter(Boolean) as Assembly[];\n  const arms = shown.length === 1 ? shown[0] : new Assembly({ geometry: shown });\n  return arms.skipDisjointPostprocess();\n}\n",
+              "compiledCode": "\"use strict\";\n/** Keeps the arms that are switched on, or nothing at all. */\nfunction run(right, left, rightArm = 0, leftArm = 0) {\n    const shown = [rightArm && right, leftArm && left].filter(Boolean);\n    const arms = shown.length === 1 ? shown[0] : new Assembly({ geometry: shown });\n    return arms.skipDisjointPostprocess();\n}\n"
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "Shape 1",
+              "ap1ID": "id-16909",
+              "ap2ID": "id-16981"
+            },
+            {
+              "ap2Name": "Shape2",
+              "ap1ID": "id-16945",
+              "ap2ID": "id-16981"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-16981",
+              "ap2ID": "id-16987"
+            },
+            {
+              "ap2Name": "right",
+              "ap1ID": "id-16981",
+              "ap2ID": "id-16999"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-16987",
+              "ap2ID": "id-16993"
+            },
+            {
+              "ap2Name": "left",
+              "ap1ID": "id-16993",
+              "ap2ID": "id-16999"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-16999",
+              "ap2ID": "id-16907"
             }
           ],
           "fileTypeVersion": 1
@@ -3616,11 +5141,6 @@
           "ap2ID": "id-14050"
         },
         {
-          "ap2Name": "Columns",
-          "ap1ID": "id-13649",
-          "ap2ID": "id-14050"
-        },
-        {
           "ap2Name": "Shape 1",
           "ap1ID": "id-13652",
           "ap2ID": "id-13829"
@@ -3648,6 +5168,11 @@
         {
           "ap2Name": "Shape7",
           "ap1ID": "id-14050",
+          "ap2ID": "id-13829"
+        },
+        {
+          "ap2Name": "Shape5",
+          "ap1ID": "id-16770",
           "ap2ID": "id-13829"
         }
       ],
@@ -6525,6 +8050,11 @@
       "ap2Name": "Columns",
       "ap1ID": "id-16008",
       "ap2ID": "id-13840"
+    },
+    {
+      "ap2Name": "Column_Width",
+      "ap1ID": "id-16012",
+      "ap2ID": "id-13633"
     },
     {
       "ap2Name": "Column_Width",
