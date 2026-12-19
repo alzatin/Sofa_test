@@ -42,8 +42,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.1378,
-      "y": 0.3095,
+      "x": 0.1351,
+      "y": 0.3036,
       "uniqueID": "id-13472",
       "name": "Quilted Cover",
       "ioValues": [
@@ -863,8 +863,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.1331,
-      "y": 0.5089,
+      "x": 0.1345,
+      "y": 0.494,
       "uniqueID": "id-13633",
       "name": "Foam Core",
       "ioValues": [
@@ -1574,7 +1574,7 @@
             },
             {
               "atomType": "Color",
-              "x": 0.7677,
+              "x": 0.7649,
               "y": 0.5,
               "uniqueID": "id-13775",
               "ioValues": [
