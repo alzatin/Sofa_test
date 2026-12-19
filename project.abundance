@@ -235,8 +235,8 @@
               "x": 0.4,
               "y": 0.8,
               "uniqueID": "id-15040",
-              "name": "ceil(((Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance + 66 > 1350 ? 3 * (Width - 80) * (1 + Puff_Allowance / 100) + 2 * (Depth - 80) * (1 + Puff_Allowance / 100) + 10 * Seam_Allowance + 170 : (Depth + 4 * Height - 110) * (1 + Puff_Allowance / 100) + 12 * Seam_Allowance + 50) / 914.4)",
-              "currentEquation": "ceil(((Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance + 66 > 1350 ? 3 * (Width - 80) * (1 + Puff_Allowance / 100) + 2 * (Depth - 80) * (1 + Puff_Allowance / 100) + 10 * Seam_Allowance + 170 : (Depth + 4 * Height - 110) * (1 + Puff_Allowance / 100) + 12 * Seam_Allowance + 50) / 914.4)"
+              "name": "ceil(((Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance + 66 > 1350 ? 3 * (Width - 80) * (1 + Puff_Allowance / 100) + 2 * (Depth - 80) * (1 + Puff_Allowance / 100) + 10 * Seam_Allowance + 170 + (min(Depth + Seat_Height - 329, Height + 319) * (1 + Puff_Allowance / 100) + 4 * Seam_Allowance + 10 > 1350 ? (Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance : 0) : (Depth + 4 * Height - 110) * (1 + Puff_Allowance / 100) + 12 * Seam_Allowance + 50) / 914.4)",
+              "currentEquation": "ceil(((Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance + 66 > 1350 ? 3 * (Width - 80) * (1 + Puff_Allowance / 100) + 2 * (Depth - 80) * (1 + Puff_Allowance / 100) + 10 * Seam_Allowance + 170 + (min(Depth + Seat_Height - 329, Height + 319) * (1 + Puff_Allowance / 100) + 4 * Seam_Allowance + 10 > 1350 ? (Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance : 0) : (Depth + 4 * Height - 110) * (1 + Puff_Allowance / 100) + 12 * Seam_Allowance + 50) / 914.4)"
             },
             {
               "atomType": "Add-BOM-Tag",
