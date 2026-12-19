@@ -42,8 +42,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.1304,
-      "y": 0.2976,
+      "x": 0.1378,
+      "y": 0.3095,
       "uniqueID": "id-13472",
       "name": "Quilted Cover",
       "ioValues": [
@@ -146,27 +146,28 @@
                   "currentEquation": "Height"
                 },
                 {
-                  "name": "seatHeight",
-                  "ioValue": 380,
-                  "currentEquation": "Seat_Height"
-                },
-                {
                   "name": "columns",
                   "ioValue": 5,
                   "currentEquation": "Columns"
                 },
                 {
                   "name": "puff",
-                  "ioValue": 40
+                  "ioValue": 40,
+                  "currentEquation": "40"
                 },
                 {
                   "name": "nest",
-                  "ioValue": 64
+                  "ioValue": 120
+                },
+                {
+                  "name": "armHeight",
+                  "ioValue": 430,
+                  "currentEquation": "Seat_Height + 50"
                 }
               ],
               "interpreterVersion": 1,
-              "code": "/**\n * Main quilted panel of the cover. One piece runs up the front, over the seat\n * and back, and down the rear. Each column is a smooth loft from a stitched\n * seam, through a puffed middle, to the next seam.\n */\nfunction run(\n  width: number = 940,\n  depth: number = 1000,\n  height: number = 740,\n  seatHeight: number = 380,\n  columns: number = 5,\n  puff: number = 40, // how far the quilting stands out from its seams\n  nest: number = 64, // how far the middle of the seat sinks below the arms\n): Assembly {\n  const D = depth, H = height, S = seatHeight;\n  const back = D - 355; // front of the backrest\n  // Cross seams seen from the side: [y, z, how y and z shift in the sunken middle]\n  const seams = [\n    [0, 0, 0, 0], [0, S * 0.48, 0, 0], [15, S - 13, 0, -0.35],\n    [back * 0.34, S, 0, -0.8], [back * 0.67, S, 0, -1], [back, S, 0.35, -1.1],\n    [back + 8, S + (H - S) * 0.31, 0.4, 0], // button row\n    [back + 20, H - 107, 0.3, 0],\n    [D - 15, H - 10, 0, 0], [D, H * 0.73, 0, 0], [D, S, 0, 0],\n    [D, S * 0.48, 0, 0], [D, 0, 0, 0],\n  ];\n  const last = seams.length - 1;\n  const roll = 7; // the span that rolls over the top of the backrest\n\n  /** Outline of the panel at x. sink: 0 at the arms, 1 in the middle. */\n  const section = (x: number, sink: number, middle: boolean) => {\n    const inset = puff * (middle ? 0.5 : 1);\n    const bulge = puff * (middle ? 0.5 : 0.25);\n    const raw = seams.map(([y, z, dy, dz]) => [y + dy * nest * sink, z + dz * nest * sink]);\n    const pts = raw.map((p, i) => {\n      if (i === 0) return [p[0] + inset, 0];\n      if (i === last) return [p[0] - inset, 0];\n      const a = raw[i - 1], b = raw[i + 1];\n      const len = Math.hypot(b[0] - a[0], b[1] - a[1]);\n      return [p[0] + (inset * (b[1] - a[1])) / len, p[1] - (inset * (b[0] - a[0])) / len];\n    });\n    let pen = replicad.draw(pts[0]);\n    for (let i = 0; i < last; i++) {\n      const a = pts[i], b = pts[i + 1];\n      const dy = b[0] - a[0], dz = b[1] - a[1];\n      const k = ((4 / 3) * bulge) / Math.hypot(dy, dz);\n      let c1 = [a[0] + dy / 3 - dz * k, a[1] + dz / 3 + dy * k];\n      let c2 = [b[0] - dy / 3 - dz * k, b[1] - dz / 3 + dy * k];\n      if (i === roll) {\n        c1 = [a[0] - 15, b[1] + 1.5 * bulge];\n        c2 = [a[0] + dy * 0.45, b[1] + 2 * bulge];\n      }\n      pen = pen.cubicBezierCurveTo(b, c1, c2);\n    }\n    return pen.close().sketchOnPlane(\"YZ\", x);\n  };\n\n  const w = width / columns;\n  const x = (i: number) => (i - columns / 2) * w;\n  const sink = (i: number) => Math.min(1, i, columns - i);\n  let panel: any = null;\n  for (let i = 0; i < columns; i++) {\n    const column = section(x(i), sink(i), false).loftWith(\n      [\n        section(x(i + 0.5), Math.pow(sink(i + 0.5), 0.7), true),\n        section(x(i + 1), sink(i + 1), false),\n      ],\n      { ruled: false },\n    );\n    panel = panel ? panel.fuse(column) : column;\n  }\n  return new Assembly({ geometry: panel, color: \"#7B5239\", tags: [\"cover\"] });\n}",
-              "compiledCode": "\"use strict\";\n/**\n * Main quilted panel of the cover. One piece runs up the front, over the seat\n * and back, and down the rear. Each column is a smooth loft from a stitched\n * seam, through a puffed middle, to the next seam.\n */\nfunction run(width = 940, depth = 1000, height = 740, seatHeight = 380, columns = 5, puff = 40, // how far the quilting stands out from its seams\nnest = 64) {\n    const D = depth, H = height, S = seatHeight;\n    const back = D - 355; // front of the backrest\n    // Cross seams seen from the side: [y, z, how y and z shift in the sunken middle]\n    const seams = [\n        [0, 0, 0, 0], [0, S * 0.48, 0, 0], [15, S - 13, 0, -0.35],\n        [back * 0.34, S, 0, -0.8], [back * 0.67, S, 0, -1], [back, S, 0.35, -1.1],\n        [back + 8, S + (H - S) * 0.31, 0.4, 0], // button row\n        [back + 20, H - 107, 0.3, 0],\n        [D - 15, H - 10, 0, 0], [D, H * 0.73, 0, 0], [D, S, 0, 0],\n        [D, S * 0.48, 0, 0], [D, 0, 0, 0],\n    ];\n    const last = seams.length - 1;\n    const roll = 7; // the span that rolls over the top of the backrest\n    /** Outline of the panel at x. sink: 0 at the arms, 1 in the middle. */\n    const section = (x, sink, middle) => {\n        const inset = puff * (middle ? 0.5 : 1);\n        const bulge = puff * (middle ? 0.5 : 0.25);\n        const raw = seams.map(([y, z, dy, dz]) => [y + dy * nest * sink, z + dz * nest * sink]);\n        const pts = raw.map((p, i) => {\n            if (i === 0)\n                return [p[0] + inset, 0];\n            if (i === last)\n                return [p[0] - inset, 0];\n            const a = raw[i - 1], b = raw[i + 1];\n            const len = Math.hypot(b[0] - a[0], b[1] - a[1]);\n            return [p[0] + (inset * (b[1] - a[1])) / len, p[1] - (inset * (b[0] - a[0])) / len];\n        });\n        let pen = replicad.draw(pts[0]);\n        for (let i = 0; i < last; i++) {\n            const a = pts[i], b = pts[i + 1];\n            const dy = b[0] - a[0], dz = b[1] - a[1];\n            const k = ((4 / 3) * bulge) / Math.hypot(dy, dz);\n            let c1 = [a[0] + dy / 3 - dz * k, a[1] + dz / 3 + dy * k];\n            let c2 = [b[0] - dy / 3 - dz * k, b[1] - dz / 3 + dy * k];\n            if (i === roll) {\n                c1 = [a[0] - 15, b[1] + 1.5 * bulge];\n                c2 = [a[0] + dy * 0.45, b[1] + 2 * bulge];\n            }\n            pen = pen.cubicBezierCurveTo(b, c1, c2);\n        }\n        return pen.close().sketchOnPlane(\"YZ\", x);\n    };\n    const w = width / columns;\n    const x = (i) => (i - columns / 2) * w;\n    const sink = (i) => Math.min(1, i, columns - i);\n    let panel = null;\n    for (let i = 0; i < columns; i++) {\n        const column = section(x(i), sink(i), false).loftWith([\n            section(x(i + 0.5), Math.pow(sink(i + 0.5), 0.7), true),\n            section(x(i + 1), sink(i + 1), false),\n        ], { ruled: false });\n        panel = panel ? panel.fuse(column) : column;\n    }\n    return new Assembly({ geometry: panel, color: \"#7B5239\", tags: [\"cover\"] });\n}\n"
+              "code": "/**\n * Main quilted panel of the cover. One piece runs up the front, over the seat\n * and back, and down the rear. Each column is a smooth loft from a stitched\n * seam, through a puffed middle, to the next seam.\n */\nfunction run(\n  width: number = 940,\n  depth: number = 1000,\n  height: number = 740,\n  armHeight: number = 430, // the front edge of the seat puffs up to about 50 below this\n  columns: number = 5,\n  puff: number = 40, // how far the quilting stands out from its seams\n  nest: number = 120, // how far the back of the seat sinks below the arms\n): Assembly {\n  const D = depth, H = height, A = armHeight;\n  const back = D - 355; // front of the backrest\n  // Cross seams seen from the side: [y, z, how y and z shift in the sunken middle]\n  const seams = [\n    [0, 0, 0, 0], [0, A * 0.48, 0, 0], [15, A - 13, 0, -0.18],\n    [back * 0.34, A, 0, -0.65], [back * 0.67, A, 0, -0.9], [back, A, 0.19, -1],\n    [back + 8, A + (H - A) * 0.1, 0.21, 0], // button row\n    [back + 20, H - 120, 0.16, 0],\n    [D - 15, H - 2, 0, 0], [D, H * 0.73, 0, 0], [D, A - puff, 0, 0],\n    [D, A * 0.48, 0, 0], [D, 0, 0, 0],\n  ];\n  const last = seams.length - 1;\n  const roll = 7; // the span that rolls over the top of the backrest\n\n  /** Outline of the panel at x. sink: 0 at the arms, 1 in the middle. */\n  const section = (x: number, sink: number, middle: boolean) => {\n    const inset = puff * (middle ? 0.5 : 1);\n    const bulge = puff * (middle ? 0.5 : 0.25);\n    const raw = seams.map(([y, z, dy, dz]) => [y + dy * nest * sink, z + dz * nest * sink]);\n    const pts = raw.map((p, i) => {\n      if (i === 0) return [p[0] + inset, 0];\n      if (i === last) return [p[0] - inset, 0];\n      const a = raw[i - 1], b = raw[i + 1];\n      const len = Math.hypot(b[0] - a[0], b[1] - a[1]);\n      return [p[0] + (inset * (b[1] - a[1])) / len, p[1] - (inset * (b[0] - a[0])) / len];\n    });\n    let pen = replicad.draw(pts[0]);\n    for (let i = 0; i < last; i++) {\n      const a = pts[i], b = pts[i + 1];\n      const dy = b[0] - a[0], dz = b[1] - a[1];\n      const k = ((4 / 3) * bulge) / Math.hypot(dy, dz);\n      let c1 = [a[0] + dy / 3 - dz * k, a[1] + dz / 3 + dy * k];\n      let c2 = [b[0] - dy / 3 - dz * k, b[1] - dz / 3 + dy * k];\n      if (i === roll) {\n        c1 = [a[0] - 15, b[1] + 1.5 * bulge];\n        c2 = [a[0] + dy * 0.45, b[1] + 2 * bulge];\n      }\n      pen = pen.cubicBezierCurveTo(b, c1, c2);\n    }\n    return pen.close().sketchOnPlane(\"YZ\", x);\n  };\n\n  const w = width / columns;\n  const x = (i: number) => (i - columns / 2) * w;\n  const sink = (i: number) => Math.min(1, i, columns - i);\n  let panel: any = null;\n  for (let i = 0; i < columns; i++) {\n    const column = section(x(i), sink(i), false).loftWith(\n      [\n        section(x(i + 0.5), Math.pow(sink(i + 0.5), 0.7), true),\n        section(x(i + 1), sink(i + 1), false),\n      ],\n      { ruled: false },\n    );\n    panel = panel ? panel.fuse(column) : column;\n  }\n  return new Assembly({ geometry: panel, color: \"#7B5239\", tags: [\"cover\"] });\n}",
+              "compiledCode": "\"use strict\";\n/**\n * Main quilted panel of the cover. One piece runs up the front, over the seat\n * and back, and down the rear. Each column is a smooth loft from a stitched\n * seam, through a puffed middle, to the next seam.\n */\nfunction run(width = 940, depth = 1000, height = 740, armHeight = 430, // the front edge of the seat puffs up to about 50 below this\ncolumns = 5, puff = 40, // how far the quilting stands out from its seams\nnest = 120) {\n    const D = depth, H = height, A = armHeight;\n    const back = D - 355; // front of the backrest\n    // Cross seams seen from the side: [y, z, how y and z shift in the sunken middle]\n    const seams = [\n        [0, 0, 0, 0], [0, A * 0.48, 0, 0], [15, A - 13, 0, -0.18],\n        [back * 0.34, A, 0, -0.65], [back * 0.67, A, 0, -0.9], [back, A, 0.19, -1],\n        [back + 8, A + (H - A) * 0.1, 0.21, 0], // button row\n        [back + 20, H - 120, 0.16, 0],\n        [D - 15, H - 2, 0, 0], [D, H * 0.73, 0, 0], [D, A - puff, 0, 0],\n        [D, A * 0.48, 0, 0], [D, 0, 0, 0],\n    ];\n    const last = seams.length - 1;\n    const roll = 7; // the span that rolls over the top of the backrest\n    /** Outline of the panel at x. sink: 0 at the arms, 1 in the middle. */\n    const section = (x, sink, middle) => {\n        const inset = puff * (middle ? 0.5 : 1);\n        const bulge = puff * (middle ? 0.5 : 0.25);\n        const raw = seams.map(([y, z, dy, dz]) => [y + dy * nest * sink, z + dz * nest * sink]);\n        const pts = raw.map((p, i) => {\n            if (i === 0)\n                return [p[0] + inset, 0];\n            if (i === last)\n                return [p[0] - inset, 0];\n            const a = raw[i - 1], b = raw[i + 1];\n            const len = Math.hypot(b[0] - a[0], b[1] - a[1]);\n            return [p[0] + (inset * (b[1] - a[1])) / len, p[1] - (inset * (b[0] - a[0])) / len];\n        });\n        let pen = replicad.draw(pts[0]);\n        for (let i = 0; i < last; i++) {\n            const a = pts[i], b = pts[i + 1];\n            const dy = b[0] - a[0], dz = b[1] - a[1];\n            const k = ((4 / 3) * bulge) / Math.hypot(dy, dz);\n            let c1 = [a[0] + dy / 3 - dz * k, a[1] + dz / 3 + dy * k];\n            let c2 = [b[0] - dy / 3 - dz * k, b[1] - dz / 3 + dy * k];\n            if (i === roll) {\n                c1 = [a[0] - 15, b[1] + 1.5 * bulge];\n                c2 = [a[0] + dy * 0.45, b[1] + 2 * bulge];\n            }\n            pen = pen.cubicBezierCurveTo(b, c1, c2);\n        }\n        return pen.close().sketchOnPlane(\"YZ\", x);\n    };\n    const w = width / columns;\n    const x = (i) => (i - columns / 2) * w;\n    const sink = (i) => Math.min(1, i, columns - i);\n    let panel = null;\n    for (let i = 0; i < columns; i++) {\n        const column = section(x(i), sink(i), false).loftWith([\n            section(x(i + 0.5), Math.pow(sink(i + 0.5), 0.7), true),\n            section(x(i + 1), sink(i + 1), false),\n        ], { ruled: false });\n        panel = panel ? panel.fuse(column) : column;\n    }\n    return new Assembly({ geometry: panel, color: \"#7B5239\", tags: [\"cover\"] });\n}\n"
             },
             {
               "atomType": "Input",
@@ -270,7 +271,8 @@
                 },
                 {
                   "name": "thickness",
-                  "ioValue": 40
+                  "ioValue": 40,
+                  "currentEquation": "40"
                 },
                 {
                   "name": "height",
@@ -278,22 +280,24 @@
                   "currentEquation": "Height"
                 },
                 {
-                  "name": "seatHeight",
-                  "ioValue": 380,
-                  "currentEquation": "Seat_Height"
-                },
-                {
                   "name": "puff",
-                  "ioValue": 34
+                  "ioValue": 34,
+                  "currentEquation": "34"
                 },
                 {
                   "name": "edge",
-                  "ioValue": 40
+                  "ioValue": 40,
+                  "currentEquation": "40"
+                },
+                {
+                  "name": "armHeight",
+                  "ioValue": 430,
+                  "currentEquation": "Seat_Height + 50"
                 }
               ],
               "interpreterVersion": 1,
-              "code": "/**\n * Quilted side panel: an L of stitched squares that puff outward from x = 0.\n * Each row of squares is a smooth loft from seam, to puffed middle, to seam.\n */\nfunction run(\n  depth: number = 1000,\n  height: number = 740,\n  seatHeight: number = 380,\n  thickness: number = 40,\n  puff: number = 34,\n  edge: number = 40, // how far the panel stops short of the overall size; match the main panel's puff\n): Assembly {\n  const back = depth - 355;\n  const cols = [back * 0.34, back * 0.67, back + 5, depth - 178, depth - edge];\n  const zs = [0, seatHeight * 0.48, seatHeight - edge, height * 0.73, height - 10 - edge];\n  // Front edge at the bottom, middle and top of each row; the last row rounds over\n  const front = [\n    [edge, edge, edge], [edge, edge, edge],\n    [back + 22, back + 42, back + 46], [back + 46, back + 48, back + 115],\n  ];\n  const section = (z: number, y: number[], middle: boolean) => {\n    const base = thickness - puff + (middle ? puff * 0.35 : 0);\n    const bulge = puff * (middle ? 0.65 : 0.2);\n    let pen = replicad.draw([0, y[0]]).lineTo([base, y[0]]);\n    for (let i = 1; i < y.length; i++) {\n      const third = (y[i] - y[i - 1]) / 3, c = base + (4 / 3) * bulge;\n      pen = pen.cubicBezierCurveTo([base, y[i]], [c, y[i - 1] + third], [c, y[i] - third]);\n    }\n    return pen.lineTo([0, y[y.length - 1]]).close().sketchOnPlane(\"XY\", z);\n  };\n  let panel: any = null;\n  for (let r = 0; r < 4; r++) {\n    const rest = r < 2 ? cols : cols.slice(3);\n    const [bottom, middle, top] = front[r].map((y) => [y, ...rest]);\n    const row = section(zs[r], bottom, false).loftWith(\n      [section((zs[r] + zs[r + 1]) / 2, middle, true), section(zs[r + 1], top, false)],\n      { ruled: false },\n    );\n    panel = panel ? panel.fuse(row) : row;\n  }\n  return new Assembly({ geometry: panel, color: \"#7B5239\", tags: [\"cover\"] });\n}",
-              "compiledCode": "\"use strict\";\n/**\n * Quilted side panel: an L of stitched squares that puff outward from x = 0.\n * Each row of squares is a smooth loft from seam, to puffed middle, to seam.\n */\nfunction run(depth = 1000, height = 740, seatHeight = 380, thickness = 40, puff = 34, edge = 40) {\n    const back = depth - 355;\n    const cols = [back * 0.34, back * 0.67, back + 5, depth - 178, depth - edge];\n    const zs = [0, seatHeight * 0.48, seatHeight - edge, height * 0.73, height - 10 - edge];\n    // Front edge at the bottom, middle and top of each row; the last row rounds over\n    const front = [\n        [edge, edge, edge], [edge, edge, edge],\n        [back + 22, back + 42, back + 46], [back + 46, back + 48, back + 115],\n    ];\n    const section = (z, y, middle) => {\n        const base = thickness - puff + (middle ? puff * 0.35 : 0);\n        const bulge = puff * (middle ? 0.65 : 0.2);\n        let pen = replicad.draw([0, y[0]]).lineTo([base, y[0]]);\n        for (let i = 1; i < y.length; i++) {\n            const third = (y[i] - y[i - 1]) / 3, c = base + (4 / 3) * bulge;\n            pen = pen.cubicBezierCurveTo([base, y[i]], [c, y[i - 1] + third], [c, y[i] - third]);\n        }\n        return pen.lineTo([0, y[y.length - 1]]).close().sketchOnPlane(\"XY\", z);\n    };\n    let panel = null;\n    for (let r = 0; r < 4; r++) {\n        const rest = r < 2 ? cols : cols.slice(3);\n        const [bottom, middle, top] = front[r].map((y) => [y, ...rest]);\n        const row = section(zs[r], bottom, false).loftWith([section((zs[r] + zs[r + 1]) / 2, middle, true), section(zs[r + 1], top, false)], { ruled: false });\n        panel = panel ? panel.fuse(row) : row;\n    }\n    return new Assembly({ geometry: panel, color: \"#7B5239\", tags: [\"cover\"] });\n}\n"
+              "code": "/**\n * Quilted side panel: an L of stitched squares that puff outward from x = 0.\n * Each row of squares is a smooth loft from seam, to puffed middle, to seam.\n */\nfunction run(\n  depth: number = 1000,\n  height: number = 740,\n  armHeight: number = 430, // same as the main panel's\n  thickness: number = 40,\n  puff: number = 34,\n  edge: number = 40, // how far the panel stops short of the overall size; match the main panel's puff\n): Assembly {\n  const back = depth - 355;\n  const step = back + 22; // where the backrest starts to rise from the arm\n  const cols = [back * 0.34, back * 0.67, step, depth - 178, depth - edge];\n  const zs = [0, armHeight * 0.48, armHeight - edge, height * 0.73, height - 2 - edge];\n  // Front edge at the bottom, middle and top of each row; the last row rounds over\n  const front = [\n    [edge, edge, edge], [edge, edge, edge],\n    [step, back + 42, back + 46], [back + 46, back + 48, back + 115],\n  ];\n  const section = (z: number, y: number[], middle: boolean) => {\n    const base = thickness - puff + (middle ? puff * 0.35 : 0);\n    const bulge = puff * (middle ? 0.65 : 0.2);\n    let pen = replicad.draw([0, y[0]]).lineTo([base, y[0]]);\n    for (let i = 1; i < y.length; i++) {\n      const third = (y[i] - y[i - 1]) / 3, c = base + (4 / 3) * bulge;\n      pen = pen.cubicBezierCurveTo([base, y[i]], [c, y[i - 1] + third], [c, y[i] - third]);\n    }\n    return pen.lineTo([0, y[y.length - 1]]).close().sketchOnPlane(\"XY\", z);\n  };\n  let panel: any = null;\n  for (let r = 0; r < 4; r++) {\n    const rest = r < 2 ? cols : cols.slice(3);\n    const [bottom, middle, top] = front[r].map((y) => [y, ...rest]);\n    const row = section(zs[r], bottom, false).loftWith(\n      [section((zs[r] + zs[r + 1]) / 2, middle, true), section(zs[r + 1], top, false)],\n      { ruled: false },\n    );\n    panel = panel ? panel.fuse(row) : row;\n  }\n  return new Assembly({ geometry: panel, color: \"#7B5239\", tags: [\"cover\"] });\n}",
+              "compiledCode": "\"use strict\";\n/**\n * Quilted side panel: an L of stitched squares that puff outward from x = 0.\n * Each row of squares is a smooth loft from seam, to puffed middle, to seam.\n */\nfunction run(depth = 1000, height = 740, armHeight = 430, // same as the main panel's\nthickness = 40, puff = 34, edge = 40) {\n    const back = depth - 355;\n    const step = back + 22; // where the backrest starts to rise from the arm\n    const cols = [back * 0.34, back * 0.67, step, depth - 178, depth - edge];\n    const zs = [0, armHeight * 0.48, armHeight - edge, height * 0.73, height - 2 - edge];\n    // Front edge at the bottom, middle and top of each row; the last row rounds over\n    const front = [\n        [edge, edge, edge], [edge, edge, edge],\n        [step, back + 42, back + 46], [back + 46, back + 48, back + 115],\n    ];\n    const section = (z, y, middle) => {\n        const base = thickness - puff + (middle ? puff * 0.35 : 0);\n        const bulge = puff * (middle ? 0.65 : 0.2);\n        let pen = replicad.draw([0, y[0]]).lineTo([base, y[0]]);\n        for (let i = 1; i < y.length; i++) {\n            const third = (y[i] - y[i - 1]) / 3, c = base + (4 / 3) * bulge;\n            pen = pen.cubicBezierCurveTo([base, y[i]], [c, y[i - 1] + third], [c, y[i] - third]);\n        }\n        return pen.lineTo([0, y[y.length - 1]]).close().sketchOnPlane(\"XY\", z);\n    };\n    let panel = null;\n    for (let r = 0; r < 4; r++) {\n        const rest = r < 2 ? cols : cols.slice(3);\n        const [bottom, middle, top] = front[r].map((y) => [y, ...rest]);\n        const row = section(zs[r], bottom, false).loftWith([section((zs[r] + zs[r + 1]) / 2, middle, true), section(zs[r + 1], top, false)], { ruled: false });\n        panel = panel ? panel.fuse(row) : row;\n    }\n    return new Assembly({ geometry: panel, color: \"#7B5239\", tags: [\"cover\"] });\n}\n"
             },
             {
               "atomType": "Input",
@@ -946,7 +950,7 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.5553,
+          "x": 0.1306,
           "y": 0.1333,
           "uniqueID": "id-13652",
           "name": "Base Block",
@@ -1105,8 +1109,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.5553,
-          "y": 0.3028,
+          "x": 0.1306,
+          "y": 0.5222,
           "uniqueID": "id-13682",
           "name": "Back Block",
           "ioValues": [
@@ -1277,8 +1281,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.5553,
-          "y": 0.4722,
+          "x": 0.1306,
+          "y": 0.3278,
           "uniqueID": "id-13715",
           "name": "Seat Cushion",
           "ioValues": [
@@ -1436,8 +1440,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.5553,
-          "y": 0.653,
+          "x": 0.1306,
+          "y": 0.7167,
           "uniqueID": "id-13745",
           "name": "Back Cushion",
           "ioValues": [
@@ -1607,279 +1611,8 @@
           "fileTypeVersion": 1
         },
         {
-          "atomType": "Molecule",
-          "x": 0.1306,
-          "y": 0.7086,
-          "uniqueID": "id-13778",
-          "name": "Arm Wedge",
-          "ioValues": [
-            {
-              "name": "Column_Width",
-              "ioValue": 188,
-              "currentEquation": "(Width - 80) / Columns"
-            },
-            {
-              "name": "Depth",
-              "ioValue": 1000
-            }
-          ],
-          "topLevel": false,
-          "allAtoms": [
-            {
-              "atomType": "Output",
-              "x": 0.98,
-              "y": 0.5,
-              "uniqueID": "id-13780",
-              "ioValues": [
-                {
-                  "name": "number or geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ]
-            },
-            {
-              "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
-              "uniqueID": "id-13782",
-              "name": "Column_Width",
-              "type": "number",
-              "options": []
-            },
-            {
-              "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
-              "uniqueID": "id-13785",
-              "name": "Depth",
-              "type": "number",
-              "options": []
-            },
-            {
-              "atomType": "Rectangle",
-              "x": 0.343,
-              "y": 0.4,
-              "uniqueID": "id-13788",
-              "ioValues": [
-                {
-                  "name": "x length",
-                  "ioValue": 188,
-                  "currentEquation": "Column_Width"
-                },
-                {
-                  "name": "y length",
-                  "ioValue": 675,
-                  "currentEquation": "Depth - 325"
-                }
-              ]
-            },
-            {
-              "atomType": "Rectangle",
-              "x": 0.1306,
-              "y": 0.6,
-              "uniqueID": "id-13792",
-              "ioValues": [
-                {
-                  "name": "x length",
-                  "ioValue": 30
-                },
-                {
-                  "name": "y length",
-                  "ioValue": 675,
-                  "currentEquation": "Depth - 325"
-                }
-              ]
-            },
-            {
-              "atomType": "Move",
-              "x": 0.343,
-              "y": 0.6,
-              "uniqueID": "id-13796",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "xDist",
-                  "ioValue": 79,
-                  "currentEquation": "Column_Width / 2 - 15"
-                },
-                {
-                  "name": "yDist",
-                  "ioValue": 0
-                },
-                {
-                  "name": "zDist",
-                  "ioValue": 60
-                }
-              ]
-            },
-            {
-              "atomType": "Loft",
-              "x": 0.5553,
-              "y": 0.5,
-              "uniqueID": "id-13802",
-              "ioValues": [
-                {
-                  "name": "smooth",
-                  "ioValue": false
-                },
-                {
-                  "name": "Shape 1",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Shape2",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Shape3",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "smooth",
-                  "ioValue": false
-                },
-                {
-                  "name": "Shape 1",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Shape2",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                },
-                {
-                  "name": "Shape3",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ],
-              "closedSelection": 0
-            },
-            {
-              "atomType": "Color",
-              "x": 0.7677,
-              "y": 0.5,
-              "uniqueID": "id-13808",
-              "ioValues": [
-                {
-                  "name": "geometry",
-                  "ioValue": "__GEOMETRY_INPUT__"
-                }
-              ],
-              "selectedColor": "Orange"
-            }
-          ],
-          "allConnectors": [
-            {
-              "ap2Name": "Shape 1",
-              "ap1ID": "id-13788",
-              "ap2ID": "id-13802"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-13792",
-              "ap2ID": "id-13796"
-            },
-            {
-              "ap2Name": "Shape2",
-              "ap1ID": "id-13796",
-              "ap2ID": "id-13802"
-            },
-            {
-              "ap2Name": "geometry",
-              "ap1ID": "id-13802",
-              "ap2ID": "id-13808"
-            },
-            {
-              "ap2Name": "number or geometry",
-              "ap1ID": "id-13808",
-              "ap2ID": "id-13780"
-            }
-          ],
-          "fileTypeVersion": 1
-        },
-        {
-          "atomType": "Move",
-          "x": 0.343,
-          "y": 0.5641,
-          "uniqueID": "id-13811",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": 376,
-              "currentEquation": "(Width - 80) / 2 - (Width - 80) / Columns / 2"
-            },
-            {
-              "name": "yDist",
-              "ioValue": 397.5,
-              "currentEquation": "Depth / 2 - 102.5"
-            },
-            {
-              "name": "zDist",
-              "ioValue": 270,
-              "currentEquation": "Seat_Height - 110"
-            }
-          ]
-        },
-        {
-          "atomType": "Rotate",
-          "x": 0.343,
-          "y": 0.853,
-          "uniqueID": "id-13817",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "x-axis degrees",
-              "ioValue": 0
-            },
-            {
-              "name": "y-axis degrees",
-              "ioValue": 0
-            },
-            {
-              "name": "z-axis degrees",
-              "ioValue": 180
-            }
-          ]
-        },
-        {
-          "atomType": "Move",
-          "x": 0.5553,
-          "y": 0.853,
-          "uniqueID": "id-13823",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
-              "name": "xDist",
-              "ioValue": -376,
-              "currentEquation": "(Width - 80) / Columns / 2 - (Width - 80) / 2"
-            },
-            {
-              "name": "yDist",
-              "ioValue": 397.5,
-              "currentEquation": "Depth / 2 - 102.5"
-            },
-            {
-              "name": "zDist",
-              "ioValue": 270,
-              "currentEquation": "Seat_Height - 110"
-            }
-          ]
-        },
-        {
           "atomType": "Assembly",
-          "x": 0.7677,
+          "x": 0.5553,
           "y": 0.5581,
           "uniqueID": "id-13829",
           "ioValues": [
@@ -1908,14 +1641,428 @@
               "ioValue": "__GEOMETRY_INPUT__"
             },
             {
-              "name": "Shape6",
-              "ioValue": "__GEOMETRY_INPUT__"
-            },
-            {
               "name": "Shape7",
               "ioValue": "__GEOMETRY_INPUT__"
             }
           ]
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.1306,
+          "y": 0.9111,
+          "uniqueID": "id-14050",
+          "name": "Seat Rim",
+          "ioValues": [
+            {
+              "name": "Width",
+              "ioValue": 1020
+            },
+            {
+              "name": "Depth",
+              "ioValue": 1000
+            },
+            {
+              "name": "Seat_Height",
+              "ioValue": 380
+            },
+            {
+              "name": "Columns",
+              "ioValue": 5
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-14052",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0208,
+              "y": 0.1261,
+              "uniqueID": "id-14054",
+              "name": "Width",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0208,
+              "y": 0.2018,
+              "uniqueID": "id-14057",
+              "name": "Depth",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0208,
+              "y": 0.2775,
+              "uniqueID": "id-14060",
+              "name": "Seat_Height",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0208,
+              "y": 0.3532,
+              "uniqueID": "id-14063",
+              "name": "Columns",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Rectangle",
+              "x": 0.1306,
+              "y": 0.6,
+              "uniqueID": "id-14066",
+              "ioValues": [
+                {
+                  "name": "x length",
+                  "ioValue": 940,
+                  "currentEquation": "Width - 80"
+                },
+                {
+                  "name": "y length",
+                  "ioValue": 675,
+                  "currentEquation": "Depth - 325"
+                }
+              ]
+            },
+            {
+              "atomType": "Extrude",
+              "x": 0.3005,
+              "y": 0.6,
+              "uniqueID": "id-14070",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "height",
+                  "ioValue": 75
+                }
+              ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.3005,
+              "y": 0.4,
+              "uniqueID": "id-14074",
+              "name": "Seat Pocket",
+              "ioValues": [
+                {
+                  "name": "Rim_Width",
+                  "ioValue": 940,
+                  "currentEquation": "Width - 80"
+                },
+                {
+                  "name": "Rim_Length",
+                  "ioValue": 675,
+                  "currentEquation": "Depth - 325"
+                },
+                {
+                  "name": "Column_Width",
+                  "ioValue": 188,
+                  "currentEquation": "(Width - 80) / Columns"
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-14076",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0208,
+                  "y": 0.1261,
+                  "uniqueID": "id-14078",
+                  "name": "Rim_Width",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0208,
+                  "y": 0.2018,
+                  "uniqueID": "id-14081",
+                  "name": "Rim_Length",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0208,
+                  "y": 0.2775,
+                  "uniqueID": "id-14084",
+                  "name": "Column_Width",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.1306,
+                  "y": 0.4,
+                  "uniqueID": "id-14087",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 564,
+                      "currentEquation": "Rim_Width - 2 * Column_Width"
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 430,
+                      "currentEquation": "0.6 * Rim_Length + 25"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.4138,
+                  "y": 0.4,
+                  "uniqueID": "id-14091",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 147.5,
+                      "currentEquation": "0.2 * Rim_Length + 12.5"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.1306,
+                  "y": 0.6,
+                  "uniqueID": "id-14097",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 880,
+                      "currentEquation": "Rim_Width - 60"
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 685,
+                      "currentEquation": "Rim_Length + 10"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.4138,
+                  "y": 0.6,
+                  "uniqueID": "id-14101",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 20
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 75
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Loft",
+                  "x": 0.6969,
+                  "y": 0.5,
+                  "uniqueID": "id-14107",
+                  "ioValues": [
+                    {
+                      "name": "smooth",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "smooth",
+                      "ioValue": false
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "closedSelection": 0
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14087",
+                  "ap2ID": "id-14091"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-14091",
+                  "ap2ID": "id-14107"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14097",
+                  "ap2ID": "id-14101"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-14101",
+                  "ap2ID": "id-14107"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-14107",
+                  "ap2ID": "id-14076"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.4704,
+              "y": 0.5,
+              "uniqueID": "id-14113",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Move",
+              "x": 0.6403,
+              "y": 0.5,
+              "uniqueID": "id-14117",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "xDist",
+                  "ioValue": 0
+                },
+                {
+                  "name": "yDist",
+                  "ioValue": 397.5,
+                  "currentEquation": "Depth / 2 - 102.5"
+                },
+                {
+                  "name": "zDist",
+                  "ioValue": 270,
+                  "currentEquation": "Seat_Height - 110"
+                }
+              ]
+            },
+            {
+              "atomType": "Color",
+              "x": 0.8101,
+              "y": 0.5,
+              "uniqueID": "id-14123",
+              "ioValues": [
+                {
+                  "name": "geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ],
+              "selectedColor": "Orange"
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-14066",
+              "ap2ID": "id-14070"
+            },
+            {
+              "ap2Name": "retain",
+              "ap1ID": "id-14070",
+              "ap2ID": "id-14113"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-14074",
+              "ap2ID": "id-14113"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-14113",
+              "ap2ID": "id-14117"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-14117",
+              "ap2ID": "id-14123"
+            },
+            {
+              "ap2Name": "number or geometry",
+              "ap1ID": "id-14123",
+              "ap2ID": "id-14052"
+            }
+          ],
+          "fileTypeVersion": 1
         }
       ],
       "allConnectors": [
@@ -1940,6 +2087,11 @@
           "ap2ID": "id-13745"
         },
         {
+          "ap2Name": "Width",
+          "ap1ID": "id-13637",
+          "ap2ID": "id-14050"
+        },
+        {
           "ap2Name": "Depth",
           "ap1ID": "id-13640",
           "ap2ID": "id-13652"
@@ -1962,7 +2114,7 @@
         {
           "ap2Name": "Depth",
           "ap1ID": "id-13640",
-          "ap2ID": "id-13778"
+          "ap2ID": "id-14050"
         },
         {
           "ap2Name": "Height",
@@ -1993,6 +2145,16 @@
           "ap2Name": "Seat_Height",
           "ap1ID": "id-13646",
           "ap2ID": "id-13745"
+        },
+        {
+          "ap2Name": "Seat_Height",
+          "ap1ID": "id-13646",
+          "ap2ID": "id-14050"
+        },
+        {
+          "ap2Name": "Columns",
+          "ap1ID": "id-13649",
+          "ap2ID": "id-14050"
         },
         {
           "ap2Name": "Shape 1",
@@ -2015,34 +2177,14 @@
           "ap2ID": "id-13829"
         },
         {
-          "ap2Name": "geometry",
-          "ap1ID": "id-13778",
-          "ap2ID": "id-13811"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-13778",
-          "ap2ID": "id-13817"
-        },
-        {
-          "ap2Name": "Shape5",
-          "ap1ID": "id-13811",
-          "ap2ID": "id-13829"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-13817",
-          "ap2ID": "id-13823"
-        },
-        {
-          "ap2Name": "Shape6",
-          "ap1ID": "id-13823",
-          "ap2ID": "id-13829"
-        },
-        {
           "ap2Name": "number or geometry",
           "ap1ID": "id-13829",
           "ap2ID": "id-13635"
+        },
+        {
+          "ap2Name": "Shape7",
+          "ap1ID": "id-14050",
+          "ap2ID": "id-13829"
         }
       ],
       "fileTypeVersion": 1
@@ -2721,8 +2863,8 @@
             },
             {
               "name": "zDist",
-              "ioValue": 489.8,
-              "currentEquation": "Seat_Height + (Height - Seat_Height) * 0.305"
+              "ioValue": 459,
+              "currentEquation": "Seat_Height + 48 + (Height - Seat_Height - 50) * 0.1"
             }
           ]
         },
@@ -2748,8 +2890,8 @@
             },
             {
               "name": "zDist",
-              "ioValue": 489.8,
-              "currentEquation": "Seat_Height + (Height - Seat_Height) * 0.305"
+              "ioValue": 459,
+              "currentEquation": "Seat_Height + 48 + (Height - Seat_Height - 50) * 0.1"
             }
           ]
         },
