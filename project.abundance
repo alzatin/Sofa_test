@@ -24,6 +24,14 @@
     {
       "name": "Columns",
       "ioValue": 5
+    },
+    {
+      "name": "Puff_Allowance",
+      "ioValue": 7
+    },
+    {
+      "name": "Seam_Allowance",
+      "ioValue": 12
     }
   ],
   "topLevel": true,
@@ -66,6 +74,14 @@
         {
           "name": "Columns",
           "ioValue": 5
+        },
+        {
+          "name": "Puff_Allowance",
+          "ioValue": 7
+        },
+        {
+          "name": "Seam_Allowance",
+          "ioValue": 12
         }
       ],
       "topLevel": false,
@@ -73,7 +89,7 @@
         {
           "atomType": "Output",
           "x": 0.98,
-          "y": 0.4495,
+          "y": 0.347,
           "uniqueID": "id-13474",
           "ioValues": [
             {
@@ -84,8 +100,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.4704,
-          "y": 0.7097,
+          "x": 0.1306,
+          "y": 0.453,
           "uniqueID": "id-13476",
           "name": "Main Panel",
           "ioValues": [
@@ -227,7 +243,7 @@
         {
           "atomType": "Molecule",
           "x": 0.1306,
-          "y": 0.3724,
+          "y": 0.6974,
           "uniqueID": "id-13494",
           "name": "Side Panel",
           "ioValues": [
@@ -384,7 +400,7 @@
         {
           "atomType": "Move",
           "x": 0.3005,
-          "y": 0.3921,
+          "y": 0.7103,
           "uniqueID": "id-13564",
           "ioValues": [
             {
@@ -409,7 +425,7 @@
         {
           "atomType": "GitHubMolecule",
           "x": 0.4704,
-          "y": 0.5097,
+          "y": 0.6111,
           "uniqueID": "id-13583",
           "name": "Mirror",
           "ioValues": [
@@ -697,7 +713,7 @@
         {
           "atomType": "Assembly",
           "x": 0.6403,
-          "y": 0.4495,
+          "y": 0.347,
           "uniqueID": "id-13623",
           "ioValues": [
             {
@@ -725,7 +741,7 @@
         {
           "atomType": "Color",
           "x": 0.8101,
-          "y": 0.4495,
+          "y": 0.347,
           "uniqueID": "id-13630",
           "ioValues": [
             {
@@ -735,6 +751,366 @@
           ],
           "selectedColor": "Custom",
           "customColor": "#a8754f"
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0208,
+          "y": 0.5045,
+          "uniqueID": "id-14133",
+          "name": "Puff_Allowance",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Input",
+          "x": 0.0208,
+          "y": 0.5802,
+          "uniqueID": "id-14136",
+          "name": "Seam_Allowance",
+          "type": "number",
+          "options": []
+        },
+        {
+          "atomType": "Molecule",
+          "x": 0.3005,
+          "y": 0.5103,
+          "uniqueID": "id-14139",
+          "name": "Cover Pattern",
+          "ioValues": [
+            {
+              "name": "Main_Panel",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "Width",
+              "ioValue": 1020
+            },
+            {
+              "name": "Depth",
+              "ioValue": 1000
+            },
+            {
+              "name": "Puff_Allowance",
+              "ioValue": 7
+            },
+            {
+              "name": "Seam_Allowance",
+              "ioValue": 12
+            }
+          ],
+          "topLevel": false,
+          "allAtoms": [
+            {
+              "atomType": "Output",
+              "x": 0.98,
+              "y": 0.5,
+              "uniqueID": "id-14141",
+              "ioValues": [
+                {
+                  "name": "number or geometry",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0208,
+              "y": 0.1261,
+              "uniqueID": "id-14143",
+              "name": "Main_Panel",
+              "type": "geometry",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0208,
+              "y": 0.2018,
+              "uniqueID": "id-14146",
+              "name": "Width",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0208,
+              "y": 0.2775,
+              "uniqueID": "id-14149",
+              "name": "Depth",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0208,
+              "y": 0.3532,
+              "uniqueID": "id-14152",
+              "name": "Puff_Allowance",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Input",
+              "x": 0.0208,
+              "y": 0.4288,
+              "uniqueID": "id-14155",
+              "name": "Seam_Allowance",
+              "type": "number",
+              "options": []
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.1306,
+              "y": 0.5222,
+              "uniqueID": "id-14158",
+              "name": "Front Piece",
+              "ioValues": [
+                {
+                  "name": "Main_Panel",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Puff_Allowance",
+                  "ioValue": 7
+                },
+                {
+                  "name": "Seam_Allowance",
+                  "ioValue": 12
+                }
+              ],
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-14160",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0208,
+                  "y": 0.1261,
+                  "uniqueID": "id-14162",
+                  "name": "Main_Panel",
+                  "type": "geometry",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0208,
+                  "y": 0.2018,
+                  "uniqueID": "id-14165",
+                  "name": "Puff_Allowance",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Input",
+                  "x": 0.0208,
+                  "y": 0.2775,
+                  "uniqueID": "id-14168",
+                  "name": "Seam_Allowance",
+                  "type": "number",
+                  "options": []
+                },
+                {
+                  "atomType": "Code",
+                  "x": 0.3005,
+                  "y": 0.4,
+                  "uniqueID": "id-14171",
+                  "ioValues": [
+                    {
+                      "name": "panel",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "firstSeam",
+                      "ioValue": 0,
+                      "currentEquation": "0"
+                    },
+                    {
+                      "name": "lastSeam",
+                      "ioValue": 2,
+                      "currentEquation": "2"
+                    },
+                    {
+                      "name": "buttonSeam",
+                      "ioValue": -1,
+                      "currentEquation": "-1"
+                    },
+                    {
+                      "name": "puffAllowance",
+                      "ioValue": 7,
+                      "currentEquation": "Puff_Allowance"
+                    },
+                    {
+                      "name": "seamAllowance",
+                      "ioValue": 12,
+                      "currentEquation": "Seam_Allowance"
+                    }
+                  ],
+                  "interpreterVersion": 1,
+                  "code": "/**\n * One flat fabric piece of the main quilted panel: the squares between two of\n * its cross seams, read off the 3D panel and laid flat. The outer edge is the\n * cutting line and the slots mark the quilting lines. The middle square of the\n * first row sits on the origin, ready for a label.\n */\nfunction run(\n  panel: Assembly,\n  firstSeam: number = 0, // cross seams count from the floor at the front (0), over the top, to the floor at the rear (12)\n  lastSeam: number = 2,\n  buttonSeam: number = -1, // cross seam with the buttons, marked with holes (-1: none)\n  puffAllowance: number = 7, // extra fabric the squares take up when they puff out, %\n  seamAllowance: number = 12,\n): Assembly {\n  type P = number[];\n  const far = (a: P, b: P) => Math.hypot(...a.map((v, n) => v - b[n]));\n\n  // Column seams of the 3D panel, each as its corner points and the lengths between them\n  const found = new Map<number, { a: P; b: P; len: number }[]>();\n  panel.onLeafs((leaf) => {\n    for (const edge of (leaf.geometry as any).edges) {\n      const [a, b] = [edge.startPoint, edge.endPoint].map((p: any) => [p.x, p.y, p.z]);\n      if (Math.abs(a[0] - b[0]) > 0.01 || Math.max(a[2], b[2]) < 0.01) continue;\n      const x = Math.round(a[0] * 10);\n      found.set(x, [...(found.get(x) ?? []), { a, b, len: edge.length }]);\n    }\n    return leaf;\n  });\n  const seams = [...found.entries()]\n    .sort((a, b) => a[0] - b[0])\n    .map(([, list]) => {\n      let here = list\n        .flatMap((s) => [s.a, s.b])\n        .filter((p) => p[2] < 0.01)\n        .sort((a, b) => a[1] - b[1])[0];\n      const pts = [here];\n      const len: number[] = [];\n      while (list.length) {\n        const k = list.findIndex((s) => far(s.a, here) < 0.05 || far(s.b, here) < 0.05);\n        if (k < 0) break;\n        const [s] = list.splice(k, 1);\n        const next = far(s.a, here) < 0.05 ? s.b : s.a;\n        // Straight between corners, except where the panel rolls over the top\n        len.push(s.len > 1.06 * far(here, next) ? s.len : far(here, next));\n        pts.push(next);\n        here = next;\n      }\n      return { pts, len };\n    });\n\n  const step = lastSeam > firstSeam ? 1 : -1;\n  const rows = Array.from({ length: Math.abs(lastSeam - firstSeam) + 1 }, (_, r) => firstSeam + r * step);\n  const cols = seams.length - 1;\n  const last = rows.length - 1;\n  const corner = (i: number, r: number) => seams[i].pts[rows[r]];\n  const span = (i: number, r: number) => seams[i].len[Math.min(rows[r], rows[r + 1])];\n\n  // Start from a straight grid, then nudge the corners until every side has its real length\n  const flat = seams.map((s, i) => {\n    let y = 0;\n    return rows.map((_, r) => [s.pts[0][0], r ? (y += span(i, r - 1)) : 0]);\n  });\n  const links: { a: P; b: P; len: number; rim: boolean }[] = [];\n  for (let i = 0; i <= cols; i++) {\n    for (let r = 0; r <= last; r++) {\n      if (r < last) links.push({ a: flat[i][r], b: flat[i][r + 1], len: span(i, r), rim: i % cols === 0 });\n      if (i < cols) links.push({ a: flat[i][r], b: flat[i + 1][r], len: far(corner(i, r), corner(i + 1, r)), rim: r % last === 0 });\n      if (r < last && i < cols) {\n        const bend =\n          (span(i, r) + span(i + 1, r)) /\n          (far(corner(i, r), corner(i, r + 1)) + far(corner(i + 1, r), corner(i + 1, r + 1)));\n        for (const [s, t] of [[0, 1], [1, 0]]) {\n          const p = corner(i + s, r), q = corner(i + t, r + 1);\n          const len = Math.hypot(p[0] - q[0], bend * Math.hypot(p[1] - q[1], p[2] - q[2]));\n          links.push({ a: flat[i + s][r], b: flat[i + t][r + 1], len, rim: false });\n        }\n      }\n    }\n  }\n  const rounds = 8000;\n  for (let n = 0; n < rounds; n++) {\n    const soft = 0.15 * (1 - n / rounds); // the rim ends exact, so pieces that are sewn together match\n    for (const { a, b, len, rim } of links) {\n      const d = far(a, b);\n      const f = ((d - len) / d) * (rim ? 0.5 : soft);\n      const dx = (b[0] - a[0]) * f, dy = (b[1] - a[1]) * f;\n      a[0] += dx; a[1] += dy; b[0] -= dx; b[1] -= dy;\n    }\n    for (let i = 0; i <= cols / 2; i++) {\n      for (let r = 0; r <= last; r++) {\n        const p = flat[i][r], q = flat[cols - i][r];\n        const x = (q[0] - p[0]) / 2, y = (p[1] + q[1]) / 2;\n        p[0] = -x; p[1] = y; q[0] = x; q[1] = y;\n      }\n    }\n  }\n  const side = (a: P[], b: P[]) => a.map((p, n) => far(p, b[n]).toFixed(1)).join(\" \");\n  console.log(`side ${side(flat[0].slice(0, -1), flat[0].slice(1))}`);\n  console.log(`first edge ${side(flat.slice(0, -1).map((c) => c[0]), flat.slice(1).map((c) => c[0]))}`);\n  console.log(`last edge ${side(flat.slice(0, -1).map((c) => c[last]), flat.slice(1).map((c) => c[last]))}`);\n  console.log(`most stretch ${(100 * Math.max(...links.map((l) => Math.abs(far(l.a, l.b) / l.len - 1)))).toFixed(2)}%`);\n\n  const scale = 1 + puffAllowance / 100;\n  const mid = Math.floor((cols - 1) / 2);\n  const square = [flat[mid][0], flat[mid + 1][0], flat[mid][1], flat[mid + 1][1]];\n  const [ox, oy] = [0, 1].map((n) => square.reduce((sum, p) => sum + p[n] / 4, 0));\n  const at = (i: number, r: number) => [(flat[i][r][0] - ox) * scale, (flat[i][r][1] - oy) * scale];\n\n  const rim = [\n    ...rows.map((_, r) => at(cols, r)),\n    ...flat.map((_, i) => at(cols - i, last)).slice(1),\n    ...rows.map((_, r) => at(0, last - r)).slice(1),\n    ...flat.map((_, i) => at(i, 0)).slice(1, -1),\n  ];\n  let pen: any = replicad.draw(rim[0] as any);\n  for (const p of rim.slice(1)) pen = pen.lineTo(p);\n  let piece: any = pen.close().offset(seamAllowance, { lineJoinType: \"miter\" });\n\n  // Quilting lines: a slot along each side of a square, short of its corners so the piece holds together\n  const slot = (p: P, q: P) => {\n    const d = far(p, q), ux = (q[0] - p[0]) / d, uy = (q[1] - p[1]) / d;\n    const pt = (s: number, w: number): any => [p[0] + ux * s - uy * w, p[1] + uy * s + ux * w];\n    return replicad.draw(pt(15, -2)).lineTo(pt(d - 15, -2)).lineTo(pt(d - 15, 2)).lineTo(pt(15, 2)).close();\n  };\n  for (let i = 0; i <= cols; i++) {\n    for (let r = 0; r <= last; r++) {\n      if (r % last && i < cols) piece = piece.cut(slot(at(i, r), at(i + 1, r)));\n      if (i % cols && r < last) piece = piece.cut(slot(at(i, r), at(i, r + 1)));\n      if (i % cols && rows[r] === buttonSeam) {\n        const [x, y] = at(i, r);\n        piece = piece.cut(replicad.drawCircle(6).translate(x, y));\n      }\n    }\n  }\n  return new Assembly({ geometry: piece, color: \"#A8754F\", tags: [\"fabric\"] });\n}",
+                  "compiledCode": "\"use strict\";\n/**\n * One flat fabric piece of the main quilted panel: the squares between two of\n * its cross seams, read off the 3D panel and laid flat. The outer edge is the\n * cutting line and the slots mark the quilting lines. The middle square of the\n * first row sits on the origin, ready for a label.\n */\nfunction run(panel, firstSeam = 0, // cross seams count from the floor at the front (0), over the top, to the floor at the rear (12)\nlastSeam = 2, buttonSeam = -1, // cross seam with the buttons, marked with holes (-1: none)\npuffAllowance = 7, // extra fabric the squares take up when they puff out, %\nseamAllowance = 12) {\n    const far = (a, b) => Math.hypot(...a.map((v, n) => v - b[n]));\n    // Column seams of the 3D panel, each as its corner points and the lengths between them\n    const found = new Map();\n    panel.onLeafs((leaf) => {\n        for (const edge of leaf.geometry.edges) {\n            const [a, b] = [edge.startPoint, edge.endPoint].map((p) => [p.x, p.y, p.z]);\n            if (Math.abs(a[0] - b[0]) > 0.01 || Math.max(a[2], b[2]) < 0.01)\n                continue;\n            const x = Math.round(a[0] * 10);\n            found.set(x, [...(found.get(x) ?? []), { a, b, len: edge.length }]);\n        }\n        return leaf;\n    });\n    const seams = [...found.entries()]\n        .sort((a, b) => a[0] - b[0])\n        .map(([, list]) => {\n        let here = list\n            .flatMap((s) => [s.a, s.b])\n            .filter((p) => p[2] < 0.01)\n            .sort((a, b) => a[1] - b[1])[0];\n        const pts = [here];\n        const len = [];\n        while (list.length) {\n            const k = list.findIndex((s) => far(s.a, here) < 0.05 || far(s.b, here) < 0.05);\n            if (k < 0)\n                break;\n            const [s] = list.splice(k, 1);\n            const next = far(s.a, here) < 0.05 ? s.b : s.a;\n            // Straight between corners, except where the panel rolls over the top\n            len.push(s.len > 1.06 * far(here, next) ? s.len : far(here, next));\n            pts.push(next);\n            here = next;\n        }\n        return { pts, len };\n    });\n    const step = lastSeam > firstSeam ? 1 : -1;\n    const rows = Array.from({ length: Math.abs(lastSeam - firstSeam) + 1 }, (_, r) => firstSeam + r * step);\n    const cols = seams.length - 1;\n    const last = rows.length - 1;\n    const corner = (i, r) => seams[i].pts[rows[r]];\n    const span = (i, r) => seams[i].len[Math.min(rows[r], rows[r + 1])];\n    // Start from a straight grid, then nudge the corners until every side has its real length\n    const flat = seams.map((s, i) => {\n        let y = 0;\n        return rows.map((_, r) => [s.pts[0][0], r ? (y += span(i, r - 1)) : 0]);\n    });\n    const links = [];\n    for (let i = 0; i <= cols; i++) {\n        for (let r = 0; r <= last; r++) {\n            if (r < last)\n                links.push({ a: flat[i][r], b: flat[i][r + 1], len: span(i, r), rim: i % cols === 0 });\n            if (i < cols)\n                links.push({ a: flat[i][r], b: flat[i + 1][r], len: far(corner(i, r), corner(i + 1, r)), rim: r % last === 0 });\n            if (r < last && i < cols) {\n                const bend = (span(i, r) + span(i + 1, r)) /\n                    (far(corner(i, r), corner(i, r + 1)) + far(corner(i + 1, r), corner(i + 1, r + 1)));\n                for (const [s, t] of [[0, 1], [1, 0]]) {\n                    const p = corner(i + s, r), q = corner(i + t, r + 1);\n                    const len = Math.hypot(p[0] - q[0], bend * Math.hypot(p[1] - q[1], p[2] - q[2]));\n                    links.push({ a: flat[i + s][r], b: flat[i + t][r + 1], len, rim: false });\n                }\n            }\n        }\n    }\n    const rounds = 8000;\n    for (let n = 0; n < rounds; n++) {\n        const soft = 0.15 * (1 - n / rounds); // the rim ends exact, so pieces that are sewn together match\n        for (const { a, b, len, rim } of links) {\n            const d = far(a, b);\n            const f = ((d - len) / d) * (rim ? 0.5 : soft);\n            const dx = (b[0] - a[0]) * f, dy = (b[1] - a[1]) * f;\n            a[0] += dx;\n            a[1] += dy;\n            b[0] -= dx;\n            b[1] -= dy;\n        }\n        for (let i = 0; i <= cols / 2; i++) {\n            for (let r = 0; r <= last; r++) {\n                const p = flat[i][r], q = flat[cols - i][r];\n                const x = (q[0] - p[0]) / 2, y = (p[1] + q[1]) / 2;\n                p[0] = -x;\n                p[1] = y;\n                q[0] = x;\n                q[1] = y;\n            }\n        }\n    }\n    const side = (a, b) => a.map((p, n) => far(p, b[n]).toFixed(1)).join(\" \");\n    console.log(`side ${side(flat[0].slice(0, -1), flat[0].slice(1))}`);\n    console.log(`first edge ${side(flat.slice(0, -1).map((c) => c[0]), flat.slice(1).map((c) => c[0]))}`);\n    console.log(`last edge ${side(flat.slice(0, -1).map((c) => c[last]), flat.slice(1).map((c) => c[last]))}`);\n    console.log(`most stretch ${(100 * Math.max(...links.map((l) => Math.abs(far(l.a, l.b) / l.len - 1)))).toFixed(2)}%`);\n    const scale = 1 + puffAllowance / 100;\n    const mid = Math.floor((cols - 1) / 2);\n    const square = [flat[mid][0], flat[mid + 1][0], flat[mid][1], flat[mid + 1][1]];\n    const [ox, oy] = [0, 1].map((n) => square.reduce((sum, p) => sum + p[n] / 4, 0));\n    const at = (i, r) => [(flat[i][r][0] - ox) * scale, (flat[i][r][1] - oy) * scale];\n    const rim = [\n        ...rows.map((_, r) => at(cols, r)),\n        ...flat.map((_, i) => at(cols - i, last)).slice(1),\n        ...rows.map((_, r) => at(0, last - r)).slice(1),\n        ...flat.map((_, i) => at(i, 0)).slice(1, -1),\n    ];\n    let pen = replicad.draw(rim[0]);\n    for (const p of rim.slice(1))\n        pen = pen.lineTo(p);\n    let piece = pen.close().offset(seamAllowance, { lineJoinType: \"miter\" });\n    // Quilting lines: a slot along each side of a square, short of its corners so the piece holds together\n    const slot = (p, q) => {\n        const d = far(p, q), ux = (q[0] - p[0]) / d, uy = (q[1] - p[1]) / d;\n        const pt = (s, w) => [p[0] + ux * s - uy * w, p[1] + uy * s + ux * w];\n        return replicad.draw(pt(15, -2)).lineTo(pt(d - 15, -2)).lineTo(pt(d - 15, 2)).lineTo(pt(15, 2)).close();\n    };\n    for (let i = 0; i <= cols; i++) {\n        for (let r = 0; r <= last; r++) {\n            if (r % last && i < cols)\n                piece = piece.cut(slot(at(i, r), at(i + 1, r)));\n            if (i % cols && r < last)\n                piece = piece.cut(slot(at(i, r), at(i, r + 1)));\n            if (i % cols && rows[r] === buttonSeam) {\n                const [x, y] = at(i, r);\n                piece = piece.cut(replicad.drawCircle(6).translate(x, y));\n            }\n        }\n    }\n    return new Assembly({ geometry: piece, color: \"#A8754F\", tags: [\"fabric\"] });\n}\n"
+                },
+                {
+                  "atomType": "Text",
+                  "x": 0.1306,
+                  "y": 0.6,
+                  "uniqueID": "id-14186",
+                  "ioValues": [
+                    {
+                      "name": "Font Size",
+                      "ioValue": 45
+                    },
+                    {
+                      "name": "Text",
+                      "ioValue": "FRONT",
+                      "currentEquation": "FRONT"
+                    },
+                    {
+                      "name": "Font Family",
+                      "ioValue": "ROBOTO",
+                      "currentEquation": "ROBOTO"
+                    }
+                  ],
+                  "fontFamily": "ROBOTO",
+                  "selectedFontIndex": 0
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.3005,
+                  "y": 0.6,
+                  "uniqueID": "id-14191",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -71.6
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": -16
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Difference",
+                  "x": 0.4704,
+                  "y": 0.5,
+                  "uniqueID": "id-14197",
+                  "ioValues": [
+                    {
+                      "name": "retain",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "remove",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.6403,
+                  "y": 0.5,
+                  "uniqueID": "id-14201",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 1
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Color",
+                  "x": 0.8101,
+                  "y": 0.5,
+                  "uniqueID": "id-14205",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "selectedColor": "Custom",
+                  "customColor": "#a8754f"
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "panel",
+                  "ap1ID": "id-14162",
+                  "ap2ID": "id-14171"
+                },
+                {
+                  "ap2Name": "retain",
+                  "ap1ID": "id-14171",
+                  "ap2ID": "id-14197"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14186",
+                  "ap2ID": "id-14191"
+                },
+                {
+                  "ap2Name": "remove",
+                  "ap1ID": "id-14191",
+                  "ap2ID": "id-14197"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14197",
+                  "ap2ID": "id-14201"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-14201",
+                  "ap2ID": "id-14205"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-14205",
+                  "ap2ID": "id-14160"
+                }
+              ],
+              "fileTypeVersion": 1
+            }
+          ],
+          "allConnectors": [
+            {
+              "ap2Name": "Main_Panel",
+              "ap1ID": "id-14143",
+              "ap2ID": "id-14158"
+            },
+            {
+              "ap2Name": "Puff_Allowance",
+              "ap1ID": "id-14152",
+              "ap2ID": "id-14158"
+            },
+            {
+              "ap2Name": "Seam_Allowance",
+              "ap1ID": "id-14155",
+              "ap2ID": "id-14158"
+            }
+          ],
+          "fileTypeVersion": 1
         }
       ],
       "allConnectors": [
@@ -742,6 +1118,11 @@
           "ap2Name": "Shape 1",
           "ap1ID": "id-13476",
           "ap2ID": "id-13623"
+        },
+        {
+          "ap2Name": "Main_Panel",
+          "ap1ID": "id-13476",
+          "ap2ID": "id-14139"
         },
         {
           "ap2Name": "geometry",
@@ -754,6 +1135,11 @@
           "ap2ID": "id-13476"
         },
         {
+          "ap2Name": "Width",
+          "ap1ID": "id-13525",
+          "ap2ID": "id-14139"
+        },
+        {
           "ap2Name": "Depth",
           "ap1ID": "id-13528",
           "ap2ID": "id-13476"
@@ -762,6 +1148,11 @@
           "ap2Name": "Depth",
           "ap1ID": "id-13528",
           "ap2ID": "id-13494"
+        },
+        {
+          "ap2Name": "Depth",
+          "ap1ID": "id-13528",
+          "ap2ID": "id-14139"
         },
         {
           "ap2Name": "Height",
@@ -812,6 +1203,16 @@
           "ap2Name": "number or geometry",
           "ap1ID": "id-13630",
           "ap2ID": "id-13474"
+        },
+        {
+          "ap2Name": "Puff_Allowance",
+          "ap1ID": "id-14133",
+          "ap2ID": "id-14139"
+        },
+        {
+          "ap2Name": "Seam_Allowance",
+          "ap1ID": "id-14136",
+          "ap2ID": "id-14139"
         }
       ],
       "fileTypeVersion": 1
@@ -3299,8 +3700,8 @@
     },
     {
       "atomType": "Assembly",
-      "x": 0.5553,
-      "y": 0.5,
+      "x": 0.2595,
+      "y": 0.4993,
       "uniqueID": "id-14041",
       "ioValues": [
         {
@@ -3324,6 +3725,24 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ]
+    },
+    {
+      "atomType": "Input",
+      "x": 0.0208,
+      "y": 0.5045,
+      "uniqueID": "id-14127",
+      "name": "Puff_Allowance",
+      "type": "number",
+      "options": []
+    },
+    {
+      "atomType": "Input",
+      "x": 0.0208,
+      "y": 0.5802,
+      "uniqueID": "id-14130",
+      "name": "Seam_Allowance",
+      "type": "number",
+      "options": []
     }
   ],
   "allConnectors": [
@@ -3421,6 +3840,16 @@
       "ap2Name": "number or geometry",
       "ap1ID": "id-14041",
       "ap2ID": "id-13470"
+    },
+    {
+      "ap2Name": "Puff_Allowance",
+      "ap1ID": "id-14127",
+      "ap2ID": "id-13472"
+    },
+    {
+      "ap2Name": "Seam_Allowance",
+      "ap1ID": "id-14130",
+      "ap2ID": "id-13472"
     }
   ],
   "unitsKey": "MM",

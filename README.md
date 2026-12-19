@@ -11,6 +11,8 @@
 - **Height** (number)
 - **Seat_Height** (number)
 - **Columns** (number)
+- **Puff_Allowance** (number)
+- **Seam_Allowance** (number)
 
 
 
