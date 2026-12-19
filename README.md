@@ -65,5 +65,7 @@ Download it again after changing the size.
 - [Foams used in the Kashima, UK tearsheet](https://ligne-roset-westend.co.uk/wp-content/uploads/specs/kashima-sofa-tearsheet.pdf)
 - [Bultex foam data sheet, used to convert the firmness](https://www.mamoussesurmesure.com/media/pdf/Bultex%2032.pdf)
 
+__GEOMETRY_INPUT__
+
 
 

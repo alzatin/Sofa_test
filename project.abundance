@@ -50,8 +50,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.1399,
-      "y": 0.3036,
+      "x": 0.1642,
+      "y": 0.247,
       "uniqueID": "id-13472",
       "name": "Quilted Cover",
       "ioValues": [
@@ -162,23 +162,22 @@
                   "currentEquation": "Height"
                 },
                 {
+                  "name": "armHeight",
+                  "ioValue": 430,
+                  "currentEquation": "Seat_Height + 50"
+                },
+                {
                   "name": "columns",
                   "ioValue": 5,
                   "currentEquation": "Columns"
                 },
                 {
                   "name": "puff",
-                  "ioValue": 40,
-                  "currentEquation": "40"
+                  "ioValue": 40
                 },
                 {
                   "name": "nest",
                   "ioValue": 120
-                },
-                {
-                  "name": "armHeight",
-                  "ioValue": 430,
-                  "currentEquation": "Seat_Height + 50"
                 }
               ],
               "interpreterVersion": 1,
@@ -236,6 +235,16 @@
               "y": 0.8,
               "uniqueID": "id-15040",
               "name": "ceil(((Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance + 66 > 1350 ? 3 * (Width - 80) * (1 + Puff_Allowance / 100) + 2 * (Depth - 80) * (1 + Puff_Allowance / 100) + 10 * Seam_Allowance + 170 + (min(Depth + Seat_Height - 329, Height + 319) * (1 + Puff_Allowance / 100) + 4 * Seam_Allowance + 10 > 1350 ? (Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance : 0) : (Depth + 4 * Height - 110) * (1 + Puff_Allowance / 100) + 12 * Seam_Allowance + 50) / 914.4)",
+              "ioValues": [
+                {
+                  "name": "Puff_Allowance",
+                  "ioValue": 1
+                },
+                {
+                  "name": "Seam_Allowance",
+                  "ioValue": 1
+                }
+              ],
               "currentEquation": "ceil(((Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance + 66 > 1350 ? 3 * (Width - 80) * (1 + Puff_Allowance / 100) + 2 * (Depth - 80) * (1 + Puff_Allowance / 100) + 10 * Seam_Allowance + 170 + (min(Depth + Seat_Height - 329, Height + 319) * (1 + Puff_Allowance / 100) + 4 * Seam_Allowance + 10 > 1350 ? (Width - 80) * (1 + Puff_Allowance / 100) + 2 * Seam_Allowance : 0) : (Depth + 4 * Height - 110) * (1 + Puff_Allowance / 100) + 12 * Seam_Allowance + 50) / 914.4)"
             },
             {
@@ -432,29 +441,26 @@
                   "currentEquation": "Depth"
                 },
                 {
-                  "name": "thickness",
-                  "ioValue": 40,
-                  "currentEquation": "40"
-                },
-                {
                   "name": "height",
                   "ioValue": 740,
                   "currentEquation": "Height"
                 },
                 {
-                  "name": "puff",
-                  "ioValue": 34,
-                  "currentEquation": "34"
-                },
-                {
-                  "name": "edge",
-                  "ioValue": 40,
-                  "currentEquation": "40"
-                },
-                {
                   "name": "armHeight",
                   "ioValue": 430,
                   "currentEquation": "Seat_Height + 50"
+                },
+                {
+                  "name": "thickness",
+                  "ioValue": 40
+                },
+                {
+                  "name": "puff",
+                  "ioValue": 34
+                },
+                {
+                  "name": "edge",
+                  "ioValue": 40
                 }
               ],
               "interpreterVersion": 1,
@@ -581,8 +587,7 @@
             },
             {
               "name": "Pivot",
-              "ioValue": 90,
-              "currentEquation": "90"
+              "ioValue": 90
             },
             {
               "name": "Plane",
@@ -918,8 +923,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.4389,
-          "y": 0.5149,
+          "x": 0.3818,
+          "y": 0.631,
           "uniqueID": "id-14139",
           "name": "Cover Pattern",
           "ioValues": [
@@ -1036,6 +1041,10 @@
               "uniqueID": "id-15065",
               "ioValues": [
                 {
+                  "name": "panel",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
                   "name": "width",
                   "ioValue": 1020,
                   "currentEquation": "Width"
@@ -1044,10 +1053,6 @@
                   "name": "depth",
                   "ioValue": 1000,
                   "currentEquation": "Depth"
-                },
-                {
-                  "name": "panel",
-                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "height",
@@ -1071,10 +1076,14 @@
             },
             {
               "atomType": "Code",
-              "x": 0.6613,
-              "y": 0.65,
+              "x": 0.6622,
+              "y": 0.6369,
               "uniqueID": "id-15078",
               "ioValues": [
+                {
+                  "name": "pattern",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
                 {
                   "name": "width",
                   "ioValue": 1020,
@@ -1084,10 +1093,6 @@
                   "name": "depth",
                   "ioValue": 1000,
                   "currentEquation": "Depth"
-                },
-                {
-                  "name": "pattern",
-                  "ioValue": "__GEOMETRY_INPUT__"
                 },
                 {
                   "name": "height",
@@ -1121,8 +1126,8 @@
             },
             {
               "atomType": "Export",
-              "x": 0.8,
-              "y": 0.65,
+              "x": 0.7993,
+              "y": 0.6726,
               "uniqueID": "id-15093",
               "ioValues": [
                 {
@@ -3449,8 +3454,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 10,
-                      "currentEquation": "10"
+                      "ioValue": 10
                     }
                   ]
                 },
@@ -3829,13 +3833,11 @@
             },
             {
               "name": "distY",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             },
             {
               "name": "distZ",
-              "ioValue": 0,
-              "currentEquation": "0"
+              "ioValue": 0
             }
           ],
           "topLevel": false,
@@ -4670,13 +4672,11 @@
                     },
                     {
                       "name": "distY",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     },
                     {
                       "name": "distZ",
-                      "ioValue": 0,
-                      "currentEquation": "0"
+                      "ioValue": 0
                     }
                   ],
                   "topLevel": false,
