@@ -9393,8 +9393,8 @@
         },
         {
           "atomType": "PickParts",
-          "x": 0.262,
-          "y": 0.4485,
+          "x": 0.2634,
+          "y": 0.4521,
           "uniqueID": "id-21316",
           "name": "Pick PETG",
           "ioValues": [
@@ -9408,8 +9408,8 @@
         },
         {
           "atomType": "Export",
-          "x": 0.5069,
-          "y": 0.4485,
+          "x": 0.4058,
+          "y": 0.4627,
           "uniqueID": "id-21319",
           "ioValues": [
             {
@@ -9439,28 +9439,6 @@
           "resolution": 96,
           "importIndex": 0,
           "partName": "PETG parts"
-        },
-        {
-          "atomType": "PickParts",
-          "x": 0.3384,
-          "y": 0.5015,
-          "uniqueID": "id-21325",
-          "name": "Pick 25 mm tufting button",
-          "ioValues": [
-            {
-              "name": "geometry",
-              "ioValue": "__GEOMETRY_INPUT__"
-            }
-          ],
-          "madeBy": "Print",
-          "material": "PETG",
-          "pickBy": "Name",
-          "namedPart": {
-            "name": "25 mm tufting button",
-            "madeBy": "Print",
-            "material": "PETG"
-          },
-          "howMany": 1
         }
       ],
       "allConnectors": [
@@ -9477,11 +9455,6 @@
         {
           "ap2Name": "geometry",
           "ap1ID": "id-21316",
-          "ap2ID": "id-21325"
-        },
-        {
-          "ap2Name": "geometry",
-          "ap1ID": "id-21325",
           "ap2ID": "id-21319"
         }
       ],
