@@ -217,8 +217,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-13540",
               "name": "Width",
               "type": "number",
@@ -226,8 +226,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0179,
+              "y": 0.1731,
               "uniqueID": "id-13543",
               "name": "Depth",
               "type": "number",
@@ -235,8 +235,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0179,
+              "y": 0.238,
               "uniqueID": "id-13546",
               "name": "Height",
               "type": "number",
@@ -244,8 +244,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.3532,
+              "x": 0.0179,
+              "y": 0.3029,
               "uniqueID": "id-13549",
               "name": "Seat_Height",
               "type": "number",
@@ -253,8 +253,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.4288,
+              "x": 0.0179,
+              "y": 0.3678,
               "uniqueID": "id-13552",
               "name": "Columns",
               "type": "number",
@@ -272,8 +272,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.1261,
+          "x": 0.0179,
+          "y": 0.1082,
           "uniqueID": "id-13525",
           "name": "Width",
           "type": "number",
@@ -281,8 +281,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.2018,
+          "x": 0.0179,
+          "y": 0.1731,
           "uniqueID": "id-13528",
           "name": "Depth",
           "type": "number",
@@ -290,8 +290,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.2775,
+          "x": 0.0179,
+          "y": 0.238,
           "uniqueID": "id-13531",
           "name": "Height",
           "type": "number",
@@ -299,8 +299,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.3532,
+          "x": 0.0179,
+          "y": 0.3029,
           "uniqueID": "id-13534",
           "name": "Seat_Height",
           "type": "number",
@@ -308,8 +308,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.4288,
+          "x": 0.0179,
+          "y": 0.3678,
           "uniqueID": "id-13537",
           "name": "Columns",
           "type": "number",
@@ -355,8 +355,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.5045,
+          "x": 0.0179,
+          "y": 0.4328,
           "uniqueID": "id-14133",
           "name": "Puff_Allowance",
           "type": "number",
@@ -364,8 +364,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.5802,
+          "x": 0.0179,
+          "y": 0.4977,
           "uniqueID": "id-14136",
           "name": "Seam_Allowance",
           "type": "number",
@@ -419,8 +419,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-14146",
               "name": "Width",
               "type": "number",
@@ -428,8 +428,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0179,
+              "y": 0.1731,
               "uniqueID": "id-14149",
               "name": "Depth",
               "type": "number",
@@ -437,8 +437,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0179,
+              "y": 0.238,
               "uniqueID": "id-14152",
               "name": "Puff_Allowance",
               "type": "number",
@@ -446,8 +446,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.3532,
+              "x": 0.0179,
+              "y": 0.3029,
               "uniqueID": "id-14329",
               "name": "Height",
               "type": "number",
@@ -455,8 +455,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.4288,
+              "x": 0.0179,
+              "y": 0.3678,
               "uniqueID": "id-14332",
               "name": "Seat_Height",
               "type": "number",
@@ -568,8 +568,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.5045,
+              "x": 0.0179,
+              "y": 0.4328,
               "uniqueID": "id-17236",
               "name": "Flat_Pieces",
               "type": "geometry",
@@ -1222,8 +1222,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0179,
+                  "y": 0.1082,
                   "uniqueID": "id-16533",
                   "name": "Shape",
                   "type": "geometry",
@@ -1310,8 +1310,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0179,
+                  "y": 0.1731,
                   "uniqueID": "id-16538",
                   "name": "Pivot",
                   "type": "number",
@@ -1401,8 +1401,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0179,
+                  "y": 0.238,
                   "uniqueID": "id-16543",
                   "name": "Plane",
                   "type": "string",
@@ -1817,8 +1817,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-17179",
               "name": "Main_Panel",
               "type": "geometry",
@@ -1896,8 +1896,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-17195",
               "name": "Main_Panel",
               "type": "geometry",
@@ -1905,8 +1905,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0179,
+              "y": 0.1731,
               "uniqueID": "id-17198",
               "name": "Flat_Pieces",
               "type": "geometry",
@@ -2282,8 +2282,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.1261,
+      "x": 0.0179,
+      "y": 0.1082,
       "uniqueID": "id-13510",
       "name": "Width",
       "type": "number",
@@ -2291,8 +2291,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.2018,
+      "x": 0.0179,
+      "y": 0.1731,
       "uniqueID": "id-13513",
       "name": "Depth",
       "type": "number",
@@ -2300,8 +2300,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.2775,
+      "x": 0.0179,
+      "y": 0.238,
       "uniqueID": "id-13516",
       "name": "Height",
       "type": "number",
@@ -2309,8 +2309,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.3532,
+      "x": 0.0179,
+      "y": 0.3029,
       "uniqueID": "id-13519",
       "name": "Seat_Height",
       "type": "number",
@@ -2318,8 +2318,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.4288,
+      "x": 0.0179,
+      "y": 0.3678,
       "uniqueID": "id-13522",
       "name": "Columns",
       "type": "number",
@@ -2373,8 +2373,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.1261,
+          "x": 0.0179,
+          "y": 0.1082,
           "uniqueID": "id-13637",
           "name": "Width",
           "type": "number",
@@ -2382,8 +2382,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.2018,
+          "x": 0.0179,
+          "y": 0.1731,
           "uniqueID": "id-13640",
           "name": "Depth",
           "type": "number",
@@ -2391,8 +2391,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.2775,
+          "x": 0.0179,
+          "y": 0.238,
           "uniqueID": "id-13643",
           "name": "Height",
           "type": "number",
@@ -2400,8 +2400,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.3532,
+          "x": 0.0179,
+          "y": 0.3029,
           "uniqueID": "id-13646",
           "name": "Seat_Height",
           "type": "number",
@@ -2409,8 +2409,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.4288,
+          "x": 0.0179,
+          "y": 0.3678,
           "uniqueID": "id-13649",
           "name": "Columns",
           "type": "number",
@@ -2452,8 +2452,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-13656",
               "name": "Width",
               "type": "number",
@@ -2461,8 +2461,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0179,
+              "y": 0.1731,
               "uniqueID": "id-13659",
               "name": "Depth",
               "type": "number",
@@ -2470,8 +2470,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0179,
+              "y": 0.238,
               "uniqueID": "id-13662",
               "name": "Seat_Height",
               "type": "number",
@@ -2735,8 +2735,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-13686",
               "name": "Width",
               "type": "number",
@@ -2744,8 +2744,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0179,
+              "y": 0.1731,
               "uniqueID": "id-13689",
               "name": "Depth",
               "type": "number",
@@ -2753,8 +2753,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0179,
+              "y": 0.238,
               "uniqueID": "id-13692",
               "name": "Height",
               "type": "number",
@@ -2762,8 +2762,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.3532,
+              "x": 0.0179,
+              "y": 0.3029,
               "uniqueID": "id-13695",
               "name": "Seat_Height",
               "type": "number",
@@ -3013,8 +3013,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-13719",
               "name": "Width",
               "type": "number",
@@ -3022,8 +3022,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0179,
+              "y": 0.1731,
               "uniqueID": "id-13722",
               "name": "Depth",
               "type": "number",
@@ -3031,8 +3031,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0179,
+              "y": 0.238,
               "uniqueID": "id-13725",
               "name": "Seat_Height",
               "type": "number",
@@ -3313,8 +3313,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-13749",
               "name": "Width",
               "type": "number",
@@ -3322,8 +3322,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0179,
+              "y": 0.1731,
               "uniqueID": "id-13752",
               "name": "Depth",
               "type": "number",
@@ -3331,8 +3331,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0179,
+              "y": 0.238,
               "uniqueID": "id-13755",
               "name": "Height",
               "type": "number",
@@ -3340,8 +3340,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.3532,
+              "x": 0.0179,
+              "y": 0.3029,
               "uniqueID": "id-13758",
               "name": "Seat_Height",
               "type": "number",
@@ -3635,8 +3635,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-14054",
               "name": "Width",
               "type": "number",
@@ -3644,8 +3644,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0179,
+              "y": 0.1731,
               "uniqueID": "id-14057",
               "name": "Depth",
               "type": "number",
@@ -3653,8 +3653,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2775,
+              "x": 0.0179,
+              "y": 0.238,
               "uniqueID": "id-14060",
               "name": "Seat_Height",
               "type": "number",
@@ -3728,8 +3728,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0179,
+                  "y": 0.1082,
                   "uniqueID": "id-14078",
                   "name": "Rim_Width",
                   "type": "number",
@@ -3737,8 +3737,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0179,
+                  "y": 0.1731,
                   "uniqueID": "id-14081",
                   "name": "Rim_Length",
                   "type": "number",
@@ -4131,8 +4131,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.5045,
+          "x": 0.0179,
+          "y": 0.4328,
           "uniqueID": "id-16747",
           "name": "Column_Width",
           "type": "number",
@@ -4392,8 +4392,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0179,
+                  "y": 0.1082,
                   "uniqueID": "id-16807",
                   "name": "Number",
                   "type": "number",
@@ -4401,8 +4401,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0179,
+                  "y": 0.1731,
                   "uniqueID": "id-16808",
                   "name": "Geometry",
                   "type": "geometry",
@@ -4410,8 +4410,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0179,
+                  "y": 0.238,
                   "uniqueID": "id-16809",
                   "name": "distX",
                   "type": "number",
@@ -4419,8 +4419,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0179,
+                  "y": 0.3029,
                   "uniqueID": "id-16810",
                   "name": "distY",
                   "type": "number",
@@ -4428,8 +4428,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0179,
+                  "y": 0.3678,
                   "uniqueID": "id-16811",
                   "name": "distZ",
                   "type": "number",
@@ -5629,8 +5629,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.1261,
+          "x": 0.0179,
+          "y": 0.1082,
           "uniqueID": "id-13844",
           "name": "Width",
           "type": "number",
@@ -5638,8 +5638,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.2018,
+          "x": 0.0179,
+          "y": 0.1731,
           "uniqueID": "id-13847",
           "name": "Depth",
           "type": "number",
@@ -5647,8 +5647,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.2775,
+          "x": 0.0179,
+          "y": 0.238,
           "uniqueID": "id-13850",
           "name": "Height",
           "type": "number",
@@ -5656,8 +5656,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.3532,
+          "x": 0.0179,
+          "y": 0.3029,
           "uniqueID": "id-13853",
           "name": "Seat_Height",
           "type": "number",
@@ -5665,8 +5665,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.4288,
+          "x": 0.0179,
+          "y": 0.3678,
           "uniqueID": "id-13856",
           "name": "Columns",
           "type": "number",
@@ -5701,8 +5701,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-13863",
               "name": "Length",
               "type": "number",
@@ -6138,8 +6138,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-16049",
               "name": "Button",
               "type": "geometry",
@@ -6254,8 +6254,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-14741",
               "name": "Tie_Rod",
               "type": "geometry",
@@ -6263,8 +6263,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0179,
+              "y": 0.1731,
               "uniqueID": "id-16214",
               "name": "Button",
               "type": "geometry",
@@ -6298,8 +6298,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0179,
+                  "y": 0.1082,
                   "uniqueID": "id-16221",
                   "name": "Button",
                   "type": "geometry",
@@ -6849,8 +6849,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0179,
+                  "y": 0.1082,
                   "uniqueID": "id-16316",
                   "name": "Tie_Rod",
                   "type": "geometry",
@@ -6988,8 +6988,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0179,
+                  "y": 0.1082,
                   "uniqueID": "id-16405",
                   "name": "Button_Pair",
                   "type": "geometry",
@@ -7131,8 +7131,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.1261,
+                      "x": 0.0179,
+                      "y": 0.1082,
                       "uniqueID": "id-16429",
                       "name": "Number",
                       "type": "number",
@@ -7140,8 +7140,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.2018,
+                      "x": 0.0179,
+                      "y": 0.1731,
                       "uniqueID": "id-16430",
                       "name": "Geometry",
                       "type": "geometry",
@@ -7149,8 +7149,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.2775,
+                      "x": 0.0179,
+                      "y": 0.238,
                       "uniqueID": "id-16431",
                       "name": "distX",
                       "type": "number",
@@ -7158,8 +7158,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.3532,
+                      "x": 0.0179,
+                      "y": 0.3029,
                       "uniqueID": "id-16432",
                       "name": "distY",
                       "type": "number",
@@ -7167,8 +7167,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0208,
-                      "y": 0.4288,
+                      "x": 0.0179,
+                      "y": 0.3678,
                       "uniqueID": "id-16433",
                       "name": "distZ",
                       "type": "number",
@@ -7559,8 +7559,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.5045,
+          "x": 0.0179,
+          "y": 0.4328,
           "uniqueID": "id-16016",
           "name": "Sections",
           "type": "number",
@@ -7568,8 +7568,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.5802,
+          "x": 0.0179,
+          "y": 0.4977,
           "uniqueID": "id-16019",
           "name": "Column_Width",
           "type": "number",
@@ -7577,8 +7577,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.6559,
+          "x": 0.0179,
+          "y": 0.5626,
           "uniqueID": "id-16022",
           "name": "Left_Arm",
           "type": "boolean",
@@ -7586,8 +7586,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0208,
-          "y": 0.7315,
+          "x": 0.0179,
+          "y": 0.6275,
           "uniqueID": "id-16025",
           "name": "Right_Arm",
           "type": "boolean",
@@ -7643,7 +7643,7 @@
             },
             {
               "atomType": "Color",
-              "x": 0.45,
+              "x": 0.4808,
               "y": 0.5,
               "uniqueID": "id-16039",
               "ioValues": [
@@ -7657,7 +7657,7 @@
             },
             {
               "atomType": "Add-BOM-Tag",
-              "x": 0.6,
+              "x": 0.6308,
               "y": 0.5,
               "uniqueID": "id-16042",
               "name": "Add BOM Tag",
@@ -7668,17 +7668,18 @@
                 },
                 {
                   "name": "Made By",
-                  "ioValue": "Buy",
-                  "currentEquation": "Buy"
+                  "ioValue": "Print",
+                  "currentEquation": "Print"
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "25 mm fabric-covered upholstery button with loop back",
-                  "currentEquation": "25 mm fabric-covered upholstery button with loop back"
+                  "ioValue": "25 mm tufting button",
+                  "currentEquation": "25 mm tufting button"
                 },
                 {
                   "name": "Material",
-                  "ioValue": ""
+                  "ioValue": "PETG",
+                  "currentEquation": "PETG"
                 },
                 {
                   "name": "Number Needed",
@@ -7698,11 +7699,155 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "25 mm fabric-covered upholstery button with loop back",
+                "BOMitemName": "25 mm tufting button",
                 "numberNeeded": 1,
                 "costUSD": 0,
-                "source": ""
+                "source": "",
+                "madeBy": "Print",
+                "material": "PETG"
               }
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.2704,
+              "y": 0.6833,
+              "uniqueID": "id-19955",
+              "name": "Twine Pocket",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-19957",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Circle",
+                  "x": 0.05,
+                  "y": 0.4,
+                  "uniqueID": "id-19959",
+                  "ioValues": [
+                    {
+                      "name": "diameter",
+                      "ioValue": 13
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.36,
+                  "y": 0.4,
+                  "uniqueID": "id-19962",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 7
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.05,
+                  "y": 0.6,
+                  "uniqueID": "id-19966",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 20
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 4
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.36,
+                  "y": 0.6,
+                  "uniqueID": "id-19970",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 3
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Difference",
+                  "x": 0.67,
+                  "y": 0.5,
+                  "uniqueID": "id-19974",
+                  "ioValues": [
+                    {
+                      "name": "retain",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "remove",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-19959",
+                  "ap2ID": "id-19962"
+                },
+                {
+                  "ap2Name": "retain",
+                  "ap1ID": "id-19962",
+                  "ap2ID": "id-19974"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-19966",
+                  "ap2ID": "id-19970"
+                },
+                {
+                  "ap2Name": "remove",
+                  "ap1ID": "id-19970",
+                  "ap2ID": "id-19974"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-19974",
+                  "ap2ID": "id-19957"
+                }
+              ],
+              "fileTypeVersion": 1
+            },
+            {
+              "atomType": "Difference",
+              "x": 0.3904,
+              "y": 0.5,
+              "uniqueID": "id-19978",
+              "ioValues": [
+                {
+                  "name": "retain",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "remove",
+                  "ioValue": "__GEOMETRY_INPUT__"
+                }
+              ]
             }
           ],
           "allConnectors": [
@@ -7712,9 +7857,9 @@
               "ap2ID": "id-16035"
             },
             {
-              "ap2Name": "geometry",
+              "ap2Name": "retain",
               "ap1ID": "id-16035",
-              "ap2ID": "id-16039"
+              "ap2ID": "id-19978"
             },
             {
               "ap2Name": "geometry",
@@ -7725,6 +7870,16 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-16042",
               "ap2ID": "id-16030"
+            },
+            {
+              "ap2Name": "remove",
+              "ap1ID": "id-19955",
+              "ap2ID": "id-19978"
+            },
+            {
+              "ap2Name": "geometry",
+              "ap1ID": "id-19978",
+              "ap2ID": "id-16039"
             }
           ],
           "fileTypeVersion": 1
@@ -7761,8 +7916,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-16062",
               "name": "Button_and_Twine",
               "type": "geometry",
@@ -7770,8 +7925,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.2018,
+              "x": 0.0179,
+              "y": 0.1731,
               "uniqueID": "id-16065",
               "name": "Tie_Rod",
               "type": "geometry",
@@ -7866,8 +8021,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0179,
+                  "y": 0.1082,
                   "uniqueID": "id-16077",
                   "name": "Number",
                   "type": "number",
@@ -7875,8 +8030,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0179,
+                  "y": 0.1731,
                   "uniqueID": "id-16078",
                   "name": "Geometry",
                   "type": "geometry",
@@ -7884,8 +8039,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0179,
+                  "y": 0.238,
                   "uniqueID": "id-16079",
                   "name": "distX",
                   "type": "number",
@@ -7893,8 +8048,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0179,
+                  "y": 0.3029,
                   "uniqueID": "id-16080",
                   "name": "distY",
                   "type": "number",
@@ -7902,8 +8057,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0179,
+                  "y": 0.3678,
                   "uniqueID": "id-16081",
                   "name": "distZ",
                   "type": "number",
@@ -8258,8 +8413,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0208,
-              "y": 0.1261,
+              "x": 0.0179,
+              "y": 0.1082,
               "uniqueID": "id-17026",
               "name": "Button_and_Twine",
               "type": "geometry",
@@ -8350,8 +8505,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.1261,
+                  "x": 0.0179,
+                  "y": 0.1082,
                   "uniqueID": "id-17038",
                   "name": "Number",
                   "type": "number",
@@ -8359,8 +8514,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2018,
+                  "x": 0.0179,
+                  "y": 0.1731,
                   "uniqueID": "id-17039",
                   "name": "Geometry",
                   "type": "geometry",
@@ -8368,8 +8523,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.2775,
+                  "x": 0.0179,
+                  "y": 0.238,
                   "uniqueID": "id-17040",
                   "name": "distX",
                   "type": "number",
@@ -8377,8 +8532,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.3532,
+                  "x": 0.0179,
+                  "y": 0.3029,
                   "uniqueID": "id-17041",
                   "name": "distY",
                   "type": "number",
@@ -8386,8 +8541,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0208,
-                  "y": 0.4288,
+                  "x": 0.0179,
+                  "y": 0.3678,
                   "uniqueID": "id-17042",
                   "name": "distZ",
                   "type": "number",
@@ -9116,8 +9271,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.5045,
+      "x": 0.0179,
+      "y": 0.4328,
       "uniqueID": "id-14127",
       "name": "Puff_Allowance",
       "type": "number",
@@ -9125,8 +9280,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.5802,
+      "x": 0.0179,
+      "y": 0.4977,
       "uniqueID": "id-14130",
       "name": "Seam_Allowance",
       "type": "number",
@@ -9144,13 +9299,13 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ],
-      "readMeText": "# One-piece foam sofa\n\nBased on the Ligne Roset Kashima. There is no frame: foam blocks are glued together, a quilted cover goes over them, and buttons pull the cover into the foam. The layout inside was worked out from photos, and nothing has been built yet. Try the foam and the quilting on small samples before buying everything.\n\n## Length, arms and size\n\nSet these at the top level. The foam, fabric, buttons, rods, zip and sewing pattern all follow.\n\n| Input | What it does |\n|---|---|\n| Sections | How many seats. 3 makes one sofa three times as long, with a raised separator between the seats. |\n| Left_Arm, Right_Arm | Turns the backrest around that end as a raised arm. Left and right are as seen from the front. The arm takes up about 310 mm of the end seat, so the sofa keeps its length. |\n| Width | The width of one seat. The sofa is Width × Sections long. |\n| Depth, Height, Seat_Height | The outside size. Keep Height at least 190 mm above Seat_Height. |\n| Columns | Quilted squares across one seat. |\n| Puff_Allowance, Seam_Allowance | Extra fabric, for the sewing pattern only. |\n\n## Foam\n\n| Part | Foam | Why |\n|---|---|---|\n| Base block | Firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD | Holds the shape and carries the rest |\n| Back block and arm block | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD | Stand up on their own but give when you lean on them |\n| Seat cushion, seat rim and separators | High-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD | Take your weight and spring back |\n| Back cushion and arm cushion | Very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD | Let the buttons sink in |\n\nOn a longer sofa, the base, back and seat layers are cut as one block per seat and glued end to end.\n\nILD says how firm foam is. Higher is firmer. Ligne Roset lists two foams for the structure (21 and 28 kg/m³) and two for the seat and back (36 and 26 kg/m³), but not which block uses which. That split is a guess, and the ILD numbers are converted from its firmness figures with an estimate.\n\n## Cover\n\nThree layers are quilted together before the cover is sewn:\n\n- **Fabric:** soft upholstery velvet, 300 to 400 g/m², with no stiff coating on the back.\n- **Wadding:** polyester, 480 g/m² (14 oz/yd²), about 40 mm thick when loose. Two layers of 7 oz/yd² also work.\n- **Liner:** thin, tightly woven cloth that does not stretch, 100 to 150 g/m². Because it does not stretch, the puff goes outwards.\n\nThe pieces are cut 7% larger than the finished cover (Puff_Allowance), which should make each square puff up about 30 mm. This is an estimate. Sew the test square on the guide sheet first, and change Puff_Allowance if it comes out too flat or too full.\n\nThe bottom is a plain canvas cloth. It is sewn to the front, and a zip joins it to the rear and both ends so the cover can come off.\n\n## Buttons\n\nCovered buttons show on the back, the seat and the insides of the arms. Twine pulls each one in and is tied to a 12 mm wooden rod. There is one rod inside the back, one inside each arm, and two under the base for the seat. On a longer sofa, the back and base rods are several dowels each. Overlap them by 80 mm and bind them together.\n\n## Printing the sewing pattern\n\n1. Open Quilted Cover, then Cover Pattern, and select the Export atom.\n2. Press Download File. Take \".txt\" off the end of the file name, so that it ends in \".html\".\n3. Open the file in Chrome and print it at 100%, or save it as a PDF for a print shop. The sheets are 1219 x 914 mm, for a 36 in roll, and get longer for long sofas.\n4. Check that the line at the bottom of each sheet measures 100 mm.\n\nOn a long sofa, BOTTOM is too deep for a 36 in roll. Print that sheet on a 42 in roll, or mark it straight onto the canvas, since it is a plain rectangle.\n\nDownload the pattern again after changing the size.\n\n## Sources\n\n- [Kashima armchair, Ligne Roset](https://www.ligne-roset.com/us/p/armchairs/armchair-kashima-4757)\n- [Kashima 1-arm sofa, Ligne Roset](https://www.ligne-roset.com/us/p/sofas/1-arm-sofa-kashima-4920)\n- [Foams used in the Kashima, UK tearsheet](https://ligne-roset-westend.co.uk/wp-content/uploads/specs/kashima-sofa-tearsheet.pdf)\n- [Bultex foam data sheet, used to convert the firmness](https://www.mamoussesurmesure.com/media/pdf/Bultex%2032.pdf)\n",
+      "readMeText": "# One-piece foam sofa\n\nBased on the Ligne Roset Kashima. There is no frame: foam blocks are glued together, a quilted cover goes over them, and buttons pull the cover into the foam. The layout inside was worked out from photos, and nothing has been built yet. Try the foam and the quilting on small samples before buying everything.\n\n## Length, arms and size\n\nSet these at the top level. The foam, fabric, buttons, rods, zip and sewing pattern all follow.\n\n| Input | What it does |\n|---|---|\n| Sections | How many seats. 3 makes one sofa three times as long, with a raised separator between the seats. |\n| Left_Arm, Right_Arm | Turns the backrest around that end as a raised arm. Left and right are as seen from the front. The arm takes up about 310 mm of the end seat, so the sofa keeps its length. |\n| Width | The width of one seat. The sofa is Width × Sections long. |\n| Depth, Height, Seat_Height | The outside size. Keep Height at least 190 mm above Seat_Height. |\n| Columns | Quilted squares across one seat. |\n| Puff_Allowance, Seam_Allowance | Extra fabric, for the sewing pattern only. |\n\n## Foam\n\n| Part | Foam | Why |\n|---|---|---|\n| Base block | Firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD | Holds the shape and carries the rest |\n| Back block and arm block | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD | Stand up on their own but give when you lean on them |\n| Seat cushion, seat rim and separators | High-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD | Take your weight and spring back |\n| Back cushion and arm cushion | Very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD | Let the buttons sink in |\n\nOn a longer sofa, the base, back and seat layers are cut as one block per seat and glued end to end.\n\nILD says how firm foam is. Higher is firmer. Ligne Roset lists two foams for the structure (21 and 28 kg/m³) and two for the seat and back (36 and 26 kg/m³), but not which block uses which. That split is a guess, and the ILD numbers are converted from its firmness figures with an estimate.\n\n## Cover\n\nThree layers are quilted together before the cover is sewn:\n\n- **Fabric:** soft upholstery velvet, 300 to 400 g/m², with no stiff coating on the back.\n- **Wadding:** polyester, 480 g/m² (14 oz/yd²), about 40 mm thick when loose. Two layers of 7 oz/yd² also work.\n- **Liner:** thin, tightly woven cloth that does not stretch, 100 to 150 g/m². Because it does not stretch, the puff goes outwards.\n\nThe pieces are cut 7% larger than the finished cover (Puff_Allowance), which should make each square puff up about 30 mm. This is an estimate. Sew the test square on the guide sheet first, and change Puff_Allowance if it comes out too flat or too full.\n\nThe bottom is a plain canvas cloth. It is sewn to the front, and a zip joins it to the rear and both ends so the cover can come off.\n\n## Buttons\n\nThe buttons are 3D printed, then covered with scraps of the cover fabric. Print them with the plain face down. The back has a pocket with a bar across it: loop the twine around the bar, leaving the pocket open when you cover the button. Print one first and pull hard on the twine to test it.\n\nCovered buttons show on the back, the seat and the insides of the arms. Twine pulls each one in and is tied to a 12 mm wooden rod. There is one rod inside the back, one inside each arm, and two under the base for the seat. On a longer sofa, the back and base rods are several dowels each. Overlap them by 80 mm and bind them together.\n\n## Printing the sewing pattern\n\n1. Open Quilted Cover, then Cover Pattern, and select the Export atom.\n2. Press Download File. Take \".txt\" off the end of the file name, so that it ends in \".html\".\n3. Open the file in Chrome and print it at 100%, or save it as a PDF for a print shop. The sheets are 1219 x 914 mm, for a 36 in roll, and get longer for long sofas.\n4. Check that the line at the bottom of each sheet measures 100 mm.\n\nOn a long sofa, BOTTOM is too deep for a 36 in roll. Print that sheet on a 42 in roll, or mark it straight onto the canvas, since it is a plain rectangle.\n\nDownload the pattern again after changing the size.\n\n## Sources\n\n- [Kashima armchair, Ligne Roset](https://www.ligne-roset.com/us/p/armchairs/armchair-kashima-4757)\n- [Kashima 1-arm sofa, Ligne Roset](https://www.ligne-roset.com/us/p/sofas/1-arm-sofa-kashima-4920)\n- [Foams used in the Kashima, UK tearsheet](https://ligne-roset-westend.co.uk/wp-content/uploads/specs/kashima-sofa-tearsheet.pdf)\n- [Bultex foam data sheet, used to convert the firmness](https://www.mamoussesurmesure.com/media/pdf/Bultex%2032.pdf)\n",
       "global": true
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.6559,
+      "x": 0.0179,
+      "y": 0.5626,
       "uniqueID": "id-15995",
       "name": "Sections",
       "type": "number",
@@ -9158,8 +9313,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.7315,
+      "x": 0.0179,
+      "y": 0.6275,
       "uniqueID": "id-15998",
       "name": "Left_Arm",
       "type": "boolean",
@@ -9167,8 +9322,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0208,
-      "y": 0.8072,
+      "x": 0.0179,
+      "y": 0.6924,
       "uniqueID": "id-16001",
       "name": "Right_Arm",
       "type": "boolean",

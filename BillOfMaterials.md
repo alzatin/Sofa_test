@@ -8,7 +8,6 @@
 |Bottom cloth: strong plain cotton canvas, about 300 g/m² (9 oz/yd²), cut to 1990 × 950 mm (78.3 × 37.4 in)|1|$0.00||
 |Zip: heavy chain zip (size 8 or 10) sold by length, with two sliders, 3.8 m (4.2 yd)|1|$0.00||
 |12 mm hardwood dowel, cut to 1000 mm (tufting rod)|6|$0.00||
-|25 mm fabric-covered upholstery button with loop back|18|$0.00||
 |Waxed button-tufting twine, 600 mm length|10|$0.00||
 |12 mm hardwood dowel, cut to 530 mm (tufting rod)|1|$0.00||
 |Waxed button-tufting twine, 1 m length|8|$0.00||
@@ -20,9 +19,14 @@
 |Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 868 × 675 × 75 mm (34.2 × 26.6 × 3 in)|2|$83.56|https://perfectfit.com/products/high-resiliency-foam-sheets|
 |Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 868 × 380 × 30 mm (34.2 × 15 × 1.2 in)|2|$0.00|https://www.foambymail.com/product/super-soft-foam.html|
 |Arm cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 720 × 380 × 30 mm (28.3 × 15 × 1.2 in)|1|$0.00|https://www.foambymail.com/product/super-soft-foam.html|
-|Total: |91|$195.56| |
+|Total: |73|$195.56| |
 
 ## Cut from Paper
 |Part|Number Needed|
 |----|----------|
 |Pattern (not shown in the model)|1|
+
+## Print in PETG
+|Part|Number Needed|
+|----|----------|
+|25 mm tufting button|18|

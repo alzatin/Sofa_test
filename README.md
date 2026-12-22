@@ -64,6 +64,8 @@ The bottom is a plain canvas cloth. It is sewn to the front, and a zip joins it 
 
 ## Buttons
 
+The buttons are 3D printed, then covered with scraps of the cover fabric. Print them with the plain face down. The back has a pocket with a bar across it: loop the twine around the bar, leaving the pocket open when you cover the button. Print one first and pull hard on the twine to test it.
+
 Covered buttons show on the back, the seat and the insides of the arms. Twine pulls each one in and is tied to a 12 mm wooden rod. There is one rod inside the back, one inside each arm, and two under the base for the seat. On a longer sofa, the back and base rods are several dowels each. Overlap them by 80 mm and bind them together.
 
 ## Printing the sewing pattern
