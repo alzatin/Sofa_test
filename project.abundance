@@ -62,8 +62,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.352,
-      "y": 0.2976,
+      "x": 0.3549,
+      "y": 0.3002,
       "uniqueID": "id-13472",
       "name": "Quilted Cover",
       "ioValues": [
@@ -9360,6 +9360,125 @@
       "uniqueID": "id-17239",
       "name": "'Current size: ' + Sections + ' × ' + Width + ' mm long, ' + Depth + ' mm deep, ' + Height + ' mm high.'",
       "currentEquation": "'Current size: ' + Sections + ' × ' + Width + ' mm long, ' + Depth + ' mm deep, ' + Height + ' mm high.'"
+    },
+    {
+      "atomType": "Molecule",
+      "x": 0.5,
+      "y": 0.9,
+      "uniqueID": "id-21308",
+      "name": "Fabrication",
+      "topLevel": false,
+      "allAtoms": [
+        {
+          "atomType": "FinishedDesign",
+          "x": 0.08,
+          "y": 0.5,
+          "uniqueID": "id-21310",
+          "name": "Finished Design"
+        },
+        {
+          "atomType": "PickParts",
+          "x": 0.27,
+          "y": 0.2,
+          "uniqueID": "id-21313",
+          "name": "Pick Paper",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "madeBy": "Cut",
+          "material": "Paper"
+        },
+        {
+          "atomType": "PickParts",
+          "x": 0.2785,
+          "y": 0.4061,
+          "uniqueID": "id-21316",
+          "name": "Pick PETG",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            }
+          ],
+          "madeBy": "Print",
+          "material": "PETG"
+        },
+        {
+          "atomType": "Export",
+          "x": 0.4677,
+          "y": 0.4238,
+          "uniqueID": "id-21319",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "File Type",
+              "ioValue": "STEP",
+              "currentEquation": "STEP"
+            },
+            {
+              "name": "Resolution (dpi)",
+              "ioValue": 96
+            },
+            {
+              "name": "STL Tolerance",
+              "ioValue": 0.05
+            },
+            {
+              "name": "Part Name",
+              "ioValue": "PETG parts",
+              "currentEquation": "PETG parts"
+            }
+          ],
+          "type": null,
+          "resolution": 96,
+          "importIndex": 0,
+          "partName": "PETG parts"
+        }
+      ],
+      "allConnectors": [
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-21310",
+          "ap2ID": "id-21313"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-21310",
+          "ap2ID": "id-21316"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-21316",
+          "ap2ID": "id-21319"
+        }
+      ],
+      "fileTypeVersion": 1,
+      "isFabrication": true,
+      "chains": [
+        {
+          "madeBy": "Cut",
+          "material": "Paper",
+          "atoms": [
+            "id-21313"
+          ],
+          "made": "[[{\"atomType\":\"PickParts\",\"uniqueID\":\"id-21313\",\"name\":\"Pick Paper\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"}],\"madeBy\":\"Cut\",\"material\":\"Paper\"},[],[\"id-21310\"]]]"
+        },
+        {
+          "madeBy": "Print",
+          "material": "PETG",
+          "atoms": [
+            "id-21316",
+            "id-21319"
+          ],
+          "made": "[[{\"atomType\":\"PickParts\",\"uniqueID\":\"id-21316\",\"name\":\"Pick PETG\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"}],\"madeBy\":\"Print\",\"material\":\"PETG\"},[\"id-21319\"],[\"id-21310\"]],[{\"atomType\":\"Export\",\"uniqueID\":\"id-21319\",\"ioValues\":[{\"name\":\"geometry\",\"ioValue\":\"__GEOMETRY_INPUT__\"},{\"name\":\"File Type\",\"ioValue\":\"STEP\",\"currentEquation\":\"STEP\"},{\"name\":\"Resolution (dpi)\",\"ioValue\":96},{\"name\":\"STL Tolerance\",\"ioValue\":0.05},{\"name\":\"Part Name\",\"ioValue\":\"PETG parts\",\"currentEquation\":\"PETG parts\"}],\"type\":null,\"resolution\":96,\"importIndex\":0,\"partName\":\"PETG parts\"},[],[\"id-21316\"]]]"
+        }
+      ]
     }
   ],
   "allConnectors": [
