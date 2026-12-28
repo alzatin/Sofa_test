@@ -9393,8 +9393,8 @@
         },
         {
           "atomType": "PickParts",
-          "x": 0.2634,
-          "y": 0.4521,
+          "x": 0.2641,
+          "y": 0.4591,
           "uniqueID": "id-21316",
           "name": "Pick PETG",
           "ioValues": [
@@ -9408,8 +9408,8 @@
         },
         {
           "atomType": "Export",
-          "x": 0.3865,
-          "y": 0.7134,
+          "x": 0.3948,
+          "y": 0.7099,
           "uniqueID": "id-21319",
           "ioValues": [
             {
@@ -9442,8 +9442,8 @@
         },
         {
           "atomType": "Export",
-          "x": 0.4305,
-          "y": 0.4768,
+          "x": 0.4629,
+          "y": 0.279,
           "uniqueID": "id-22664",
           "ioValues": [
             {
@@ -9473,6 +9473,40 @@
           "resolution": 96,
           "importIndex": 0,
           "partName": "Pattern"
+        },
+        {
+          "atomType": "Export",
+          "x": 0.4457,
+          "y": 0.4591,
+          "uniqueID": "id-22671",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "File Type",
+              "ioValue": "SVG",
+              "currentEquation": "SVG"
+            },
+            {
+              "name": "Resolution (dpi)",
+              "ioValue": 96
+            },
+            {
+              "name": "STL Tolerance",
+              "ioValue": 0.05
+            },
+            {
+              "name": "Part Name",
+              "ioValue": "Pattern",
+              "currentEquation": "Pattern"
+            }
+          ],
+          "type": "SVG",
+          "resolution": 96,
+          "importIndex": 0,
+          "partName": "Pattern"
         }
       ],
       "allConnectors": [
@@ -9490,6 +9524,11 @@
           "ap2Name": "geometry",
           "ap1ID": "id-21313",
           "ap2ID": "id-22664"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-21313",
+          "ap2ID": "id-22671"
         },
         {
           "ap2Name": "geometry",
