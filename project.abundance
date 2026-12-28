@@ -39,7 +39,7 @@
     },
     {
       "name": "Left_Arm",
-      "ioValue": false
+      "ioValue": true
     },
     {
       "name": "Right_Arm",
@@ -62,8 +62,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.3633,
-      "y": 0.3025,
+      "x": 0.3624,
+      "y": 0.2967,
       "uniqueID": "id-13472",
       "name": "Quilted Cover",
       "ioValues": [
@@ -202,7 +202,7 @@
                 },
                 {
                   "name": "leftArm",
-                  "ioValue": false,
+                  "ioValue": true,
                   "currentEquation": "Left_Arm"
                 },
                 {
@@ -217,8 +217,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0458,
+              "y": 0.2778,
               "uniqueID": "id-13540",
               "name": "Width",
               "type": "number",
@@ -226,8 +226,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
+              "x": 0.0458,
+              "y": 0.4444,
               "uniqueID": "id-13543",
               "name": "Depth",
               "type": "number",
@@ -235,8 +235,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2344,
+              "x": 0.0458,
+              "y": 0.6111,
               "uniqueID": "id-13546",
               "name": "Height",
               "type": "number",
@@ -244,8 +244,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2983,
+              "x": 0.0458,
+              "y": 0.7778,
               "uniqueID": "id-13549",
               "name": "Seat_Height",
               "type": "number",
@@ -253,8 +253,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.3622,
+              "x": 0.0458,
+              "y": 0.9444,
               "uniqueID": "id-13552",
               "name": "Columns",
               "type": "number",
@@ -272,8 +272,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1065,
+          "x": 0.0179,
+          "y": 0.2778,
           "uniqueID": "id-13525",
           "name": "Width",
           "type": "number",
@@ -281,8 +281,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1705,
+          "x": 0.0179,
+          "y": 0.4444,
           "uniqueID": "id-13528",
           "name": "Depth",
           "type": "number",
@@ -290,8 +290,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.2344,
+          "x": 0.0179,
+          "y": 0.6111,
           "uniqueID": "id-13531",
           "name": "Height",
           "type": "number",
@@ -299,8 +299,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.2983,
+          "x": 0.0179,
+          "y": 0.7778,
           "uniqueID": "id-13534",
           "name": "Seat_Height",
           "type": "number",
@@ -308,8 +308,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.3622,
+          "x": 0.0179,
+          "y": 0.9444,
           "uniqueID": "id-13537",
           "name": "Columns",
           "type": "number",
@@ -355,8 +355,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.4261,
+          "x": 0.0179,
+          "y": 0.95,
           "uniqueID": "id-14133",
           "name": "Puff_Allowance",
           "type": "number",
@@ -364,8 +364,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.4901,
+          "x": 0.0179,
+          "y": 0.95,
           "uniqueID": "id-14136",
           "name": "Seam_Allowance",
           "type": "number",
@@ -373,8 +373,8 @@
         },
         {
           "atomType": "Molecule",
-          "x": 0.3853,
-          "y": 0.6501,
+          "x": 0.381,
+          "y": 0.6887,
           "uniqueID": "id-14139",
           "name": "Cover Pattern",
           "ioValues": [
@@ -419,8 +419,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0458,
+              "y": 0.2778,
               "uniqueID": "id-14146",
               "name": "Width",
               "type": "number",
@@ -428,8 +428,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
+              "x": 0.0458,
+              "y": 0.4444,
               "uniqueID": "id-14149",
               "name": "Depth",
               "type": "number",
@@ -437,8 +437,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2344,
+              "x": 0.0458,
+              "y": 0.6111,
               "uniqueID": "id-14152",
               "name": "Puff_Allowance",
               "type": "number",
@@ -446,8 +446,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2983,
+              "x": 0.0458,
+              "y": 0.7778,
               "uniqueID": "id-14329",
               "name": "Height",
               "type": "number",
@@ -455,8 +455,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.3622,
+              "x": 0.0458,
+              "y": 0.9444,
               "uniqueID": "id-14332",
               "name": "Seat_Height",
               "type": "number",
@@ -568,8 +568,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.4261,
+              "x": 0.0458,
+              "y": 0.95,
               "uniqueID": "id-17236",
               "name": "Flat_Pieces",
               "type": "geometry",
@@ -1222,8 +1222,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1065,
+                  "x": 0.0458,
+                  "y": 0.2778,
                   "uniqueID": "id-16533",
                   "name": "Shape",
                   "type": "geometry",
@@ -1310,8 +1310,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1705,
+                  "x": 0.0458,
+                  "y": 0.4444,
                   "uniqueID": "id-16538",
                   "name": "Pivot",
                   "type": "number",
@@ -1401,8 +1401,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.2344,
+                  "x": 0.0458,
+                  "y": 0.6111,
                   "uniqueID": "id-16543",
                   "name": "Plane",
                   "type": "string",
@@ -1661,7 +1661,7 @@
                     },
                     {
                       "name": "arm",
-                      "ioValue": false,
+                      "ioValue": true,
                       "currentEquation": "Left_Arm"
                     }
                   ],
@@ -1689,7 +1689,7 @@
                     },
                     {
                       "name": "z-axis degrees",
-                      "ioValue": 0,
+                      "ioValue": -90,
                       "currentEquation": "0 - 90 * Left_Arm"
                     }
                   ]
@@ -1706,12 +1706,12 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 980,
+                      "ioValue": 20,
                       "currentEquation": "Width / 2 - 40 - (Depth - 40) * Left_Arm"
                     },
                     {
                       "name": "yDist",
-                      "ioValue": 0,
+                      "ioValue": 42,
                       "currentEquation": "42 * Left_Arm"
                     },
                     {
@@ -1817,8 +1817,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0458,
+              "y": 0.2778,
               "uniqueID": "id-17179",
               "name": "Main_Panel",
               "type": "geometry",
@@ -1896,8 +1896,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0458,
+              "y": 0.2778,
               "uniqueID": "id-17195",
               "name": "Main_Panel",
               "type": "geometry",
@@ -1905,8 +1905,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
+              "x": 0.0458,
+              "y": 0.4444,
               "uniqueID": "id-17198",
               "name": "Flat_Pieces",
               "type": "geometry",
@@ -1954,7 +1954,7 @@
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 11
+                  "ioValue": 12
                 },
                 {
                   "name": "Cost (USD)",
@@ -1971,7 +1971,7 @@
               ],
               "BOMitem": {
                 "BOMitemName": "Cover fabric: soft upholstery velvet with no stiff backing, 300 to 400 g/m², 137 cm (54 in) wide, per yard",
-                "numberNeeded": 11,
+                "numberNeeded": 12,
                 "costUSD": 0,
                 "source": ""
               }
@@ -2003,7 +2003,7 @@
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 11
+                  "ioValue": 12
                 },
                 {
                   "name": "Cost (USD)",
@@ -2020,7 +2020,7 @@
               ],
               "BOMitem": {
                 "BOMitemName": "Wadding: polyester batting, 480 g/m² (14 oz/yd²), about 40 mm (1.5 in) thick, 137 cm (54 in) wide, per yard",
-                "numberNeeded": 11,
+                "numberNeeded": 12,
                 "costUSD": 0,
                 "source": ""
               }
@@ -2052,7 +2052,7 @@
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 11
+                  "ioValue": 12
                 },
                 {
                   "name": "Cost (USD)",
@@ -2069,7 +2069,7 @@
               ],
               "BOMitem": {
                 "BOMitemName": "Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard",
-                "numberNeeded": 11,
+                "numberNeeded": 12,
                 "costUSD": 0,
                 "source": ""
               }
@@ -2121,8 +2121,8 @@
         },
         {
           "atomType": "Part",
-          "x": 0.464,
-          "y": 0.81,
+          "x": 0.4656,
+          "y": 0.8088,
           "uniqueID": "id-18539",
           "ioValues": [
             {
@@ -2282,8 +2282,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
-      "y": 0.1065,
+      "x": 0.0179,
+      "y": 0.2778,
       "uniqueID": "id-13510",
       "name": "Width",
       "type": "number",
@@ -2291,8 +2291,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
-      "y": 0.1705,
+      "x": 0.0179,
+      "y": 0.4444,
       "uniqueID": "id-13513",
       "name": "Depth",
       "type": "number",
@@ -2300,8 +2300,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
-      "y": 0.2344,
+      "x": 0.0179,
+      "y": 0.6111,
       "uniqueID": "id-13516",
       "name": "Height",
       "type": "number",
@@ -2309,8 +2309,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
-      "y": 0.2983,
+      "x": 0.0179,
+      "y": 0.7778,
       "uniqueID": "id-13519",
       "name": "Seat_Height",
       "type": "number",
@@ -2318,8 +2318,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
-      "y": 0.3622,
+      "x": 0.0179,
+      "y": 0.9444,
       "uniqueID": "id-13522",
       "name": "Columns",
       "type": "number",
@@ -2354,7 +2354,7 @@
         },
         {
           "name": "Column_Width",
-          "ioValue": 187.55555555555554
+          "ioValue": 177
         }
       ],
       "topLevel": false,
@@ -2373,8 +2373,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1065,
+          "x": 0.0458,
+          "y": 0.2778,
           "uniqueID": "id-13637",
           "name": "Width",
           "type": "number",
@@ -2382,8 +2382,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1705,
+          "x": 0.0458,
+          "y": 0.4444,
           "uniqueID": "id-13640",
           "name": "Depth",
           "type": "number",
@@ -2391,8 +2391,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.2344,
+          "x": 0.0458,
+          "y": 0.6111,
           "uniqueID": "id-13643",
           "name": "Height",
           "type": "number",
@@ -2400,8 +2400,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.2983,
+          "x": 0.0458,
+          "y": 0.7778,
           "uniqueID": "id-13646",
           "name": "Seat_Height",
           "type": "number",
@@ -2409,8 +2409,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.3622,
+          "x": 0.0458,
+          "y": 0.9444,
           "uniqueID": "id-13649",
           "name": "Columns",
           "type": "number",
@@ -2452,8 +2452,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0458,
+              "y": 0.2778,
               "uniqueID": "id-13656",
               "name": "Width",
               "type": "number",
@@ -2461,8 +2461,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
+              "x": 0.0458,
+              "y": 0.4444,
               "uniqueID": "id-13659",
               "name": "Depth",
               "type": "number",
@@ -2470,8 +2470,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2344,
+              "x": 0.0458,
+              "y": 0.6111,
               "uniqueID": "id-13662",
               "name": "Seat_Height",
               "type": "number",
@@ -2485,7 +2485,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 1955,
+                  "ioValue": 1950,
                   "currentEquation": "Width - 80 - 5 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -2524,7 +2524,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -2.5,
+                  "ioValue": 0,
                   "currentEquation": "2.5 * (Left_Arm - Right_Arm)"
                 },
                 {
@@ -2560,7 +2560,7 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 978,
+                  "ioValue": 975,
                   "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
@@ -2575,7 +2575,7 @@
                 },
                 {
                   "name": "Li",
-                  "ioValue": 38.5,
+                  "ioValue": 38.4,
                   "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
@@ -2609,7 +2609,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 978 × 910 × 196 mm (38.5 × 35.8 × 7.7 in)",
+                  "ioValue": "Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 975 × 910 × 196 mm (38.4 × 35.8 × 7.7 in)",
                   "currentEquation": "New Item"
                 },
                 {
@@ -2635,7 +2635,7 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 978 × 910 × 196 mm (38.5 × 35.8 × 7.7 in)",
+                "BOMitemName": "Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 975 × 910 × 196 mm (38.4 × 35.8 × 7.7 in)",
                 "numberNeeded": 2,
                 "costUSD": 0,
                 "source": "https://foamorder.com/foam/upholstery-sheets"
@@ -2735,8 +2735,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0458,
+              "y": 0.2778,
               "uniqueID": "id-13686",
               "name": "Width",
               "type": "number",
@@ -2744,8 +2744,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
+              "x": 0.0458,
+              "y": 0.4444,
               "uniqueID": "id-13689",
               "name": "Depth",
               "type": "number",
@@ -2753,8 +2753,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2344,
+              "x": 0.0458,
+              "y": 0.6111,
               "uniqueID": "id-13692",
               "name": "Height",
               "type": "number",
@@ -2762,8 +2762,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2983,
+              "x": 0.0458,
+              "y": 0.7778,
               "uniqueID": "id-13695",
               "name": "Seat_Height",
               "type": "number",
@@ -2777,7 +2777,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 1955,
+                  "ioValue": 1950,
                   "currentEquation": "Width - 80 - 5 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -2815,7 +2815,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -2.5,
+                  "ioValue": 0,
                   "currentEquation": "2.5 * (Left_Arm - Right_Arm)"
                 },
                 {
@@ -2852,7 +2852,7 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 978,
+                  "ioValue": 975,
                   "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
@@ -2862,7 +2862,7 @@
                 },
                 {
                   "name": "Li",
-                  "ioValue": 38.5,
+                  "ioValue": 38.4,
                   "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
@@ -2891,7 +2891,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 978 × 480 × 190 mm (38.5 × 18.9 × 7.5 in)",
+                  "ioValue": "Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 975 × 480 × 190 mm (38.4 × 18.9 × 7.5 in)",
                   "currentEquation": "New Item"
                 },
                 {
@@ -2917,7 +2917,7 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 978 × 480 × 190 mm (38.5 × 18.9 × 7.5 in)",
+                "BOMitemName": "Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 975 × 480 × 190 mm (38.4 × 18.9 × 7.5 in)",
                 "numberNeeded": 2,
                 "costUSD": 0,
                 "source": "https://foamorder.com/foam/upholstery-sheets"
@@ -3013,8 +3013,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0458,
+              "y": 0.2778,
               "uniqueID": "id-13719",
               "name": "Width",
               "type": "number",
@@ -3022,8 +3022,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
+              "x": 0.0458,
+              "y": 0.4444,
               "uniqueID": "id-13722",
               "name": "Depth",
               "type": "number",
@@ -3031,8 +3031,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2344,
+              "x": 0.0458,
+              "y": 0.6111,
               "uniqueID": "id-13725",
               "name": "Seat_Height",
               "type": "number",
@@ -3046,7 +3046,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 1765,
+                  "ioValue": 1570,
                   "currentEquation": "Width - 80 - 195 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -3084,7 +3084,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -97.5,
+                  "ioValue": 0,
                   "currentEquation": "97.5 * (Left_Arm - Right_Arm)"
                 },
                 {
@@ -3121,7 +3121,7 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 883,
+                  "ioValue": 785,
                   "currentEquation": "round((Width - 80 - 195 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
@@ -3131,7 +3131,7 @@
                 },
                 {
                   "name": "Li",
-                  "ioValue": 34.7,
+                  "ioValue": 30.9,
                   "currentEquation": "round((Width - 80 - 195 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
@@ -3182,7 +3182,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 883 × 720 × 70 mm (34.7 × 28.3 × 2.8 in)",
+                  "ioValue": "Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 785 × 720 × 70 mm (30.9 × 28.3 × 2.8 in)",
                   "currentEquation": "New Item"
                 },
                 {
@@ -3195,7 +3195,7 @@
                 },
                 {
                   "name": "Cost (USD)",
-                  "ioValue": 84.63
+                  "ioValue": 75.28
                 },
                 {
                   "name": "Source Link",
@@ -3208,9 +3208,9 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 883 × 720 × 70 mm (34.7 × 28.3 × 2.8 in)",
+                "BOMitemName": "Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 785 × 720 × 70 mm (30.9 × 28.3 × 2.8 in)",
                 "numberNeeded": 2,
-                "costUSD": 84.63,
+                "costUSD": 75.28,
                 "source": "https://perfectfit.com/products/high-resiliency-foam-sheets"
               }
             },
@@ -3313,8 +3313,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0458,
+              "y": 0.2778,
               "uniqueID": "id-13749",
               "name": "Width",
               "type": "number",
@@ -3322,8 +3322,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
+              "x": 0.0458,
+              "y": 0.4444,
               "uniqueID": "id-13752",
               "name": "Depth",
               "type": "number",
@@ -3331,8 +3331,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2344,
+              "x": 0.0458,
+              "y": 0.6111,
               "uniqueID": "id-13755",
               "name": "Height",
               "type": "number",
@@ -3340,8 +3340,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2983,
+              "x": 0.0458,
+              "y": 0.7778,
               "uniqueID": "id-13758",
               "name": "Seat_Height",
               "type": "number",
@@ -3355,7 +3355,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 1735,
+                  "ioValue": 1510,
                   "currentEquation": "Width - 80 - 225 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -3393,7 +3393,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -112.5,
+                  "ioValue": 0,
                   "currentEquation": "112.5 * (Left_Arm - Right_Arm)"
                 },
                 {
@@ -3430,7 +3430,7 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 868,
+                  "ioValue": 755,
                   "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
@@ -3440,7 +3440,7 @@
                 },
                 {
                   "name": "Li",
-                  "ioValue": 34.2,
+                  "ioValue": 29.7,
                   "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
@@ -3469,7 +3469,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 868 × 380 × 30 mm (34.2 × 15 × 1.2 in)",
+                  "ioValue": "Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 755 × 380 × 30 mm (29.7 × 15 × 1.2 in)",
                   "currentEquation": "New Item"
                 },
                 {
@@ -3495,7 +3495,7 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 868 × 380 × 30 mm (34.2 × 15 × 1.2 in)",
+                "BOMitemName": "Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 755 × 380 × 30 mm (29.7 × 15 × 1.2 in)",
                 "numberNeeded": 2,
                 "costUSD": 0,
                 "source": "https://www.foambymail.com/product/super-soft-foam.html"
@@ -3635,8 +3635,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0458,
+              "y": 0.2778,
               "uniqueID": "id-14054",
               "name": "Width",
               "type": "number",
@@ -3644,8 +3644,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
+              "x": 0.0458,
+              "y": 0.4444,
               "uniqueID": "id-14057",
               "name": "Depth",
               "type": "number",
@@ -3653,8 +3653,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.2344,
+              "x": 0.0458,
+              "y": 0.6111,
               "uniqueID": "id-14060",
               "name": "Seat_Height",
               "type": "number",
@@ -3668,7 +3668,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 1735,
+                  "ioValue": 1510,
                   "currentEquation": "Width - 80 - 225 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -3703,7 +3703,7 @@
               "ioValues": [
                 {
                   "name": "Rim_Width",
-                  "ioValue": 1735,
+                  "ioValue": 1510,
                   "currentEquation": "Width - 80 - 225 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -3728,8 +3728,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1065,
+                  "x": 0.0458,
+                  "y": 0.2778,
                   "uniqueID": "id-14078",
                   "name": "Rim_Width",
                   "type": "number",
@@ -3737,8 +3737,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1705,
+                  "x": 0.0458,
+                  "y": 0.4444,
                   "uniqueID": "id-14081",
                   "name": "Rim_Length",
                   "type": "number",
@@ -3752,7 +3752,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 1567.4444444444443,
+                      "ioValue": 1530,
                       "currentEquation": "Rim_Width + 20 - Column_Width * (2 - Left_Arm - Right_Arm)"
                     },
                     {
@@ -3774,7 +3774,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 93.77777777777777,
+                      "ioValue": 0,
                       "currentEquation": "Column_Width / 2 * (Right_Arm - Left_Arm)"
                     },
                     {
@@ -3796,7 +3796,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 1715,
+                      "ioValue": 1530,
                       "currentEquation": "Rim_Width - 60 + 40 * (Left_Arm + Right_Arm)"
                     },
                     {
@@ -3818,7 +3818,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 20,
+                      "ioValue": 0,
                       "currentEquation": "20 * (Right_Arm - Left_Arm)"
                     },
                     {
@@ -3930,7 +3930,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -112.5,
+                  "ioValue": 0,
                   "currentEquation": "112.5 * (Left_Arm - Right_Arm)"
                 },
                 {
@@ -3967,7 +3967,7 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 868,
+                  "ioValue": 755,
                   "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
@@ -3977,7 +3977,7 @@
                 },
                 {
                   "name": "Li",
-                  "ioValue": 34.2,
+                  "ioValue": 29.7,
                   "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
@@ -4028,7 +4028,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 868 × 675 × 75 mm (34.2 × 26.6 × 3 in)",
+                  "ioValue": "Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 755 × 675 × 75 mm (29.7 × 26.6 × 3 in)",
                   "currentEquation": "New Item"
                 },
                 {
@@ -4041,7 +4041,7 @@
                 },
                 {
                   "name": "Cost (USD)",
-                  "ioValue": 83.56
+                  "ioValue": 72.73
                 },
                 {
                   "name": "Source Link",
@@ -4054,9 +4054,9 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 868 × 675 × 75 mm (34.2 × 26.6 × 3 in)",
+                "BOMitemName": "Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 755 × 675 × 75 mm (29.7 × 26.6 × 3 in)",
                 "numberNeeded": 2,
-                "costUSD": 83.56,
+                "costUSD": 72.73,
                 "source": "https://perfectfit.com/products/high-resiliency-foam-sheets"
               }
             },
@@ -4131,8 +4131,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.4261,
+          "x": 0.0458,
+          "y": 0.95,
           "uniqueID": "id-16747",
           "name": "Column_Width",
           "type": "number",
@@ -4186,7 +4186,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 355.1111111111111,
+                      "ioValue": 334,
                       "currentEquation": "2 * Column_Width - 20"
                     },
                     {
@@ -4315,7 +4315,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -42.222222222222285,
+                  "ioValue": 0,
                   "currentEquation": "Left_Arm * (272 - Column_Width) - (Width - 80) / 2 + Columns / Sections * Column_Width"
                 },
                 {
@@ -4348,7 +4348,7 @@
                 },
                 {
                   "name": "distX",
-                  "ioValue": 937.7777777777777,
+                  "ioValue": 885,
                   "currentEquation": "Columns / Sections * Column_Width"
                 },
                 {
@@ -4392,8 +4392,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1065,
+                  "x": 0.0458,
+                  "y": 0.2778,
                   "uniqueID": "id-16807",
                   "name": "Number",
                   "type": "number",
@@ -4401,8 +4401,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1705,
+                  "x": 0.0458,
+                  "y": 0.4444,
                   "uniqueID": "id-16808",
                   "name": "Geometry",
                   "type": "geometry",
@@ -4410,8 +4410,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.2344,
+                  "x": 0.0458,
+                  "y": 0.6111,
                   "uniqueID": "id-16809",
                   "name": "distX",
                   "type": "number",
@@ -4419,8 +4419,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.2983,
+                  "x": 0.0458,
+                  "y": 0.7778,
                   "uniqueID": "id-16810",
                   "name": "distY",
                   "type": "number",
@@ -4428,8 +4428,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.3622,
+                  "x": 0.0458,
+                  "y": 0.9444,
                   "uniqueID": "id-16811",
                   "name": "distZ",
                   "type": "number",
@@ -4513,7 +4513,7 @@
                     },
                     {
                       "name": "distX",
-                      "ioValue": 937.7777777777777
+                      "ioValue": 885
                     },
                     {
                       "name": "distY",
@@ -4699,7 +4699,7 @@
                 },
                 {
                   "name": "W",
-                  "ioValue": 355,
+                  "ioValue": 334,
                   "currentEquation": "round(2 * Column_Width - 20)"
                 },
                 {
@@ -4709,7 +4709,7 @@
                 },
                 {
                   "name": "Wi",
-                  "ioValue": 14,
+                  "ioValue": 13.1,
                   "currentEquation": "round((2 * Column_Width - 20) / 25.4, 1)"
                 }
               ],
@@ -4755,7 +4755,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 355 × 60 mm (26.6 × 14 × 2.4 in)",
+                  "ioValue": "Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 334 × 60 mm (26.6 × 13.1 × 2.4 in)",
                   "currentEquation": "New Item"
                 },
                 {
@@ -4768,7 +4768,7 @@
                 },
                 {
                   "name": "Cost (USD)",
-                  "ioValue": 27.37
+                  "ioValue": 25.74
                 },
                 {
                   "name": "Source Link",
@@ -4781,9 +4781,9 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 355 × 60 mm (26.6 × 14 × 2.4 in)",
+                "BOMitemName": "Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 334 × 60 mm (26.6 × 13.1 × 2.4 in)",
                 "numberNeeded": 1,
-                "costUSD": 27.37,
+                "costUSD": 25.74,
                 "source": "https://perfectfit.com/products/high-resiliency-foam-sheets"
               }
             },
@@ -5391,7 +5391,7 @@
                 },
                 {
                   "name": "leftArm",
-                  "ioValue": false,
+                  "ioValue": true,
                   "currentEquation": "Left_Arm"
                 }
               ],
@@ -5602,11 +5602,11 @@
         },
         {
           "name": "Column_Width",
-          "ioValue": 187.55555555555554
+          "ioValue": 177
         },
         {
           "name": "Left_Arm",
-          "ioValue": false
+          "ioValue": true
         },
         {
           "name": "Right_Arm",
@@ -5629,8 +5629,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1065,
+          "x": 0.0458,
+          "y": 0.2778,
           "uniqueID": "id-13844",
           "name": "Width",
           "type": "number",
@@ -5638,8 +5638,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.1705,
+          "x": 0.0458,
+          "y": 0.4444,
           "uniqueID": "id-13847",
           "name": "Depth",
           "type": "number",
@@ -5647,8 +5647,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.2344,
+          "x": 0.0458,
+          "y": 0.6111,
           "uniqueID": "id-13850",
           "name": "Height",
           "type": "number",
@@ -5656,8 +5656,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.2983,
+          "x": 0.0458,
+          "y": 0.7778,
           "uniqueID": "id-13853",
           "name": "Seat_Height",
           "type": "number",
@@ -5665,8 +5665,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.3622,
+          "x": 0.0458,
+          "y": 0.9444,
           "uniqueID": "id-13856",
           "name": "Columns",
           "type": "number",
@@ -5701,8 +5701,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0458,
+              "y": 0.2778,
               "uniqueID": "id-13863",
               "name": "Length",
               "type": "number",
@@ -6138,8 +6138,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0458,
+              "y": 0.2778,
               "uniqueID": "id-16049",
               "name": "Button",
               "type": "geometry",
@@ -6254,8 +6254,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0458,
+              "y": 0.2778,
               "uniqueID": "id-14741",
               "name": "Tie_Rod",
               "type": "geometry",
@@ -6263,8 +6263,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
+              "x": 0.0458,
+              "y": 0.4444,
               "uniqueID": "id-16214",
               "name": "Button",
               "type": "geometry",
@@ -6298,8 +6298,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1065,
+                  "x": 0.0458,
+                  "y": 0.2778,
                   "uniqueID": "id-16221",
                   "name": "Button",
                   "type": "geometry",
@@ -6783,7 +6783,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -792.4444444444445,
+                  "ioValue": -531,
                   "currentEquation": "Column_Width + 272 * Left_Arm - (Width - 80) / 2"
                 },
                 {
@@ -6808,7 +6808,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 520.4444444444445,
+                  "ioValue": 531,
                   "currentEquation": "(Width - 80) / 2 - 272 * Right_Arm - Column_Width"
                 },
                 {
@@ -6849,8 +6849,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1065,
+                  "x": 0.0458,
+                  "y": 0.2778,
                   "uniqueID": "id-16316",
                   "name": "Tie_Rod",
                   "type": "geometry",
@@ -6988,8 +6988,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1065,
+                  "x": 0.0458,
+                  "y": 0.2778,
                   "uniqueID": "id-16405",
                   "name": "Button_Pair",
                   "type": "geometry",
@@ -7007,7 +7007,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -229.77777777777783,
+                      "ioValue": -177,
                       "currentEquation": "Left_Arm * (272 - Column_Width) - (Width - 80) / 2 + (Columns / Sections - 1) * Column_Width"
                     },
                     {
@@ -7032,7 +7032,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 145.33333333333326,
+                      "ioValue": 177,
                       "currentEquation": "Left_Arm * (272 - Column_Width) - (Width - 80) / 2 + (Columns / Sections + 1) * Column_Width"
                     },
                     {
@@ -7087,7 +7087,7 @@
                     },
                     {
                       "name": "distX",
-                      "ioValue": 937.7777777777777,
+                      "ioValue": 885,
                       "currentEquation": "Columns / Sections * Column_Width"
                     },
                     {
@@ -7131,8 +7131,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0176,
-                      "y": 0.1065,
+                      "x": 0.0458,
+                      "y": 0.2778,
                       "uniqueID": "id-16429",
                       "name": "Number",
                       "type": "number",
@@ -7140,8 +7140,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0176,
-                      "y": 0.1705,
+                      "x": 0.0458,
+                      "y": 0.4444,
                       "uniqueID": "id-16430",
                       "name": "Geometry",
                       "type": "geometry",
@@ -7149,8 +7149,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0176,
-                      "y": 0.2344,
+                      "x": 0.0458,
+                      "y": 0.6111,
                       "uniqueID": "id-16431",
                       "name": "distX",
                       "type": "number",
@@ -7158,8 +7158,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0176,
-                      "y": 0.2983,
+                      "x": 0.0458,
+                      "y": 0.7778,
                       "uniqueID": "id-16432",
                       "name": "distY",
                       "type": "number",
@@ -7167,8 +7167,8 @@
                     },
                     {
                       "atomType": "Input",
-                      "x": 0.0176,
-                      "y": 0.3622,
+                      "x": 0.0458,
+                      "y": 0.9444,
                       "uniqueID": "id-16433",
                       "name": "distZ",
                       "type": "number",
@@ -7252,7 +7252,7 @@
                         },
                         {
                           "name": "distX",
-                          "ioValue": 937.7777777777777
+                          "ioValue": 885
                         },
                         {
                           "name": "distY",
@@ -7559,8 +7559,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.4261,
+          "x": 0.0458,
+          "y": 0.95,
           "uniqueID": "id-16016",
           "name": "Sections",
           "type": "number",
@@ -7568,8 +7568,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.4901,
+          "x": 0.0458,
+          "y": 0.95,
           "uniqueID": "id-16019",
           "name": "Column_Width",
           "type": "number",
@@ -7577,8 +7577,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.554,
+          "x": 0.0458,
+          "y": 0.95,
           "uniqueID": "id-16022",
           "name": "Left_Arm",
           "type": "boolean",
@@ -7586,8 +7586,8 @@
         },
         {
           "atomType": "Input",
-          "x": 0.0176,
-          "y": 0.6179,
+          "x": 0.0458,
+          "y": 0.95,
           "uniqueID": "id-16025",
           "name": "Right_Arm",
           "type": "boolean",
@@ -7916,8 +7916,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0458,
+              "y": 0.2778,
               "uniqueID": "id-16062",
               "name": "Button_and_Twine",
               "type": "geometry",
@@ -7925,8 +7925,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1705,
+              "x": 0.0458,
+              "y": 0.4444,
               "uniqueID": "id-16065",
               "name": "Tie_Rod",
               "type": "geometry",
@@ -7944,7 +7944,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -792.4444444444445,
+                  "ioValue": -531,
                   "currentEquation": "Column_Width + 272 * Left_Arm - (Width - 80) / 2"
                 },
                 {
@@ -7968,7 +7968,7 @@
               "ioValues": [
                 {
                   "name": "Number",
-                  "ioValue": 8,
+                  "ioValue": 7,
                   "currentEquation": "Columns - 1 - Left_Arm - Right_Arm"
                 },
                 {
@@ -7977,7 +7977,7 @@
                 },
                 {
                   "name": "distX",
-                  "ioValue": 187.55555555555554,
+                  "ioValue": 177,
                   "currentEquation": "Column_Width"
                 },
                 {
@@ -8021,8 +8021,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1065,
+                  "x": 0.0458,
+                  "y": 0.2778,
                   "uniqueID": "id-16077",
                   "name": "Number",
                   "type": "number",
@@ -8030,8 +8030,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1705,
+                  "x": 0.0458,
+                  "y": 0.4444,
                   "uniqueID": "id-16078",
                   "name": "Geometry",
                   "type": "geometry",
@@ -8039,8 +8039,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.2344,
+                  "x": 0.0458,
+                  "y": 0.6111,
                   "uniqueID": "id-16079",
                   "name": "distX",
                   "type": "number",
@@ -8048,8 +8048,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.2983,
+                  "x": 0.0458,
+                  "y": 0.7778,
                   "uniqueID": "id-16080",
                   "name": "distY",
                   "type": "number",
@@ -8057,8 +8057,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.3622,
+                  "x": 0.0458,
+                  "y": 0.9444,
                   "uniqueID": "id-16081",
                   "name": "distZ",
                   "type": "number",
@@ -8138,11 +8138,11 @@
                     },
                     {
                       "name": "count",
-                      "ioValue": 8
+                      "ioValue": 7
                     },
                     {
                       "name": "distX",
-                      "ioValue": 187.55555555555554
+                      "ioValue": 177
                     },
                     {
                       "name": "distY",
@@ -8413,8 +8413,8 @@
             },
             {
               "atomType": "Input",
-              "x": 0.0176,
-              "y": 0.1065,
+              "x": 0.0458,
+              "y": 0.2778,
               "uniqueID": "id-17026",
               "name": "Button_and_Twine",
               "type": "geometry",
@@ -8505,8 +8505,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1065,
+                  "x": 0.0458,
+                  "y": 0.2778,
                   "uniqueID": "id-17038",
                   "name": "Number",
                   "type": "number",
@@ -8514,8 +8514,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.1705,
+                  "x": 0.0458,
+                  "y": 0.4444,
                   "uniqueID": "id-17039",
                   "name": "Geometry",
                   "type": "geometry",
@@ -8523,8 +8523,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.2344,
+                  "x": 0.0458,
+                  "y": 0.6111,
                   "uniqueID": "id-17040",
                   "name": "distX",
                   "type": "number",
@@ -8532,8 +8532,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.2983,
+                  "x": 0.0458,
+                  "y": 0.7778,
                   "uniqueID": "id-17041",
                   "name": "distY",
                   "type": "number",
@@ -8541,8 +8541,8 @@
                 },
                 {
                   "atomType": "Input",
-                  "x": 0.0176,
-                  "y": 0.3622,
+                  "x": 0.0458,
+                  "y": 0.9444,
                   "uniqueID": "id-17042",
                   "name": "distZ",
                   "type": "number",
@@ -9123,7 +9123,7 @@
                 },
                 {
                   "name": "leftArm",
-                  "ioValue": false,
+                  "ioValue": true,
                   "currentEquation": "Left_Arm"
                 }
               ],
@@ -9271,8 +9271,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
-      "y": 0.4261,
+      "x": 0.0179,
+      "y": 0.95,
       "uniqueID": "id-14127",
       "name": "Puff_Allowance",
       "type": "number",
@@ -9280,8 +9280,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
-      "y": 0.4901,
+      "x": 0.0179,
+      "y": 0.95,
       "uniqueID": "id-14130",
       "name": "Seam_Allowance",
       "type": "number",
@@ -9304,8 +9304,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
-      "y": 0.554,
+      "x": 0.0179,
+      "y": 0.95,
       "uniqueID": "id-15995",
       "name": "Sections",
       "type": "number",
@@ -9313,8 +9313,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
-      "y": 0.6179,
+      "x": 0.0179,
+      "y": 0.95,
       "uniqueID": "id-15998",
       "name": "Left_Arm",
       "type": "boolean",
@@ -9322,8 +9322,8 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
-      "y": 0.6818,
+      "x": 0.0179,
+      "y": 0.95,
       "uniqueID": "id-16001",
       "name": "Right_Arm",
       "type": "boolean",
@@ -9378,8 +9378,8 @@
         },
         {
           "atomType": "PickParts",
-          "x": 0.2653,
-          "y": 0.2086,
+          "x": 0.2669,
+          "y": 0.2084,
           "uniqueID": "id-21313",
           "name": "Pick Paper",
           "ioValues": [
@@ -9408,8 +9408,8 @@
         },
         {
           "atomType": "Export",
-          "x": 0.4058,
-          "y": 0.4627,
+          "x": 0.3865,
+          "y": 0.7134,
           "uniqueID": "id-21319",
           "ioValues": [
             {
@@ -9439,6 +9439,40 @@
           "resolution": 96,
           "importIndex": 0,
           "partName": "PETG parts"
+        },
+        {
+          "atomType": "Export",
+          "x": 0.4305,
+          "y": 0.4768,
+          "uniqueID": "id-22664",
+          "ioValues": [
+            {
+              "name": "geometry",
+              "ioValue": "__GEOMETRY_INPUT__"
+            },
+            {
+              "name": "File Type",
+              "ioValue": "PDF",
+              "currentEquation": "PDF"
+            },
+            {
+              "name": "Resolution (dpi)",
+              "ioValue": 96
+            },
+            {
+              "name": "STL Tolerance",
+              "ioValue": 0.05
+            },
+            {
+              "name": "Part Name",
+              "ioValue": "Pattern",
+              "currentEquation": "Pattern"
+            }
+          ],
+          "type": "PDF",
+          "resolution": 96,
+          "importIndex": 0,
+          "partName": "Pattern"
         }
       ],
       "allConnectors": [
@@ -9451,6 +9485,11 @@
           "ap2Name": "geometry",
           "ap1ID": "id-21310",
           "ap2ID": "id-21316"
+        },
+        {
+          "ap2Name": "geometry",
+          "ap1ID": "id-21313",
+          "ap2ID": "id-22664"
         },
         {
           "ap2Name": "geometry",
