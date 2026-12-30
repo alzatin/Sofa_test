@@ -20,11 +20,11 @@
 
 
 
- # One-piece sofa with a wood frame
+ # One-piece sofa with a welded steel frame
 
-Based on the Ligne Roset Kashima. This version replaces the thick foam blocks with a plywood and 2x4 frame covered in 50 mm and 20 mm foam sheets. A quilted cover goes over the foam, and buttons pull the cover into it. The outside size, cover and sewing pattern are the same as the all-foam version.
+Based on the Ligne Roset Kashima. This version replaces the thick foam blocks with a welded steel tube frame, thin plywood panels, and 50 mm and 20 mm foam sheets. A quilted cover goes over the foam, and buttons pull the cover into it. The outside size, cover and sewing pattern are the same as the all-foam version.
 
-Nothing has been built yet, and the frame has not been load tested or engineered. Build one seat module and sit on it, and lean on its back, before cutting everything. Try the foam and the quilting on small samples too.
+Nothing has been built yet, and the frame has not been load tested or engineered. Have someone who welds furniture look over the frame before you cut steel. Try the foam and the quilting on small samples too.
 
 ## Length, arms and size
 
@@ -41,26 +41,29 @@ Set these at the top level. The frame, foam, fabric, buttons, rods, zip and sewi
 
 ## Frame
 
-The frame is one module per seat, screwed together side by side, plus a small stud wall for each arm. The parts list has every size. The Fabrication molecule lays the plywood out on 1219 × 2438 mm (4 × 8 ft) sheets.
+The whole frame, arms included, is welded into one piece, so check that it fits through your doors and up your stairs first. The parts list has every length. All the steel is one size: 25 × 25 × 1.5 mm square tube. In the US, 1 in 16 gauge tube is close (25.4 × 1.65 mm), but adjust the lengths that fit between other tubes.
 
 | Part | Made from |
 |---|---|
-| Deck, front rail, side ribs, joists, rear panel, arm outer panel | 19 mm (3/4 in) plywood |
-| Back panel, arm inner panel | 12 mm (1/2 in) plywood |
-| Back posts, back top plate, arm studs, arm plates | 2x4 lumber (38 × 89 mm) |
+| Ribs, long rails, arms | 25 × 25 × 1.5 mm square steel tube |
+| Deck, back panels, arm inner panels | 12 mm (1/2 in) plywood |
+| Front, rear, base end, arm outer and arm front panels | 6 mm (1/4 in) plywood |
 
-Measure your plywood first. If it is thinner than 19 or 12 mm, the joists and foam still fit, with a small gap.
+### Weld
 
-Glue and screw every joint. Use the 50 mm screws to fix plywood to 2x4s and plywood edges, and the 64 mm screws to fix 2x4s to each other. The screw counts are estimates.
+Use plain steel, not galvanized, because welding galvanized steel gives off toxic fumes. Tack everything and check it is square before you finish the welds.
 
-1. Screw the front rail and the three joists between the two side ribs. The rear joist sits against the front of the back posts.
-2. Stand the three back posts behind the rear joist. Screw the outer two to the side ribs and all three to the joist. This joint holds the back up, so use at least four screws in each.
-3. Fix the rear panel to the ribs and posts. It runs from the floor to the top of the back. Add the top plate.
-4. Screw the deck down, then fix the back panel to the front of the posts.
-5. Drill the deck for the seat twine. The model marks each spot with a 3 mm hole. Open them to about 8 mm and smooth the edges.
-6. Join the modules by screwing through the side ribs that touch, with 32 mm screws so the points don't come through.
-7. Build each arm from two plates, three studs and two panels. Screw its bottom plate down through the deck into the side rib, and its rear stud through the back panel into the back post.
-8. Round over every edge that foam or fabric goes over.
+1. **Ribs.** Each rib is flat, so make one jig and weld them all in it: a floor runner, a seat joist, a short leg, two back posts and a spacer. There are three ribs per seat, plus one. The other short leg in each rib stands on the front floor rail, so add it in step 2. The rear back post stands on the rear floor rail, so weld it on in step 2 as well. Hold the seat joist in place with the jig, since its ends meet the long rails.
+2. **Long rails.** Join the ribs with the six long rails: two at the front of the base, one behind the seat joists, one on the floor at the rear, and two along the top of the back.
+3. **Arms.** Add one more seat joist under the inside of the arm. Stand three uprights on the inner line and three on the outer line, then add the two top rails and the two spacers. The top rails meet the front top rail of the back.
+4. Grind the welds flat wherever plywood or foam sits against them. Cap or smooth any open tube ends, then prime and paint.
+
+### Plywood
+
+1. Fit the deck first. It is notched around the inner arm uprights, so slide it outwards into place. A one-seat sofa with two arms needs its deck cut in two over a seat joist.
+2. Fix the 12 mm panels with 32 mm self-drilling screws and the 6 mm panels with 25 mm ones. Sink the heads flush. The screw counts are estimates.
+3. The model marks each seat twine with a 3 mm hole in the deck. Open them to about 8 mm and smooth the edges. If you change the size and a hole lands on a steel joist, move that button sideways a little.
+4. Round over every edge that foam or fabric goes over.
 
 ## Foam
 
@@ -72,9 +75,11 @@ Glue and screw every joint. Use the 50 mm screws to fix plywood to 2x4s and plyw
 | Seat cushion, seat rim and separators | High-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD | Take your weight and spring back |
 | Back cushion and arm cushion | Very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD | Let the buttons sink in |
 
-At the standard two-seat size, this uses about 0.22 m³ of firm and medium foam. The all-foam version uses about 0.66 m³. An end without an arm gets a 25 mm wrap instead of 20 mm.
+With two seats and two arms, this uses about 0.22 m³ of firm and medium foam. The all-foam version uses about 0.66 m³. An end without an arm gets a 25 mm wrap instead of 20 mm.
 
 This version will feel firmer than the all-foam one, mostly where you lean on the back and arms.
+
+The tops of the back and arms are open between the tubes. The 50 mm foam bridges the gaps, which are 52 mm wide.
 
 On a longer sofa, the layers are cut as one piece per seat and glued end to end.
 
@@ -98,7 +103,7 @@ The buttons are 3D printed, then covered with scraps of the cover fabric. Print 
 
 Covered buttons show on the back, the seat and the insides of the arms. Twine pulls each one in and is tied to a 12 mm wooden rod.
 
-- **Seat:** the twine goes through the deck and ties to rods under it, two in each seat module. Reach them from below.
+- **Seat:** the twine goes through the deck and ties to rods that sit under the steel seat joists, two for each seat. Reach them from below.
 - **Back and arms:** the rods sit in a groove in the back of the 50 mm foam, against the plywood. Put them in before gluing the foam on. On a longer sofa, the back rod is several dowels. Overlap them by 80 mm and bind them together.
 
 ## Printing the sewing pattern
@@ -120,7 +125,7 @@ Download the pattern again after changing the size.
 - [Bultex foam data sheet, used to convert the firmness](https://www.mamoussesurmesure.com/media/pdf/Bultex%2032.pdf)
 
 
-Current size: 3 × 1020 mm long, 1000 mm deep, 740 mm high.
+Current size: 2 × 1020 mm long, 1000 mm deep, 740 mm high.
 
 
 
