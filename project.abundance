@@ -5507,8 +5507,20 @@
                   "x": 0.608,
                   "y": 0.6,
                   "uniqueID": "id-25033",
-                  "name": "'Arm top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + (Depth - 280) + ' × 190 × 50 mm (' + round((Depth - 280) / 25.4, 1) + ' × 7.5 × 2 in)'",
-                  "currentEquation": "'Arm top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + (Depth - 280) + ' × 190 × 50 mm (' + round((Depth - 280) / 25.4, 1) + ' × 7.5 × 2 in)'"
+                  "name": "'Arm top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + L + ' × 190 × 50 mm (' + Li + ' × 7.5 × 2 in)'",
+                  "ioValues": [
+                    {
+                      "name": "L",
+                      "ioValue": 720,
+                      "currentEquation": "Depth - 280"
+                    },
+                    {
+                      "name": "Li",
+                      "ioValue": 28.3,
+                      "currentEquation": "round((Depth - 280) / 25.4, 1)"
+                    }
+                  ],
+                  "currentEquation": "'Arm top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + L + ' × 190 × 50 mm (' + Li + ' × 7.5 × 2 in)'"
                 },
                 {
                   "atomType": "Part",
@@ -5527,7 +5539,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Arm top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to (Depth - 280) × 190 × 50 mm (round((Depth - 280) / 25.4, 1) × 7.5 × 2 in)",
+                      "ioValue": "Arm top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 720 × 190 × 50 mm (28.3 × 7.5 × 2 in)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -5553,7 +5565,7 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Arm top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to (Depth - 280) × 190 × 50 mm (round((Depth - 280) / 25.4, 1) × 7.5 × 2 in)",
+                    "BOMitemName": "Arm top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 720 × 190 × 50 mm (28.3 × 7.5 × 2 in)",
                     "numberNeeded": 1,
                     "costUSD": 0,
                     "source": "https://foamorder.com/foam/upholstery-sheets"
@@ -5691,8 +5703,20 @@
                   "x": 0.608,
                   "y": 0.6,
                   "uniqueID": "id-25069",
-                  "name": "'Arm front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + (Height - Seat_Height + 120) + ' × 140 × 20 mm (' + round((Height - Seat_Height + 120) / 25.4, 1) + ' × 5.5 × 3/4 in)'",
-                  "currentEquation": "'Arm front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + (Height - Seat_Height + 120) + ' × 140 × 20 mm (' + round((Height - Seat_Height + 120) / 25.4, 1) + ' × 5.5 × 3/4 in)'"
+                  "name": "'Arm front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + L + ' × 140 × 20 mm (' + Li + ' × 5.5 × 3/4 in)'",
+                  "ioValues": [
+                    {
+                      "name": "L",
+                      "ioValue": 480,
+                      "currentEquation": "Height - Seat_Height + 120"
+                    },
+                    {
+                      "name": "Li",
+                      "ioValue": 18.9,
+                      "currentEquation": "round((Height - Seat_Height + 120) / 25.4, 1)"
+                    }
+                  ],
+                  "currentEquation": "'Arm front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + L + ' × 140 × 20 mm (' + Li + ' × 5.5 × 3/4 in)'"
                 },
                 {
                   "atomType": "Part",
@@ -5711,7 +5735,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Arm front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to (Height - Seat_Height120) × 140 × 20 mm (round((Height - Seat_Height120) / 25.4, 1) × 5.5 × 3/4 in)",
+                      "ioValue": "Arm front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 480 × 140 × 20 mm (18.9 × 5.5 × 3/4 in)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -5737,7 +5761,7 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Arm front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to (Height - Seat_Height120) × 140 × 20 mm (round((Height - Seat_Height120) / 25.4, 1) × 5.5 × 3/4 in)",
+                    "BOMitemName": "Arm front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 480 × 140 × 20 mm (18.9 × 5.5 × 3/4 in)",
                     "numberNeeded": 1,
                     "costUSD": 0,
                     "source": "https://foamorder.com/foam/upholstery-sheets"
@@ -6019,8 +6043,20 @@
               "x": 0.608,
               "y": 0.5,
               "uniqueID": "id-24993",
-              "name": "'Back top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections) + ' × 190 × 50 mm (' + round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1) + ' × 7.5 × 2 in)'",
-              "currentEquation": "'Back top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections) + ' × 190 × 50 mm (' + round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1) + ' × 7.5 × 2 in)'"
+              "name": "'Back top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + L + ' × 190 × 50 mm (' + Li + ' × 7.5 × 2 in)'",
+              "ioValues": [
+                {
+                  "name": "L",
+                  "ioValue": 975,
+                  "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections)"
+                },
+                {
+                  "name": "Li",
+                  "ioValue": 38.4,
+                  "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
+                }
+              ],
+              "currentEquation": "'Back top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + L + ' × 190 × 50 mm (' + Li + ' × 7.5 × 2 in)'"
             },
             {
               "atomType": "Equation",
@@ -6047,7 +6083,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Back top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to round((Width - 80 - 5 * (Left_ArmRight_Arm)) / Sections) × 190 × 50 mm (round((Width - 80 - 5 * (Left_ArmRight_Arm)) / Sections / 25.4, 1) × 7.5 × 2 in)",
+                  "ioValue": "Back top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 975 × 190 × 50 mm (38.4 × 7.5 × 2 in)",
                   "currentEquation": "New Item"
                 },
                 {
@@ -6073,7 +6109,7 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Back top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to round((Width - 80 - 5 * (Left_ArmRight_Arm)) / Sections) × 190 × 50 mm (round((Width - 80 - 5 * (Left_ArmRight_Arm)) / Sections / 25.4, 1) × 7.5 × 2 in)",
+                "BOMitemName": "Back top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 975 × 190 × 50 mm (38.4 × 7.5 × 2 in)",
                 "numberNeeded": 2,
                 "costUSD": 0,
                 "source": "https://foamorder.com/foam/upholstery-sheets"
@@ -6223,8 +6259,30 @@
                   "x": 0.515,
                   "y": 0.5,
                   "uniqueID": "id-25123",
-                  "name": "'Front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections) + ' × ' + (Seat_Height - 234) + ' × 20 mm (' + round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1) + ' × ' + round((Seat_Height - 234) / 25.4, 1) + ' × 3/4 in)'",
-                  "currentEquation": "'Front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections) + ' × ' + (Seat_Height - 234) + ' × 20 mm (' + round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1) + ' × ' + round((Seat_Height - 234) / 25.4, 1) + ' × 3/4 in)'"
+                  "name": "'Front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + L + ' × ' + W + ' × 20 mm (' + Li + ' × ' + Wi + ' × 3/4 in)'",
+                  "ioValues": [
+                    {
+                      "name": "L",
+                      "ioValue": 975,
+                      "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections)"
+                    },
+                    {
+                      "name": "W",
+                      "ioValue": 146,
+                      "currentEquation": "Seat_Height - 234"
+                    },
+                    {
+                      "name": "Li",
+                      "ioValue": 38.4,
+                      "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
+                    },
+                    {
+                      "name": "Wi",
+                      "ioValue": 5.7,
+                      "currentEquation": "round((Seat_Height - 234) / 25.4, 1)"
+                    }
+                  ],
+                  "currentEquation": "'Front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + L + ' × ' + W + ' × 20 mm (' + Li + ' × ' + Wi + ' × 3/4 in)'"
                 },
                 {
                   "atomType": "Equation",
@@ -6251,7 +6309,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to round((Width - 80 - 5 * (Left_ArmRight_Arm)) / Sections) × (Seat_Height - 234) × 20 mm (round((Width - 80 - 5 * (Left_ArmRight_Arm)) / Sections / 25.4, 1) × round((Seat_Height - 234) / 25.4, 1) × 3/4 in)",
+                      "ioValue": "Front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 975 × 146 × 20 mm (38.4 × 5.7 × 3/4 in)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -6277,7 +6335,7 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to round((Width - 80 - 5 * (Left_ArmRight_Arm)) / Sections) × (Seat_Height - 234) × 20 mm (round((Width - 80 - 5 * (Left_ArmRight_Arm)) / Sections / 25.4, 1) × round((Seat_Height - 234) / 25.4, 1) × 3/4 in)",
+                    "BOMitemName": "Front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 975 × 146 × 20 mm (38.4 × 5.7 × 3/4 in)",
                     "numberNeeded": 2,
                     "costUSD": 0,
                     "source": "https://foamorder.com/foam/upholstery-sheets"
@@ -6402,8 +6460,30 @@
                   "x": 0.515,
                   "y": 0.5,
                   "uniqueID": "id-25159",
-                  "name": "'Rear wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + round((Width - 130) / Sections) + ' × ' + (Height - 114) + ' × 20 mm (' + round((Width - 130) / Sections / 25.4, 1) + ' × ' + round((Height - 114) / 25.4, 1) + ' × 3/4 in)'",
-                  "currentEquation": "'Rear wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + round((Width - 130) / Sections) + ' × ' + (Height - 114) + ' × 20 mm (' + round((Width - 130) / Sections / 25.4, 1) + ' × ' + round((Height - 114) / 25.4, 1) + ' × 3/4 in)'"
+                  "name": "'Rear wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + L + ' × ' + W + ' × 20 mm (' + Li + ' × ' + Wi + ' × 3/4 in)'",
+                  "ioValues": [
+                    {
+                      "name": "L",
+                      "ioValue": 955,
+                      "currentEquation": "round((Width - 130) / Sections)"
+                    },
+                    {
+                      "name": "W",
+                      "ioValue": 626,
+                      "currentEquation": "Height - 114"
+                    },
+                    {
+                      "name": "Li",
+                      "ioValue": 37.6,
+                      "currentEquation": "round((Width - 130) / Sections / 25.4, 1)"
+                    },
+                    {
+                      "name": "Wi",
+                      "ioValue": 24.6,
+                      "currentEquation": "round((Height - 114) / 25.4, 1)"
+                    }
+                  ],
+                  "currentEquation": "'Rear wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to ' + L + ' × ' + W + ' × 20 mm (' + Li + ' × ' + Wi + ' × 3/4 in)'"
                 },
                 {
                   "atomType": "Equation",
@@ -6430,7 +6510,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Rear wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to round((Width - 130) / Sections) × (Height - 114) × 20 mm (round((Width - 130) / Sections / 25.4, 1) × round((Height - 114) / 25.4, 1) × 3/4 in)",
+                      "ioValue": "Rear wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 955 × 626 × 20 mm (37.6 × 24.6 × 3/4 in)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -6456,7 +6536,7 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Rear wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to round((Width - 130) / Sections) × (Height - 114) × 20 mm (round((Width - 130) / Sections / 25.4, 1) × round((Height - 114) / 25.4, 1) × 3/4 in)",
+                    "BOMitemName": "Rear wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 955 × 626 × 20 mm (37.6 × 24.6 × 3/4 in)",
                     "numberNeeded": 2,
                     "costUSD": 0,
                     "source": "https://foamorder.com/foam/upholstery-sheets"
@@ -6662,8 +6742,35 @@
                   "x": 0.608,
                   "y": 0.6722,
                   "uniqueID": "id-25215",
-                  "name": "'End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from ' + (Depth - 110) + ' × ' + (Height - 114) + ' × ' + (25 - 5 * Right_Arm) + ' mm (' + round((Depth - 110) / 25.4, 1) + ' × ' + round((Height - 114) / 25.4, 1) + ' in)'",
-                  "currentEquation": "'End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from ' + (Depth - 110) + ' × ' + (Height - 114) + ' × ' + (25 - 5 * Right_Arm) + ' mm (' + round((Depth - 110) / 25.4, 1) + ' × ' + round((Height - 114) / 25.4, 1) + ' in)'"
+                  "name": "'End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from ' + L + ' × ' + W + ' × ' + T + ' mm (' + Li + ' × ' + Wi + ' in)'",
+                  "ioValues": [
+                    {
+                      "name": "L",
+                      "ioValue": 890,
+                      "currentEquation": "Depth - 110"
+                    },
+                    {
+                      "name": "W",
+                      "ioValue": 626,
+                      "currentEquation": "Height - 114"
+                    },
+                    {
+                      "name": "T",
+                      "ioValue": 20,
+                      "currentEquation": "25 - 5 * Right_Arm"
+                    },
+                    {
+                      "name": "Li",
+                      "ioValue": 35,
+                      "currentEquation": "round((Depth - 110) / 25.4, 1)"
+                    },
+                    {
+                      "name": "Wi",
+                      "ioValue": 24.6,
+                      "currentEquation": "round((Height - 114) / 25.4, 1)"
+                    }
+                  ],
+                  "currentEquation": "'End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from ' + L + ' × ' + W + ' × ' + T + ' mm (' + Li + ' × ' + Wi + ' in)'"
                 },
                 {
                   "atomType": "Part",
@@ -6682,7 +6789,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from (Depth - 110) × (Height - 114) × (25 - 5 * Right_Arm) mm (round((Depth - 110) / 25.4, 1) × round((Height - 114) / 25.4, 1) in)",
+                      "ioValue": "End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from 890 × 626 × 20 mm (35 × 24.6 in)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -6708,7 +6815,7 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from (Depth - 110) × (Height - 114) × (25 - 5 * Right_Arm) mm (round((Depth - 110) / 25.4, 1) × round((Height - 114) / 25.4, 1) in)",
+                    "BOMitemName": "End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from 890 × 626 × 20 mm (35 × 24.6 in)",
                     "numberNeeded": 1,
                     "costUSD": 0,
                     "source": "https://foamorder.com/foam/upholstery-sheets"
@@ -6929,8 +7036,35 @@
                   "x": 0.608,
                   "y": 0.6722,
                   "uniqueID": "id-25267",
-                  "name": "'End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from ' + (Depth - 110) + ' × ' + (Height - 114) + ' × ' + (25 - 5 * Left_Arm) + ' mm (' + round((Depth - 110) / 25.4, 1) + ' × ' + round((Height - 114) / 25.4, 1) + ' in)'",
-                  "currentEquation": "'End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from ' + (Depth - 110) + ' × ' + (Height - 114) + ' × ' + (25 - 5 * Left_Arm) + ' mm (' + round((Depth - 110) / 25.4, 1) + ' × ' + round((Height - 114) / 25.4, 1) + ' in)'"
+                  "name": "'End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from ' + L + ' × ' + W + ' × ' + T + ' mm (' + Li + ' × ' + Wi + ' in)'",
+                  "ioValues": [
+                    {
+                      "name": "L",
+                      "ioValue": 890,
+                      "currentEquation": "Depth - 110"
+                    },
+                    {
+                      "name": "W",
+                      "ioValue": 626,
+                      "currentEquation": "Height - 114"
+                    },
+                    {
+                      "name": "T",
+                      "ioValue": 20,
+                      "currentEquation": "25 - 5 * Left_Arm"
+                    },
+                    {
+                      "name": "Li",
+                      "ioValue": 35,
+                      "currentEquation": "round((Depth - 110) / 25.4, 1)"
+                    },
+                    {
+                      "name": "Wi",
+                      "ioValue": 24.6,
+                      "currentEquation": "round((Height - 114) / 25.4, 1)"
+                    }
+                  ],
+                  "currentEquation": "'End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from ' + L + ' × ' + W + ' × ' + T + ' mm (' + Li + ' × ' + Wi + ' in)'"
                 },
                 {
                   "atomType": "Part",
@@ -6949,7 +7083,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from (Depth - 110) × (Height - 114) × (25 - 5 * Left_Arm) mm (round((Depth - 110) / 25.4, 1) × round((Height - 114) / 25.4, 1) in)",
+                      "ioValue": "End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from 890 × 626 × 20 mm (35 × 24.6 in)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -6975,7 +7109,7 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from (Depth - 110) × (Height - 114) × (25 - 5 * Left_Arm) mm (round((Depth - 110) / 25.4, 1) × round((Height - 114) / 25.4, 1) in)",
+                    "BOMitemName": "End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from 890 × 626 × 20 mm (35 × 24.6 in)",
                     "numberNeeded": 1,
                     "costUSD": 0,
                     "source": "https://foamorder.com/foam/upholstery-sheets"
@@ -7363,8 +7497,8 @@
           "ioValues": [
             {
               "name": "Length",
-              "ioValue": 1920,
-              "currentEquation": "Width - 120"
+              "ioValue": 1650,
+              "currentEquation": "Width - 100 - 145 * (Left_Arm + Right_Arm)"
             }
           ],
           "topLevel": false,
@@ -7414,7 +7548,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 1920,
+                  "ioValue": 1650,
                   "currentEquation": "Length"
                 }
               ]
@@ -7455,7 +7589,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -960,
+                  "ioValue": -825,
                   "currentEquation": "0 - Length / 2"
                 },
                 {
@@ -7499,7 +7633,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "12 mm hardwood dowel, cut to 1000 mm (tufting rod)",
+                  "ioValue": "12 mm hardwood dowel, cut to 865 mm (tufting rod)",
                   "currentEquation": "12 mm hardwood dowel, 1 m (tufting tie rod, cut to length)"
                 },
                 {
@@ -7524,7 +7658,7 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "12 mm hardwood dowel, cut to 1000 mm (tufting rod)",
+                "BOMitemName": "12 mm hardwood dowel, cut to 865 mm (tufting rod)",
                 "numberNeeded": 2,
                 "costUSD": 0,
                 "source": ""
@@ -7539,8 +7673,8 @@
               "ioValues": [
                 {
                   "name": "Cut",
-                  "ioValue": 1000,
-                  "currentEquation": "round((Width - 120 + 80 * (Sections - 1)) / Sections)"
+                  "ioValue": 865,
+                  "currentEquation": "round((Width - 100 - 145 * (Left_Arm + Right_Arm) + 80 * (Sections - 1)) / Sections)"
                 }
               ],
               "currentEquation": "'12 mm hardwood dowel, cut to ' + Cut + ' mm (tufting rod)'"
@@ -8136,8 +8270,8 @@
                         },
                         {
                           "name": "Item Name",
-                          "ioValue": "Waxed button-tufting twine, 1 m length",
-                          "currentEquation": "Waxed button-tufting twine, 1 m length"
+                          "ioValue": "Waxed button-tufting twine, 600 mm length",
+                          "currentEquation": "Waxed button-tufting twine, 600 mm length"
                         },
                         {
                           "name": "Material",
@@ -8161,7 +8295,7 @@
                         }
                       ],
                       "BOMitem": {
-                        "BOMitemName": "Waxed button-tufting twine, 1 m length",
+                        "BOMitemName": "Waxed button-tufting twine, 600 mm length",
                         "numberNeeded": 1,
                         "costUSD": 0,
                         "source": ""
@@ -8307,8 +8441,8 @@
                         },
                         {
                           "name": "Item Name",
-                          "ioValue": "Waxed button-tufting twine, 1 m length",
-                          "currentEquation": "Waxed button-tufting twine, 1 m length"
+                          "ioValue": "Waxed button-tufting twine, 600 mm length",
+                          "currentEquation": "Waxed button-tufting twine, 600 mm length"
                         },
                         {
                           "name": "Material",
@@ -8332,7 +8466,7 @@
                         }
                       ],
                       "BOMitem": {
-                        "BOMitemName": "Waxed button-tufting twine, 1 m length",
+                        "BOMitemName": "Waxed button-tufting twine, 600 mm length",
                         "numberNeeded": 1,
                         "costUSD": 0,
                         "source": ""
@@ -8702,8 +8836,15 @@
                       "x": 0.67,
                       "y": 0.6,
                       "uniqueID": "id-25319",
-                      "name": "'12 mm hardwood dowel, cut to ' + round((Width - 130) / Sections - 78) + ' mm (tufting rod)'",
-                      "currentEquation": "'12 mm hardwood dowel, cut to ' + round((Width - 130) / Sections - 78) + ' mm (tufting rod)'"
+                      "name": "'12 mm hardwood dowel, cut to ' + Cut + ' mm (tufting rod)'",
+                      "ioValues": [
+                        {
+                          "name": "Cut",
+                          "ioValue": 877,
+                          "currentEquation": "round((Width - 130) / Sections - 78)"
+                        }
+                      ],
+                      "currentEquation": "'12 mm hardwood dowel, cut to ' + Cut + ' mm (tufting rod)'"
                     },
                     {
                       "atomType": "Part",
@@ -8722,7 +8863,7 @@
                         },
                         {
                           "name": "Item Name",
-                          "ioValue": "12 mm hardwood dowel, cut to round((Width - 130) / Sections - 78) mm (tufting rod)",
+                          "ioValue": "12 mm hardwood dowel, cut to 877 mm (tufting rod)",
                           "currentEquation": "New Item"
                         },
                         {
@@ -8747,7 +8888,7 @@
                         }
                       ],
                       "BOMitem": {
-                        "BOMitemName": "12 mm hardwood dowel, cut to round((Width - 130) / Sections - 78) mm (tufting rod)",
+                        "BOMitemName": "12 mm hardwood dowel, cut to 877 mm (tufting rod)",
                         "numberNeeded": 1,
                         "costUSD": 0,
                         "source": ""
@@ -10516,7 +10657,8 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0
+                  "ioValue": 0,
+                  "currentEquation": "72.5 * (Left_Arm - Right_Arm)"
                 },
                 {
                   "name": "yDist",
@@ -11758,8 +11900,8 @@
               ]
             },
             {
-              "downwardFaceIndex": 2,
-              "faceCount": 10,
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
               "faceNormal": [
                 1,
                 0,
@@ -11767,8 +11909,8 @@
               ]
             },
             {
-              "downwardFaceIndex": 2,
-              "faceCount": 10,
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
               "faceNormal": [
                 -1,
                 1.22464679914735e-16,
@@ -11810,8 +11952,66 @@
               "ioValue": 2
             }
           ],
-          "placements": [],
-          "placementsVersion": 2
+          "placements": [
+            [
+              {
+                "id": 0,
+                "rotate": 270,
+                "translate": {
+                  "x": 483,
+                  "y": 245.5
+                }
+              },
+              {
+                "id": 1,
+                "rotate": 270,
+                "translate": {
+                  "x": 483,
+                  "y": 736.5
+                }
+              },
+              {
+                "id": 3,
+                "rotate": 90,
+                "translate": {
+                  "x": 1346.5,
+                  "y": 245.5
+                }
+              },
+              {
+                "id": 2,
+                "rotate": 270,
+                "translate": {
+                  "x": 1346.5,
+                  "y": 736.5
+                }
+              }
+            ]
+          ],
+          "placementsVersion": 2,
+          "placedParts": "[[\"Back panel\"],[\"Back panel\"],[\"Arm inner panel\"],[\"Arm inner panel\"]]",
+          "placedSizes": [
+            [
+              480,
+              955,
+              458400
+            ],
+            [
+              480,
+              955,
+              458400
+            ],
+            [
+              480,
+              750,
+              360000
+            ],
+            [
+              480,
+              750,
+              360000
+            ]
+          ]
         },
         {
           "atomType": "Gcode",
@@ -12026,16 +12226,16 @@
             },
             {
               "downwardFaceIndex": 1,
-              "faceCount": 10,
+              "faceCount": 6,
               "faceNormal": [
-                -1,
+                1,
                 0,
                 0
               ]
             },
             {
-              "downwardFaceIndex": 2,
-              "faceCount": 10,
+              "downwardFaceIndex": 1,
+              "faceCount": 6,
               "faceNormal": [
                 -1,
                 1.22464679914735e-16,
@@ -12077,8 +12277,250 @@
               "ioValue": 2
             }
           ],
-          "placements": [],
-          "placementsVersion": 2
+          "placements": [
+            [
+              {
+                "id": 8,
+                "rotate": 270,
+                "translate": {
+                  "x": 483,
+                  "y": 386.5
+                }
+              },
+              {
+                "id": 0,
+                "rotate": 270,
+                "translate": {
+                  "x": 1449,
+                  "y": 386.5
+                }
+              },
+              {
+                "id": 4,
+                "rotate": 270,
+                "translate": {
+                  "x": 464,
+                  "y": 842
+                }
+              },
+              {
+                "id": 1,
+                "rotate": 270,
+                "translate": {
+                  "x": 1411,
+                  "y": 842
+                }
+              },
+              {
+                "id": 5,
+                "rotate": 180,
+                "translate": {
+                  "x": 2001,
+                  "y": 464.0000305175781
+                }
+              },
+              {
+                "id": 6,
+                "rotate": 270,
+                "translate": {
+                  "x": 464,
+                  "y": 980
+                }
+              },
+              {
+                "id": 12,
+                "rotate": 180,
+                "translate": {
+                  "x": 2139,
+                  "y": 464.0000305175781
+                }
+              },
+              {
+                "id": 13,
+                "rotate": 270,
+                "translate": {
+                  "x": 1392,
+                  "y": 980
+                }
+              },
+              {
+                "id": 2,
+                "rotate": 0,
+                "translate": {
+                  "x": 2277,
+                  "y": 421.5
+                }
+              },
+              {
+                "id": 14,
+                "rotate": 270,
+                "translate": {
+                  "x": 464,
+                  "y": 1118
+                }
+              },
+              {
+                "id": 3,
+                "rotate": 270,
+                "translate": {
+                  "x": 1349.5,
+                  "y": 1118
+                }
+              }
+            ],
+            [
+              {
+                "id": 15,
+                "rotate": 180,
+                "translate": {
+                  "x": 318.5,
+                  "y": 483.0000305175781
+                }
+              },
+              {
+                "id": 7,
+                "rotate": 0,
+                "translate": {
+                  "x": 955.5,
+                  "y": 483
+                }
+              },
+              {
+                "id": 17,
+                "rotate": 270,
+                "translate": {
+                  "x": 1654.5,
+                  "y": 245.5
+                }
+              },
+              {
+                "id": 16,
+                "rotate": 270,
+                "translate": {
+                  "x": 1654.5,
+                  "y": 736.5
+                }
+              },
+              {
+                "id": 9,
+                "rotate": 180,
+                "translate": {
+                  "x": 2104,
+                  "y": 483.0000305175781
+                }
+              },
+              {
+                "id": 11,
+                "rotate": 270,
+                "translate": {
+                  "x": 421.5,
+                  "y": 1035
+                }
+              },
+              {
+                "id": 10,
+                "rotate": 90,
+                "translate": {
+                  "x": 1264.5,
+                  "y": 1051
+                }
+              }
+            ]
+          ],
+          "placementsVersion": 2,
+          "placedParts": "[[\"Deck\"],[\"Front rail\"],[\"Side rib\"],[\"Side rib\"],[\"Joist\"],[\"Joist\"],[\"Joist\"],[\"Rear panel\"],[\"Deck\"],[\"Front rail\"],[\"Side rib\"],[\"Side rib\"],[\"Joist\"],[\"Joist\"],[\"Joist\"],[\"Rear panel\"],[\"Arm outer panel\"],[\"Arm outer panel\"]]",
+          "placedSizes": [
+            [
+              762,
+              955,
+              727710
+            ],
+            [
+              127,
+              955,
+              121285
+            ],
+            [
+              127,
+              832,
+              105664
+            ],
+            [
+              127,
+              832,
+              105664
+            ],
+            [
+              127,
+              917,
+              116459
+            ],
+            [
+              127,
+              917,
+              116459
+            ],
+            [
+              127,
+              917,
+              116459
+            ],
+            [
+              626,
+              955,
+              597830
+            ],
+            [
+              762,
+              955,
+              727710
+            ],
+            [
+              127,
+              955,
+              121285
+            ],
+            [
+              127,
+              832,
+              105664
+            ],
+            [
+              127,
+              832,
+              105664
+            ],
+            [
+              127,
+              917,
+              116459
+            ],
+            [
+              127,
+              917,
+              116459
+            ],
+            [
+              127,
+              917,
+              116459
+            ],
+            [
+              626,
+              955,
+              597830
+            ],
+            [
+              480,
+              750,
+              360000
+            ],
+            [
+              480,
+              750,
+              360000
+            ]
+          ]
         },
         {
           "atomType": "Gcode",
