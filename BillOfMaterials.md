@@ -7,19 +7,53 @@
 |Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard|12|$0.00||
 |Bottom cloth: strong plain cotton canvas, about 300 g/m² (9 oz/yd²), cut to 1990 × 950 mm (78.3 × 37.4 in)|1|$0.00||
 |Zip: heavy chain zip (size 8 or 10) sold by length, with two sliders, 3.8 m (4.2 yd)|1|$0.00||
-|12 mm hardwood dowel, cut to 1000 mm (tufting rod)|6|$0.00||
+|#8 x 2 in (50 mm) wood screws, box of 100|2|$0.00||
+|#10 x 2-1/2 in (64 mm) wood screws, box of 100|1|$0.00||
+|12 mm hardwood dowel, cut to 1000 mm (tufting rod)|2|$0.00||
 |Waxed button-tufting twine, 600 mm length|11|$0.00||
 |12 mm hardwood dowel, cut to 530 mm (tufting rod)|2|$0.00||
+|12 mm hardwood dowel, cut to round((Width - 130) / Sections - 78) mm (tufting rod)|4|$0.00||
 |Waxed button-tufting twine, 1 m length|8|$0.00||
-|Base block foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 975 × 910 × 196 mm (38.4 × 35.8 × 7.7 in)|2|$0.00|https://foamorder.com/foam/upholstery-sheets|
-|Back block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 975 × 480 × 190 mm (38.4 × 18.9 × 7.5 in)|2|$0.00|https://foamorder.com/foam/upholstery-sheets|
-|Arm block foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 720 × 480 × 190 mm (28.3 × 18.9 × 7.5 in)|2|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|Base top foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 835 × 770 × 50 mm (32.9 × 30.3 × 2 in)|2|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|Back front foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 835 × 430 × 50 mm (32.9 × 16.9 × 2 in)|2|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|Arm inner foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 720 × 430 × 50 mm (28.3 × 16.9 × 2 in)|2|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|Arm top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to (Depth - 280) × 190 × 50 mm (round((Depth - 280) / 25.4, 1) × 7.5 × 2 in)|2|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|Arm front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to (Height - Seat_Height120) × 140 × 20 mm (round((Height - Seat_Height120) / 25.4, 1) × 5.5 × 3/4 in)|2|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|Back top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to round((Width - 80 - 5 * (Left_ArmRight_Arm)) / Sections) × 190 × 50 mm (round((Width - 80 - 5 * (Left_ArmRight_Arm)) / Sections / 25.4, 1) × 7.5 × 2 in)|2|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|Front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to round((Width - 80 - 5 * (Left_ArmRight_Arm)) / Sections) × (Seat_Height - 234) × 20 mm (round((Width - 80 - 5 * (Left_ArmRight_Arm)) / Sections / 25.4, 1) × round((Seat_Height - 234) / 25.4, 1) × 3/4 in)|2|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|Rear wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to round((Width - 130) / Sections) × (Height - 114) × 20 mm (round((Width - 130) / Sections / 25.4, 1) × round((Height - 114) / 25.4, 1) × 3/4 in)|2|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from (Depth - 110) × (Height - 114) × (25 - 5 * Right_Arm) mm (round((Depth - 110) / 25.4, 1) × round((Height - 114) / 25.4, 1) in)|1|$0.00|https://foamorder.com/foam/upholstery-sheets|
+|End wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut from (Depth - 110) × (Height - 114) × (25 - 5 * Left_Arm) mm (round((Depth - 110) / 25.4, 1) × round((Height - 114) / 25.4, 1) in)|1|$0.00|https://foamorder.com/foam/upholstery-sheets|
 |Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 785 × 720 × 70 mm (30.9 × 28.3 × 2.8 in)|2|$75.28|https://perfectfit.com/products/high-resiliency-foam-sheets|
 |Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 334 × 60 mm (26.6 × 13.1 × 2.4 in)|1|$25.74|https://perfectfit.com/products/high-resiliency-foam-sheets|
 |Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 755 × 675 × 75 mm (29.7 × 26.6 × 3 in)|2|$72.73|https://perfectfit.com/products/high-resiliency-foam-sheets|
 |Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 755 × 380 × 30 mm (29.7 × 15 × 1.2 in)|2|$0.00|https://www.foambymail.com/product/super-soft-foam.html|
 |Arm cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 720 × 380 × 30 mm (28.3 × 15 × 1.2 in)|2|$0.00|https://www.foambymail.com/product/super-soft-foam.html|
-|Total: |80|$173.75| |
+|Total: |95|$173.75| |
+
+## Cut from 12 mm plywood
+|Part|Number Needed|
+|----|----------|
+|Back panel|2|
+|Arm inner panel|2|
+
+## Cut from 19 mm plywood
+|Part|Number Needed|
+|----|----------|
+|Deck|2|
+|Front rail|2|
+|Side rib|4|
+|Joist|6|
+|Rear panel|2|
+|Arm outer panel|2|
+
+## Cut from 2x4 lumber
+|Part|Number Needed|
+|----|----------|
+|Back post|6|
+|Back top plate|2|
+|Arm plate|4|
+|Arm stud|6|
 
 ## Cut from Paper
 |Part|Number Needed|
