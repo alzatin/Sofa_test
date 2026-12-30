@@ -11662,7 +11662,7 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ],
-      "readMeText": "# One-piece sofa with a welded steel frame\n\nBased on the Ligne Roset Kashima. This version replaces the thick foam blocks with a welded steel tube frame, thin plywood panels, and 50 mm and 20 mm foam sheets. A quilted cover goes over the foam, and buttons pull the cover into it. The outside size, cover and sewing pattern are the same as the all-foam version.\n\nNothing has been built yet, and the frame has not been load tested or engineered. Have someone who welds furniture look over the frame before you cut steel. Try the foam and the quilting on small samples too.\n\n## Length, arms and size\n\nSet these at the top level. The frame, foam, fabric, buttons, rods, zip and sewing pattern all follow.\n\n| Input | What it does |\n|---|---|\n| Sections | How many seats. 3 makes one sofa three times as long, with a raised separator between the seats. |\n| Left_Arm, Right_Arm | Turns the backrest around that end as a raised arm. Left and right are as seen from the front. The arm takes up about 310 mm of the end seat, so the sofa keeps its length. |\n| Width | The width of one seat. The sofa is Width × Sections long. |\n| Depth, Height, Seat_Height | The outside size. Keep Height at least 190 mm above Seat_Height. |\n| Columns | Quilted squares across one seat. |\n| Puff_Allowance, Seam_Allowance | Extra fabric, for the sewing pattern only. |\n\n## Frame\n\nThe whole frame, arms included, is welded into one piece, so check that it fits through your doors and up your stairs first. The parts list has every length. All the steel is one size: 25 × 25 × 1.5 mm square tube. In the US, 1 in 16 gauge tube is close (25.4 × 1.65 mm), but adjust the lengths that fit between other tubes.\n\n| Part | Made from |\n|---|---|\n| Ribs, long rails, arms | 25 × 25 × 1.5 mm square steel tube |\n| Deck, back panels, arm inner panels | 12 mm (1/2 in) plywood |\n| Front, rear, base end, arm outer and arm front panels | 6 mm (1/4 in) plywood |\n\n### Weld\n\nUse plain steel, not galvanized, because welding galvanized steel gives off toxic fumes. Tack everything and check it is square before you finish the welds.\n\n1. **Ribs.** Each rib is flat, so make one jig and weld them all in it: a floor runner, a seat joist, a short leg, two back posts and a spacer. There are three ribs per seat, plus one. The other short leg in each rib stands on the front floor rail, so add it in step 2. The rear back post stands on the rear floor rail, so weld it on in step 2 as well. Hold the seat joist in place with the jig, since its ends meet the long rails.\n2. **Long rails.** Join the ribs with the six long rails: two at the front of the base, one behind the seat joists, one on the floor at the rear, and two along the top of the back.\n3. **Arms.** Add one more seat joist under the inside of the arm. Stand three uprights on the inner line and three on the outer line, then add the two top rails and the two spacers. The top rails meet the front top rail of the back.\n4. Grind the welds flat wherever plywood or foam sits against them. Cap or smooth any open tube ends, then prime and paint.\n\n### Plywood\n\n1. Fit the deck first. It is notched around the inner arm uprights, so slide it outwards into place. A one-seat sofa with two arms needs its deck cut in two over a seat joist.\n2. Fix the 12 mm panels with 32 mm self-drilling screws and the 6 mm panels with 25 mm ones. Sink the heads flush. The screw counts are estimates.\n3. The model marks each seat twine with a 3 mm hole in the deck. Open them to about 8 mm and smooth the edges. If you change the size and a hole lands on a steel joist, move that button sideways a little.\n4. Round over every edge that foam or fabric goes over.\n\n## Foam\n\n| Part | Foam | Why |\n|---|---|---|\n| Base top | Firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, 50 mm | Cushions the deck |\n| Front and top of the back, inside and top of the arms | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, 50 mm | Gives when you lean on it |\n| Wrap on the front, rear and ends | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, 20 mm | Hides the hard frame |\n| Seat cushion, seat rim and separators | High-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD | Take your weight and spring back |\n| Back cushion and arm cushion | Very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD | Let the buttons sink in |\n\nWith two seats and two arms, this uses about 0.22 m³ of firm and medium foam. The all-foam version uses about 0.66 m³. An end without an arm gets a 25 mm wrap instead of 20 mm.\n\nThis version will feel firmer than the all-foam one, mostly where you lean on the back and arms.\n\nThe tops of the back and arms are open between the tubes. The 50 mm foam bridges the gaps, which are 52 mm wide.\n\nOn a longer sofa, the layers are cut as one piece per seat and glued end to end.\n\nILD says how firm foam is. Higher is firmer. The foam choices are guesses based on Ligne Roset's published densities, and the ILD numbers are converted from its firmness figures with an estimate.\n\n## Cover\n\nThree layers are quilted together before the cover is sewn:\n\n- **Fabric:** soft upholstery velvet, 300 to 400 g/m², with no stiff coating on the back.\n- **Wadding:** polyester, 480 g/m² (14 oz/yd²), about 40 mm thick when loose. Two layers of 7 oz/yd² also work.\n- **Liner:** thin, tightly woven cloth that does not stretch, 100 to 150 g/m². Because it does not stretch, the puff goes outwards.\n\nThe pieces are cut 7% larger than the finished cover (Puff_Allowance), which should make each square puff up about 30 mm. This is an estimate. Sew the test square on the guide sheet first, and change Puff_Allowance if it comes out too flat or too full.\n\nThe bottom is a plain canvas cloth. It is sewn to the front, and a zip joins it to the rear and both ends so the cover can come off.\n\n## Buttons\n\nThe buttons are 3D printed, then covered with scraps of the cover fabric. Print them with the plain face down. The back has a pocket with a bar across it: loop the twine around the bar, leaving the pocket open when you cover the button. Print one first and pull hard on the twine to test it.\n\nCovered buttons show on the back, the seat and the insides of the arms. Twine pulls each one in and is tied to a 12 mm wooden rod.\n\n- **Seat:** the twine goes through the deck and ties to rods that sit under the steel seat joists, two for each seat. Reach them from below.\n- **Back and arms:** the rods sit in a groove in the back of the 50 mm foam, against the plywood. Put them in before gluing the foam on. On a longer sofa, the back rod is several dowels. Overlap them by 80 mm and bind them together.\n\n## Printing the sewing pattern\n\n1. Open Quilted Cover, then Cover Pattern, and select the Export atom.\n2. Press Download File. Take \".txt\" off the end of the file name, so that it ends in \".html\".\n3. Open the file in Chrome and print it at 100%, or save it as a PDF for a print shop. The sheets are 1219 x 914 mm, for a 36 in roll, and get longer for long sofas.\n4. Check that the line at the bottom of each sheet measures 100 mm.\n\nOn a long sofa, BOTTOM is too deep for a 36 in roll. Print that sheet on a 42 in roll, or mark it straight onto the canvas, since it is a plain rectangle.\n\nDownload the pattern again after changing the size.\n\n## Sources\n\n- [Kashima armchair, Ligne Roset](https://www.ligne-roset.com/us/p/armchairs/armchair-kashima-4757)\n- [Kashima 1-arm sofa, Ligne Roset](https://www.ligne-roset.com/us/p/sofas/1-arm-sofa-kashima-4920)\n- [Foams used in the Kashima, UK tearsheet](https://ligne-roset-westend.co.uk/wp-content/uploads/specs/kashima-sofa-tearsheet.pdf)\n- [Bultex foam data sheet, used to convert the firmness](https://www.mamoussesurmesure.com/media/pdf/Bultex%2032.pdf)\n",
+      "readMeText": "# One-piece sofa with a welded steel frame\n\nBased on the Ligne Roset Kashima. This version replaces the thick foam blocks with a welded steel tube frame, thin plywood panels, and 50 mm and 20 mm foam sheets. A quilted cover goes over the foam, and buttons pull the cover into it. The outside size, cover and sewing pattern are the same as the all-foam version.\n\nNothing has been built yet, and the frame has not been load tested or engineered. Have someone who welds furniture look over the frame before you cut steel. Try the foam and the quilting on small samples too.\n\n## Length, arms and size\n\nSet these at the top level. The frame, foam, fabric, buttons, rods, zip and sewing pattern all follow.\n\n| Input | What it does |\n|---|---|\n| Sections | How many seats. 3 makes one sofa three times as long, with a raised separator between the seats. |\n| Left_Arm, Right_Arm | Turns the backrest around that end as a raised arm. Left and right are as seen from the front. The arm takes up about 310 mm of the end seat, so the sofa keeps its length. |\n| Width | The width of one seat. The sofa is Width × Sections long. |\n| Depth, Height, Seat_Height | The outside size. Keep Height at least 190 mm above Seat_Height. |\n| Columns | Quilted squares across one seat. |\n| Puff_Allowance, Seam_Allowance | Extra fabric, for the sewing pattern only. |\n\n## Frame\n\nThe whole frame, arms included, is welded into one piece, so check that it fits through your doors and up your stairs first. The parts list has every length. All the steel is one size: 25 × 25 × 1.5 mm square tube. In the US, 1 in 16 gauge tube is close (25.4 × 1.65 mm), but adjust the lengths that fit between other tubes.\n\n| Part | Made from |\n|---|---|\n| Ribs, long rails, arms | 25 × 25 × 1.5 mm square steel tube |\n| Deck, back panels, arm inner panels | 12 mm (1/2 in) plywood |\n| Front, rear, base end, arm outer and arm front panels | 6 mm (1/4 in) plywood |\n\n### Weld\n\nUse plain steel, not galvanized, because welding galvanized steel gives off toxic fumes. Tack everything and check it is square before you finish the welds.\n\n1. **Ribs.** Each rib is flat, so make one jig and weld them all in it. A rib is a floor runner, a seat joist, a short leg between them, and the front one of the two back posts. There are three ribs per seat, plus one.\n2. **Long rails.** Join the ribs with the six long rails: two at the front of the base, one behind the seat joists, one on the floor at the rear, and two along the top of the back. At each rib, add a short leg between the two front rails, a rear back post between the two rear rails, and a spacer between the two top rails.\n3. **Arms.** Add one more seat joist under the inside of the arm. Stand three uprights on the inner line and three on the outer line, then add the two top rails and the two spacers. The arm's top rails meet the front top rail of the back.\n4. Grind the welds flat wherever plywood or foam sits against them. Cap or smooth any open tube ends, then prime and paint.\n\n### Plywood\n\n1. Fit the deck first. It is notched around the inner arm uprights, so slide it outwards into place. A one-seat sofa with two arms needs its deck cut in two over a seat joist.\n2. Fix the 12 mm panels with 32 mm self-drilling screws and the 6 mm panels with 25 mm ones. Sink the heads flush. The screw counts are estimates.\n3. The model marks each seat twine with a 3 mm hole in the deck. Open them to about 8 mm and smooth the edges. If you change the size and a hole lands on a steel joist, move that button sideways a little.\n4. Round over every edge that foam or fabric goes over.\n\n## Foam\n\n| Part | Foam | Why |\n|---|---|---|\n| Base top | Firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, 50 mm | Cushions the deck |\n| Front and top of the back, inside and top of the arms | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, 50 mm | Gives when you lean on it |\n| Wrap on the front, rear and ends | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, 20 mm | Hides the hard frame |\n| Seat cushion, seat rim and separators | High-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD | Take your weight and spring back |\n| Back cushion and arm cushion | Very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD | Let the buttons sink in |\n\nWith two seats and two arms, this uses about 0.22 m³ of firm and medium foam. The all-foam version uses about 0.66 m³. An end without an arm gets a 25 mm wrap instead of 20 mm.\n\nThis version will feel firmer than the all-foam one, mostly where you lean on the back and arms.\n\nThe tops of the back and arms are open between the tubes. The 50 mm foam bridges the gaps, which are 52 mm wide.\n\nOn a longer sofa, the layers are cut as one piece per seat and glued end to end.\n\nILD says how firm foam is. Higher is firmer. The foam choices are guesses based on Ligne Roset's published densities, and the ILD numbers are converted from its firmness figures with an estimate.\n\n## Cover\n\nThree layers are quilted together before the cover is sewn:\n\n- **Fabric:** soft upholstery velvet, 300 to 400 g/m², with no stiff coating on the back.\n- **Wadding:** polyester, 480 g/m² (14 oz/yd²), about 40 mm thick when loose. Two layers of 7 oz/yd² also work.\n- **Liner:** thin, tightly woven cloth that does not stretch, 100 to 150 g/m². Because it does not stretch, the puff goes outwards.\n\nThe pieces are cut 7% larger than the finished cover (Puff_Allowance), which should make each square puff up about 30 mm. This is an estimate. Sew the test square on the guide sheet first, and change Puff_Allowance if it comes out too flat or too full.\n\nThe bottom is a plain canvas cloth. It is sewn to the front, and a zip joins it to the rear and both ends so the cover can come off.\n\n## Buttons\n\nThe buttons are 3D printed, then covered with scraps of the cover fabric. Print them with the plain face down. The back has a pocket with a bar across it: loop the twine around the bar, leaving the pocket open when you cover the button. Print one first and pull hard on the twine to test it.\n\nCovered buttons show on the back, the seat and the insides of the arms. Twine pulls each one in and is tied to a 12 mm wooden rod.\n\n- **Seat:** the twine goes through the deck and ties to rods that sit under the steel seat joists, two for each seat. Reach them from below.\n- **Back and arms:** the rods sit in a groove in the back of the 50 mm foam, against the plywood. Put them in before gluing the foam on. On a longer sofa, the back rod is several dowels. Overlap them by 80 mm and bind them together.\n\n## Printing the sewing pattern\n\n1. Open Quilted Cover, then Cover Pattern, and select the Export atom.\n2. Press Download File. Take \".txt\" off the end of the file name, so that it ends in \".html\".\n3. Open the file in Chrome and print it at 100%, or save it as a PDF for a print shop. The sheets are 1219 x 914 mm, for a 36 in roll, and get longer for long sofas.\n4. Check that the line at the bottom of each sheet measures 100 mm.\n\nOn a long sofa, BOTTOM is too deep for a 36 in roll. Print that sheet on a 42 in roll, or mark it straight onto the canvas, since it is a plain rectangle.\n\nDownload the pattern again after changing the size.\n\n## Sources\n\n- [Kashima armchair, Ligne Roset](https://www.ligne-roset.com/us/p/armchairs/armchair-kashima-4757)\n- [Kashima 1-arm sofa, Ligne Roset](https://www.ligne-roset.com/us/p/sofas/1-arm-sofa-kashima-4920)\n- [Foams used in the Kashima, UK tearsheet](https://ligne-roset-westend.co.uk/wp-content/uploads/specs/kashima-sofa-tearsheet.pdf)\n- [Bultex foam data sheet, used to convert the firmness](https://www.mamoussesurmesure.com/media/pdf/Bultex%2032.pdf)\n",
       "global": true
     },
     {
@@ -11928,34 +11928,7 @@
             },
             {
               "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                0,
-                1
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                0,
-                1
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
-              "faceNormal": [
-                0,
-                0,
-                1
-              ]
-            },
-            {
-              "downwardFaceIndex": 0,
-              "faceCount": 6,
+              "faceCount": 7,
               "faceNormal": [
                 0,
                 -1,
@@ -11972,7 +11945,7 @@
               ]
             }
           ],
-          "orientationsForHashed": 8
+          "orientationsForHashed": 5
         },
         {
           "atomType": "CutLayout",
@@ -12006,8 +11979,81 @@
               "ioValue": 2
             }
           ],
-          "placements": [],
-          "placementsVersion": 2
+          "placements": [
+            [
+              {
+                "id": 2,
+                "rotate": 270,
+                "translate": {
+                  "x": 441.5,
+                  "y": 386.5
+                }
+              },
+              {
+                "id": 1,
+                "rotate": 270,
+                "translate": {
+                  "x": 1366,
+                  "y": 245.5
+                }
+              }
+            ],
+            [
+              {
+                "id": 4,
+                "rotate": 120,
+                "translate": {
+                  "x": 450.65765380859375,
+                  "y": 401.2442321777344
+                }
+              },
+              {
+                "id": 3,
+                "rotate": 30,
+                "translate": {
+                  "x": 992.15576171875,
+                  "y": 715.337646484375
+                }
+              },
+              {
+                "id": 0,
+                "rotate": 270,
+                "translate": {
+                  "x": 1900.6500244140625,
+                  "y": 386.5
+                }
+              }
+            ]
+          ],
+          "placementsVersion": 2,
+          "placedParts": "[[\"Deck\"],[\"Back panel\"],[\"Deck\"],[\"Back panel\"],[\"Arm inner panel\"]]",
+          "placedSizes": [
+            [
+              762,
+              955,
+              727710
+            ],
+            [
+              480,
+              955,
+              458400
+            ],
+            [
+              762,
+              872,
+              0
+            ],
+            [
+              480,
+              847,
+              406560
+            ],
+            [
+              480,
+              750,
+              360000
+            ]
+          ]
         },
         {
           "atomType": "Gcode",
@@ -12198,8 +12244,118 @@
               "ioValue": 2
             }
           ],
-          "placements": [],
-          "placementsVersion": 2
+          "placements": [
+            [
+              {
+                "id": 6,
+                "rotate": 180,
+                "translate": {
+                  "x": 72.5,
+                  "y": 434.5000305175781
+                }
+              },
+              {
+                "id": 1,
+                "rotate": 0,
+                "translate": {
+                  "x": 463.5,
+                  "y": 483
+                }
+              },
+              {
+                "id": 2,
+                "rotate": 0,
+                "translate": {
+                  "x": 854.5,
+                  "y": 483
+                }
+              },
+              {
+                "id": 0,
+                "rotate": 0,
+                "translate": {
+                  "x": 999.5,
+                  "y": 483
+                }
+              },
+              {
+                "id": 3,
+                "rotate": 270,
+                "translate": {
+                  "x": 1555,
+                  "y": 318.5
+                }
+              },
+              {
+                "id": 5,
+                "rotate": 180,
+                "translate": {
+                  "x": 1128.5,
+                  "y": 888.5
+                }
+              },
+              {
+                "id": 7,
+                "rotate": 90,
+                "translate": {
+                  "x": 434.5000305175781,
+                  "y": 1038.5
+                }
+              },
+              {
+                "id": 4,
+                "rotate": 270,
+                "translate": {
+                  "x": 1565.5,
+                  "y": 888.5
+                }
+              }
+            ]
+          ],
+          "placementsVersion": 2,
+          "placedParts": "[[\"Front panel\"],[\"Rear panel\"],[\"Front panel\"],[\"Rear panel\"],[\"Arm outer panel\"],[\"Arm front panel\"],[\"Base end panel\"],[\"Base end panel\"]]",
+          "placedSizes": [
+            [
+              134,
+              955,
+              127970
+            ],
+            [
+              626,
+              955,
+              597830
+            ],
+            [
+              134,
+              955,
+              127970
+            ],
+            [
+              626,
+              955,
+              597830
+            ],
+            [
+              492,
+              750,
+              369000
+            ],
+            [
+              102,
+              492,
+              50184
+            ],
+            [
+              134,
+              858,
+              114972
+            ],
+            [
+              134,
+              858,
+              114972
+            ]
+          ]
         },
         {
           "atomType": "Gcode",
@@ -12367,8 +12523,8 @@
     },
     {
       "atomType": "Molecule",
-      "x": 0.4513,
-      "y": 0.737,
+      "x": 0.45,
+      "y": 0.7474,
       "uniqueID": "id-24136",
       "name": "Steel Frame",
       "topLevel": false,
@@ -19077,8 +19233,278 @@
                 {
                   "name": "Shape3",
                   "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape4",
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.2,
+              "y": 0.9,
+              "uniqueID": "id-28799",
+              "name": "Upright Notches",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.3227,
+                  "uniqueID": "id-28801",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rectangle",
+                  "x": 0.05,
+                  "y": 0.5588,
+                  "uniqueID": "id-28803",
+                  "ioValues": [
+                    {
+                      "name": "x length",
+                      "ioValue": 25
+                    },
+                    {
+                      "name": "y length",
+                      "ioValue": 25
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.205,
+                  "y": 0.5588,
+                  "uniqueID": "id-28807",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 100
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.36,
+                  "y": 0.4588,
+                  "uniqueID": "id-28811",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 859.5,
+                      "currentEquation": "Width * Sections / 2 - 160.5 + 5000 * (1 - Right_Arm)"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 83.5
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 138,
+                      "currentEquation": "Seat_Height - 242"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.36,
+                  "y": 0.6588,
+                  "uniqueID": "id-28817",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -5859.5,
+                      "currentEquation": "160.5 - Width * Sections / 2 - 5000 * (1 - Left_Arm)"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 83.5
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 138,
+                      "currentEquation": "Seat_Height - 242"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.515,
+                  "y": 0.5588,
+                  "uniqueID": "id-28823",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": true
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.5296,
+                  "uniqueID": "id-28829",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 365.5,
+                      "currentEquation": "(Depth - 269) / 2"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.67,
+                  "y": 0.7296,
+                  "uniqueID": "id-28835",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 731,
+                      "currentEquation": "Depth - 269"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Assembly",
+                  "x": 0.825,
+                  "y": 0.3227,
+                  "uniqueID": "id-28841",
+                  "ioValues": [
+                    {
+                      "name": "makeDisjoint",
+                      "ioValue": true
+                    },
+                    {
+                      "name": "Shape 1",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape2",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape3",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Shape4",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-28803",
+                  "ap2ID": "id-28807"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-28807",
+                  "ap2ID": "id-28811"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-28807",
+                  "ap2ID": "id-28817"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-28811",
+                  "ap2ID": "id-28823"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-28817",
+                  "ap2ID": "id-28823"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-28823",
+                  "ap2ID": "id-28829"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-28823",
+                  "ap2ID": "id-28835"
+                },
+                {
+                  "ap2Name": "Shape 1",
+                  "ap1ID": "id-28823",
+                  "ap2ID": "id-28841"
+                },
+                {
+                  "ap2Name": "Shape2",
+                  "ap1ID": "id-28829",
+                  "ap2ID": "id-28841"
+                },
+                {
+                  "ap2Name": "Shape3",
+                  "ap1ID": "id-28835",
+                  "ap2ID": "id-28841"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-28841",
+                  "ap2ID": "id-28801"
+                }
+              ],
+              "fileTypeVersion": 1.1
             }
           ],
           "allConnectors": [
@@ -19096,6 +19522,11 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-28424",
               "ap2ID": "id-28362"
+            },
+            {
+              "ap2Name": "Shape3",
+              "ap1ID": "id-28799",
+              "ap2ID": "id-28424"
             }
           ],
           "fileTypeVersion": 1.1

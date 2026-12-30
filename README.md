@@ -53,9 +53,9 @@ The whole frame, arms included, is welded into one piece, so check that it fits 
 
 Use plain steel, not galvanized, because welding galvanized steel gives off toxic fumes. Tack everything and check it is square before you finish the welds.
 
-1. **Ribs.** Each rib is flat, so make one jig and weld them all in it: a floor runner, a seat joist, a short leg, two back posts and a spacer. There are three ribs per seat, plus one. The other short leg in each rib stands on the front floor rail, so add it in step 2. The rear back post stands on the rear floor rail, so weld it on in step 2 as well. Hold the seat joist in place with the jig, since its ends meet the long rails.
-2. **Long rails.** Join the ribs with the six long rails: two at the front of the base, one behind the seat joists, one on the floor at the rear, and two along the top of the back.
-3. **Arms.** Add one more seat joist under the inside of the arm. Stand three uprights on the inner line and three on the outer line, then add the two top rails and the two spacers. The top rails meet the front top rail of the back.
+1. **Ribs.** Each rib is flat, so make one jig and weld them all in it. A rib is a floor runner, a seat joist, a short leg between them, and the front one of the two back posts. There are three ribs per seat, plus one.
+2. **Long rails.** Join the ribs with the six long rails: two at the front of the base, one behind the seat joists, one on the floor at the rear, and two along the top of the back. At each rib, add a short leg between the two front rails, a rear back post between the two rear rails, and a spacer between the two top rails.
+3. **Arms.** Add one more seat joist under the inside of the arm. Stand three uprights on the inner line and three on the outer line, then add the two top rails and the two spacers. The arm's top rails meet the front top rail of the back.
 4. Grind the welds flat wherever plywood or foam sits against them. Cap or smooth any open tube ends, then prime and paint.
 
 ### Plywood
