@@ -2282,7 +2282,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
+      "x": 0.0223,
       "y": 0.1065,
       "uniqueID": "id-13510",
       "name": "Width",
@@ -2291,7 +2291,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
+      "x": 0.0223,
       "y": 0.1705,
       "uniqueID": "id-13513",
       "name": "Depth",
@@ -2300,7 +2300,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
+      "x": 0.0223,
       "y": 0.2344,
       "uniqueID": "id-13516",
       "name": "Height",
@@ -2309,7 +2309,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
+      "x": 0.0223,
       "y": 0.2983,
       "uniqueID": "id-13519",
       "name": "Seat_Height",
@@ -2318,7 +2318,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
+      "x": 0.0223,
       "y": 0.3622,
       "uniqueID": "id-13522",
       "name": "Columns",
@@ -11634,7 +11634,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
+      "x": 0.0223,
       "y": 0.4261,
       "uniqueID": "id-14127",
       "name": "Puff_Allowance",
@@ -11643,7 +11643,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
+      "x": 0.0223,
       "y": 0.4901,
       "uniqueID": "id-14130",
       "name": "Seam_Allowance",
@@ -11667,7 +11667,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
+      "x": 0.0223,
       "y": 0.554,
       "uniqueID": "id-15995",
       "name": "Sections",
@@ -11676,7 +11676,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
+      "x": 0.0223,
       "y": 0.6179,
       "uniqueID": "id-15998",
       "name": "Left_Arm",
@@ -11685,7 +11685,7 @@
     },
     {
       "atomType": "Input",
-      "x": 0.0176,
+      "x": 0.0223,
       "y": 0.6818,
       "uniqueID": "id-16001",
       "name": "Right_Arm",
