@@ -19,7 +19,7 @@
     },
     {
       "name": "Seat_Height",
-      "ioValue": 380
+      "ioValue": 400
     },
     {
       "name": "Columns",
@@ -35,7 +35,7 @@
     },
     {
       "name": "Sections",
-      "ioValue": 2
+      "ioValue": 3
     },
     {
       "name": "Left_Arm",
@@ -69,7 +69,7 @@
       "ioValues": [
         {
           "name": "Width",
-          "ioValue": 2040
+          "ioValue": 3060
         },
         {
           "name": "Depth",
@@ -81,11 +81,11 @@
         },
         {
           "name": "Seat_Height",
-          "ioValue": 380
+          "ioValue": 400
         },
         {
           "name": "Columns",
-          "ioValue": 10
+          "ioValue": 15
         },
         {
           "name": "Puff_Allowance",
@@ -119,7 +119,7 @@
           "ioValues": [
             {
               "name": "Width",
-              "ioValue": 2040
+              "ioValue": 3060
             },
             {
               "name": "Depth",
@@ -131,11 +131,11 @@
             },
             {
               "name": "Seat_Height",
-              "ioValue": 380
+              "ioValue": 400
             },
             {
               "name": "Columns",
-              "ioValue": 10
+              "ioValue": 15
             }
           ],
           "topLevel": false,
@@ -160,7 +160,7 @@
               "ioValues": [
                 {
                   "name": "width",
-                  "ioValue": 1960,
+                  "ioValue": 2980,
                   "currentEquation": "Width - 80"
                 },
                 {
@@ -175,12 +175,12 @@
                 },
                 {
                   "name": "armHeight",
-                  "ioValue": 430,
+                  "ioValue": 450,
                   "currentEquation": "Seat_Height + 50"
                 },
                 {
                   "name": "columns",
-                  "ioValue": 10,
+                  "ioValue": 15,
                   "currentEquation": "Columns"
                 },
                 {
@@ -193,7 +193,7 @@
                 },
                 {
                   "name": "sections",
-                  "ioValue": 2,
+                  "ioValue": 3,
                   "currentEquation": "Sections"
                 },
                 {
@@ -380,7 +380,7 @@
           "ioValues": [
             {
               "name": "Width",
-              "ioValue": 2040
+              "ioValue": 3060
             },
             {
               "name": "Depth",
@@ -396,7 +396,7 @@
             },
             {
               "name": "Seat_Height",
-              "ioValue": 380
+              "ioValue": 400
             },
             {
               "name": "Flat_Pieces",
@@ -474,7 +474,7 @@
                 },
                 {
                   "name": "width",
-                  "ioValue": 2040,
+                  "ioValue": 3060,
                   "currentEquation": "Width"
                 },
                 {
@@ -504,7 +504,7 @@
                 },
                 {
                   "name": "width",
-                  "ioValue": 2040,
+                  "ioValue": 3060,
                   "currentEquation": "Width"
                 },
                 {
@@ -519,7 +519,7 @@
                 },
                 {
                   "name": "seatHeight",
-                  "ioValue": 380,
+                  "ioValue": 400,
                   "currentEquation": "Seat_Height"
                 },
                 {
@@ -648,7 +648,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 1950,
+                      "ioValue": 2970,
                       "currentEquation": "Width - 90"
                     },
                     {
@@ -722,7 +722,7 @@
                   "ioValues": [
                     {
                       "name": "L",
-                      "ioValue": 1990,
+                      "ioValue": 3010,
                       "currentEquation": "ceil((Width - 80 + 2 * Seam_Allowance) / 10) * 10"
                     },
                     {
@@ -732,7 +732,7 @@
                     },
                     {
                       "name": "Li",
-                      "ioValue": 78.3,
+                      "ioValue": 118.5,
                       "currentEquation": "round(ceil((Width - 80 + 2 * Seam_Allowance) / 10) / 2.54, 1)"
                     },
                     {
@@ -761,7 +761,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Bottom cloth: strong plain cotton canvas, about 300 g/m² (9 oz/yd²), cut to 1990 × 950 mm (78.3 × 37.4 in)",
+                      "ioValue": "Bottom cloth: strong plain cotton canvas, about 300 g/m² (9 oz/yd²), cut to 3010 × 950 mm (118.5 × 37.4 in)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -786,7 +786,7 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Bottom cloth: strong plain cotton canvas, about 300 g/m² (9 oz/yd²), cut to 1990 × 950 mm (78.3 × 37.4 in)",
+                    "BOMitemName": "Bottom cloth: strong plain cotton canvas, about 300 g/m² (9 oz/yd²), cut to 3010 × 950 mm (118.5 × 37.4 in)",
                     "numberNeeded": 1,
                     "costUSD": 0,
                     "source": ""
@@ -855,7 +855,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 1950,
+                      "ioValue": 2970,
                       "currentEquation": "Width - 90"
                     },
                     {
@@ -873,7 +873,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 1890,
+                      "ioValue": 2910,
                       "currentEquation": "Width - 150"
                     },
                     {
@@ -987,12 +987,12 @@
                   "ioValues": [
                     {
                       "name": "M",
-                      "ioValue": 3.8,
+                      "ioValue": 4.9,
                       "currentEquation": "ceil((2 * (Depth - 80) + Width - 80) / 100) / 10"
                     },
                     {
                       "name": "Y",
-                      "ioValue": 4.2,
+                      "ioValue": 5.3,
                       "currentEquation": "ceil((2 * (Depth - 80) + Width - 80) / 91.44) / 10"
                     }
                   ],
@@ -1016,7 +1016,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Zip: heavy chain zip (size 8 or 10) sold by length, with two sliders, 3.8 m (4.2 yd)",
+                      "ioValue": "Zip: heavy chain zip (size 8 or 10) sold by length, with two sliders, 4.9 m (5.3 yd)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -1041,7 +1041,7 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Zip: heavy chain zip (size 8 or 10) sold by length, with two sliders, 3.8 m (4.2 yd)",
+                    "BOMitemName": "Zip: heavy chain zip (size 8 or 10) sold by length, with two sliders, 4.9 m (5.3 yd)",
                     "numberNeeded": 1,
                     "costUSD": 0,
                     "source": ""
@@ -1510,7 +1510,7 @@
                     },
                     {
                       "name": "armHeight",
-                      "ioValue": 430,
+                      "ioValue": 450,
                       "currentEquation": "Seat_Height + 50"
                     },
                     {
@@ -1572,7 +1572,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 20,
+                      "ioValue": 530,
                       "currentEquation": "Width / 2 - 40 - (Depth - 40) * Right_Arm"
                     },
                     {
@@ -1644,7 +1644,7 @@
                     },
                     {
                       "name": "armHeight",
-                      "ioValue": 430,
+                      "ioValue": 450,
                       "currentEquation": "Seat_Height + 50"
                     },
                     {
@@ -1706,7 +1706,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 20,
+                      "ioValue": 530,
                       "currentEquation": "Width / 2 - 40 - (Depth - 40) * Left_Arm"
                     },
                     {
@@ -1954,7 +1954,7 @@
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 12
+                  "ioValue": 16
                 },
                 {
                   "name": "Cost (USD)",
@@ -1971,7 +1971,7 @@
               ],
               "BOMitem": {
                 "BOMitemName": "Cover fabric: soft upholstery velvet with no stiff backing, 300 to 400 g/m², 137 cm (54 in) wide, per yard",
-                "numberNeeded": 12,
+                "numberNeeded": 16,
                 "costUSD": 0,
                 "source": ""
               }
@@ -2003,7 +2003,7 @@
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 12
+                  "ioValue": 16
                 },
                 {
                   "name": "Cost (USD)",
@@ -2020,7 +2020,7 @@
               ],
               "BOMitem": {
                 "BOMitemName": "Wadding: polyester batting, 480 g/m² (14 oz/yd²), about 40 mm (1.5 in) thick, 137 cm (54 in) wide, per yard",
-                "numberNeeded": 12,
+                "numberNeeded": 16,
                 "costUSD": 0,
                 "source": ""
               }
@@ -2052,7 +2052,7 @@
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 12
+                  "ioValue": 16
                 },
                 {
                   "name": "Cost (USD)",
@@ -2069,7 +2069,7 @@
               ],
               "BOMitem": {
                 "BOMitemName": "Liner: thin tightly woven poly-cotton that does not stretch, 100 to 150 g/m², 137 cm (54 in) wide, per yard",
-                "numberNeeded": 12,
+                "numberNeeded": 16,
                 "costUSD": 0,
                 "source": ""
               }
@@ -2334,7 +2334,7 @@
       "ioValues": [
         {
           "name": "Width",
-          "ioValue": 2040
+          "ioValue": 3060
         },
         {
           "name": "Depth",
@@ -2346,15 +2346,15 @@
         },
         {
           "name": "Seat_Height",
-          "ioValue": 380
+          "ioValue": 400
         },
         {
           "name": "Columns",
-          "ioValue": 10
+          "ioValue": 15
         },
         {
           "name": "Column_Width",
-          "ioValue": 177
+          "ioValue": 187.3846153846154
         }
       ],
       "topLevel": false,
@@ -2425,7 +2425,7 @@
           "ioValues": [
             {
               "name": "Width",
-              "ioValue": 2040
+              "ioValue": 3060
             },
             {
               "name": "Depth",
@@ -2433,7 +2433,7 @@
             },
             {
               "name": "Seat_Height",
-              "ioValue": 380
+              "ioValue": 400
             }
           ],
           "topLevel": false,
@@ -2485,7 +2485,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 1670,
+                  "ioValue": 2690,
                   "currentEquation": "Width - 80 - 145 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -2533,7 +2533,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 150,
+                  "ioValue": 170,
                   "currentEquation": "Seat_Height - 230"
                 }
               ]
@@ -2560,7 +2560,7 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 835,
+                  "ioValue": 897,
                   "currentEquation": "round((Width - 80 - 145 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
@@ -2574,7 +2574,7 @@
                 },
                 {
                   "name": "Li",
-                  "ioValue": 32.9,
+                  "ioValue": 35.3,
                   "currentEquation": "round((Width - 80 - 145 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
@@ -2607,7 +2607,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Base top foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 835 × 770 × 50 mm (32.9 × 30.3 × 2 in)",
+                  "ioValue": "Base top foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 897 × 770 × 50 mm (35.3 × 30.3 × 2 in)",
                   "currentEquation": "New Item"
                 },
                 {
@@ -2616,7 +2616,7 @@
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 2
+                  "ioValue": 3
                 },
                 {
                   "name": "Cost (USD)",
@@ -2633,8 +2633,8 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Base top foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 835 × 770 × 50 mm (32.9 × 30.3 × 2 in)",
-                "numberNeeded": 2,
+                "BOMitemName": "Base top foam: firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, cut to 897 × 770 × 50 mm (35.3 × 30.3 × 2 in)",
+                "numberNeeded": 3,
                 "costUSD": 0,
                 "source": "https://foamorder.com/foam/upholstery-sheets"
               }
@@ -2702,7 +2702,7 @@
           "ioValues": [
             {
               "name": "Width",
-              "ioValue": 2040
+              "ioValue": 3060
             },
             {
               "name": "Depth",
@@ -2714,7 +2714,7 @@
             },
             {
               "name": "Seat_Height",
-              "ioValue": 380
+              "ioValue": 400
             }
           ],
           "topLevel": false,
@@ -2775,7 +2775,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 1670,
+                  "ioValue": 2690,
                   "currentEquation": "Width - 80 - 145 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -2796,7 +2796,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 430,
+                  "ioValue": 410,
                   "currentEquation": "Height - Seat_Height + 70"
                 }
               ]
@@ -2823,7 +2823,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 200,
+                  "ioValue": 220,
                   "currentEquation": "Seat_Height - 180"
                 }
               ]
@@ -2850,22 +2850,22 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 835,
+                  "ioValue": 897,
                   "currentEquation": "round((Width - 80 - 145 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
                   "name": "W",
-                  "ioValue": 430,
+                  "ioValue": 410,
                   "currentEquation": "Height - Seat_Height + 70"
                 },
                 {
                   "name": "Li",
-                  "ioValue": 32.9,
+                  "ioValue": 35.3,
                   "currentEquation": "round((Width - 80 - 145 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
                   "name": "Wi",
-                  "ioValue": 16.9,
+                  "ioValue": 16.1,
                   "currentEquation": "round((Height - Seat_Height + 70) / 25.4, 1)"
                 }
               ],
@@ -2889,7 +2889,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Back front foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 835 × 430 × 50 mm (32.9 × 16.9 × 2 in)",
+                  "ioValue": "Back front foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 897 × 410 × 50 mm (35.3 × 16.1 × 2 in)",
                   "currentEquation": "New Item"
                 },
                 {
@@ -2898,7 +2898,7 @@
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 2
+                  "ioValue": 3
                 },
                 {
                   "name": "Cost (USD)",
@@ -2915,8 +2915,8 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Back front foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 835 × 430 × 50 mm (32.9 × 16.9 × 2 in)",
-                "numberNeeded": 2,
+                "BOMitemName": "Back front foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 897 × 410 × 50 mm (35.3 × 16.1 × 2 in)",
+                "numberNeeded": 3,
                 "costUSD": 0,
                 "source": "https://foamorder.com/foam/upholstery-sheets"
               }
@@ -2984,7 +2984,7 @@
           "ioValues": [
             {
               "name": "Width",
-              "ioValue": 2040
+              "ioValue": 3060
             },
             {
               "name": "Depth",
@@ -2992,7 +2992,7 @@
             },
             {
               "name": "Seat_Height",
-              "ioValue": 380
+              "ioValue": 400
             }
           ],
           "topLevel": false,
@@ -3044,7 +3044,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 1570,
+                  "ioValue": 2590,
                   "currentEquation": "Width - 80 - 195 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -3092,7 +3092,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 200,
+                  "ioValue": 220,
                   "currentEquation": "Seat_Height - 180"
                 }
               ]
@@ -3119,7 +3119,7 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 785,
+                  "ioValue": 863,
                   "currentEquation": "round((Width - 80 - 195 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
@@ -3129,7 +3129,7 @@
                 },
                 {
                   "name": "Li",
-                  "ioValue": 30.9,
+                  "ioValue": 34,
                   "currentEquation": "round((Width - 80 - 195 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
@@ -3180,7 +3180,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 785 × 720 × 70 mm (30.9 × 28.3 × 2.8 in)",
+                  "ioValue": "Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 863 × 720 × 70 mm (34 × 28.3 × 2.8 in)",
                   "currentEquation": "New Item"
                 },
                 {
@@ -3189,11 +3189,11 @@
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 2
+                  "ioValue": 3
                 },
                 {
                   "name": "Cost (USD)",
-                  "ioValue": 75.28
+                  "ioValue": 82.79
                 },
                 {
                   "name": "Source Link",
@@ -3206,9 +3206,9 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 785 × 720 × 70 mm (30.9 × 28.3 × 2.8 in)",
-                "numberNeeded": 2,
-                "costUSD": 75.28,
+                "BOMitemName": "Seat cushion foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, cut to 863 × 720 × 70 mm (34 × 28.3 × 2.8 in)",
+                "numberNeeded": 3,
+                "costUSD": 82.79,
                 "source": "https://perfectfit.com/products/high-resiliency-foam-sheets"
               }
             },
@@ -3280,7 +3280,7 @@
           "ioValues": [
             {
               "name": "Width",
-              "ioValue": 2040
+              "ioValue": 3060
             },
             {
               "name": "Depth",
@@ -3292,7 +3292,7 @@
             },
             {
               "name": "Seat_Height",
-              "ioValue": 380
+              "ioValue": 400
             }
           ],
           "topLevel": false,
@@ -3353,7 +3353,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 1510,
+                  "ioValue": 2530,
                   "currentEquation": "Width - 80 - 225 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -3374,7 +3374,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 380,
+                  "ioValue": 360,
                   "currentEquation": "Height - Seat_Height + 20"
                 }
               ]
@@ -3401,7 +3401,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 270,
+                  "ioValue": 290,
                   "currentEquation": "Seat_Height - 110"
                 }
               ]
@@ -3428,22 +3428,22 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 755,
+                  "ioValue": 843,
                   "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
                   "name": "W",
-                  "ioValue": 380,
+                  "ioValue": 360,
                   "currentEquation": "Height - Seat_Height + 20"
                 },
                 {
                   "name": "Li",
-                  "ioValue": 29.7,
+                  "ioValue": 33.2,
                   "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
                   "name": "Wi",
-                  "ioValue": 15,
+                  "ioValue": 14.2,
                   "currentEquation": "round((Height - Seat_Height + 20) / 25.4, 1)"
                 }
               ],
@@ -3467,7 +3467,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 755 × 380 × 30 mm (29.7 × 15 × 1.2 in)",
+                  "ioValue": "Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 843 × 360 × 30 mm (33.2 × 14.2 × 1.2 in)",
                   "currentEquation": "New Item"
                 },
                 {
@@ -3476,7 +3476,7 @@
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 2
+                  "ioValue": 3
                 },
                 {
                   "name": "Cost (USD)",
@@ -3493,8 +3493,8 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 755 × 380 × 30 mm (29.7 × 15 × 1.2 in)",
-                "numberNeeded": 2,
+                "BOMitemName": "Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 843 × 360 × 30 mm (33.2 × 14.2 × 1.2 in)",
+                "numberNeeded": 3,
                 "costUSD": 0,
                 "source": "https://www.foambymail.com/product/super-soft-foam.html"
               }
@@ -3614,7 +3614,7 @@
           "ioValues": [
             {
               "name": "Width",
-              "ioValue": 2040
+              "ioValue": 3060
             },
             {
               "name": "Depth",
@@ -3622,7 +3622,7 @@
             },
             {
               "name": "Seat_Height",
-              "ioValue": 380
+              "ioValue": 400
             }
           ],
           "topLevel": false,
@@ -3674,7 +3674,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 1510,
+                  "ioValue": 2530,
                   "currentEquation": "Width - 80 - 225 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -3709,7 +3709,7 @@
               "ioValues": [
                 {
                   "name": "Rim_Width",
-                  "ioValue": 1510,
+                  "ioValue": 2530,
                   "currentEquation": "Width - 80 - 225 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -3758,7 +3758,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 1530,
+                      "ioValue": 2550,
                       "currentEquation": "Rim_Width + 20 - Column_Width * (2 - Left_Arm - Right_Arm)"
                     },
                     {
@@ -3802,7 +3802,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 1530,
+                      "ioValue": 2550,
                       "currentEquation": "Rim_Width - 60 + 40 * (Left_Arm + Right_Arm)"
                     },
                     {
@@ -3946,7 +3946,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 270,
+                  "ioValue": 290,
                   "currentEquation": "Seat_Height - 110"
                 }
               ]
@@ -3973,7 +3973,7 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 755,
+                  "ioValue": 843,
                   "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
@@ -3983,7 +3983,7 @@
                 },
                 {
                   "name": "Li",
-                  "ioValue": 29.7,
+                  "ioValue": 33.2,
                   "currentEquation": "round((Width - 80 - 225 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 },
                 {
@@ -4034,7 +4034,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 755 × 675 × 75 mm (29.7 × 26.6 × 3 in)",
+                  "ioValue": "Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 843 × 675 × 75 mm (33.2 × 26.6 × 3 in)",
                   "currentEquation": "New Item"
                 },
                 {
@@ -4043,11 +4043,11 @@
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 2
+                  "ioValue": 3
                 },
                 {
                   "name": "Cost (USD)",
-                  "ioValue": 72.73
+                  "ioValue": 81.24
                 },
                 {
                   "name": "Source Link",
@@ -4060,9 +4060,9 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 755 × 675 × 75 mm (29.7 × 26.6 × 3 in)",
-                "numberNeeded": 2,
-                "costUSD": 72.73,
+                "BOMitemName": "Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 843 × 675 × 75 mm (33.2 × 26.6 × 3 in)",
+                "numberNeeded": 3,
+                "costUSD": 81.24,
                 "source": "https://perfectfit.com/products/high-resiliency-foam-sheets"
               }
             },
@@ -4192,7 +4192,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 334,
+                      "ioValue": 354.7692307692308,
                       "currentEquation": "2 * Column_Width - 20"
                     },
                     {
@@ -4321,7 +4321,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 0,
+                  "ioValue": -468.46153846153857,
                   "currentEquation": "Left_Arm * (272 - Column_Width) - (Width - 80) / 2 + Columns / Sections * Column_Width"
                 },
                 {
@@ -4331,7 +4331,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 270,
+                  "ioValue": 290,
                   "currentEquation": "Seat_Height - 110"
                 }
               ]
@@ -4345,7 +4345,7 @@
               "ioValues": [
                 {
                   "name": "Number",
-                  "ioValue": 1,
+                  "ioValue": 2,
                   "currentEquation": "max(Sections - 1, 1)"
                 },
                 {
@@ -4354,7 +4354,7 @@
                 },
                 {
                   "name": "distX",
-                  "ioValue": 885,
+                  "ioValue": 936.9230769230769,
                   "currentEquation": "Columns / Sections * Column_Width"
                 },
                 {
@@ -4515,11 +4515,11 @@
                     },
                     {
                       "name": "count",
-                      "ioValue": 1
+                      "ioValue": 2
                     },
                     {
                       "name": "distX",
-                      "ioValue": 885
+                      "ioValue": 936.9230769230769
                     },
                     {
                       "name": "distY",
@@ -4705,7 +4705,7 @@
                 },
                 {
                   "name": "W",
-                  "ioValue": 334,
+                  "ioValue": 355,
                   "currentEquation": "round(2 * Column_Width - 20)"
                 },
                 {
@@ -4715,7 +4715,7 @@
                 },
                 {
                   "name": "Wi",
-                  "ioValue": 13.1,
+                  "ioValue": 14,
                   "currentEquation": "round((2 * Column_Width - 20) / 25.4, 1)"
                 }
               ],
@@ -4761,7 +4761,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 334 × 60 mm (26.6 × 13.1 × 2.4 in)",
+                  "ioValue": "Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 355 × 60 mm (26.6 × 14 × 2.4 in)",
                   "currentEquation": "New Item"
                 },
                 {
@@ -4770,11 +4770,11 @@
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 1
+                  "ioValue": 2
                 },
                 {
                   "name": "Cost (USD)",
-                  "ioValue": 25.74
+                  "ioValue": 27.34
                 },
                 {
                   "name": "Source Link",
@@ -4787,9 +4787,9 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 334 × 60 mm (26.6 × 13.1 × 2.4 in)",
-                "numberNeeded": 1,
-                "costUSD": 25.74,
+                "BOMitemName": "Separator foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 675 × 355 × 60 mm (26.6 × 14 × 2.4 in)",
+                "numberNeeded": 2,
+                "costUSD": 27.34,
                 "source": "https://perfectfit.com/products/high-resiliency-foam-sheets"
               }
             },
@@ -4805,7 +4805,7 @@
                 },
                 {
                   "name": "show",
-                  "ioValue": 1,
+                  "ioValue": 2,
                   "currentEquation": "Sections - 1"
                 }
               ],
@@ -4932,7 +4932,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 430,
+                      "ioValue": 410,
                       "currentEquation": "Height - Seat_Height + 70"
                     }
                   ]
@@ -4949,7 +4949,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 810,
+                      "ioValue": 1320,
                       "currentEquation": "Width / 2 - 210"
                     },
                     {
@@ -4959,7 +4959,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 200,
+                      "ioValue": 220,
                       "currentEquation": "Seat_Height - 180"
                     }
                   ]
@@ -4992,7 +4992,7 @@
                     },
                     {
                       "name": "W",
-                      "ioValue": 430,
+                      "ioValue": 410,
                       "currentEquation": "Height - Seat_Height + 70"
                     },
                     {
@@ -5002,7 +5002,7 @@
                     },
                     {
                       "name": "Wi",
-                      "ioValue": 16.9,
+                      "ioValue": 16.1,
                       "currentEquation": "round((Height - Seat_Height + 70) / 25.4, 1)"
                     }
                   ],
@@ -5026,7 +5026,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Arm inner foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 720 × 430 × 50 mm (28.3 × 16.9 × 2 in)",
+                      "ioValue": "Arm inner foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 720 × 410 × 50 mm (28.3 × 16.1 × 2 in)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -5052,7 +5052,7 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Arm inner foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 720 × 430 × 50 mm (28.3 × 16.9 × 2 in)",
+                    "BOMitemName": "Arm inner foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 720 × 410 × 50 mm (28.3 × 16.1 × 2 in)",
                     "numberNeeded": 1,
                     "costUSD": 0,
                     "source": "https://foamorder.com/foam/upholstery-sheets"
@@ -5142,7 +5142,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 380,
+                      "ioValue": 360,
                       "currentEquation": "Height - Seat_Height + 20"
                     }
                   ]
@@ -5159,7 +5159,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 770,
+                      "ioValue": 1280,
                       "currentEquation": "Width / 2 - 250"
                     },
                     {
@@ -5169,7 +5169,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 270,
+                      "ioValue": 290,
                       "currentEquation": "Seat_Height - 110"
                     }
                   ]
@@ -5202,7 +5202,7 @@
                     },
                     {
                       "name": "W",
-                      "ioValue": 380,
+                      "ioValue": 360,
                       "currentEquation": "Height - Seat_Height + 20"
                     },
                     {
@@ -5212,7 +5212,7 @@
                     },
                     {
                       "name": "Wi",
-                      "ioValue": 15,
+                      "ioValue": 14.2,
                       "currentEquation": "round((Height - Seat_Height + 20) / 25.4, 1)"
                     }
                   ],
@@ -5236,7 +5236,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Arm cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 720 × 380 × 30 mm (28.3 × 15 × 1.2 in)",
+                      "ioValue": "Arm cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 720 × 360 × 30 mm (28.3 × 14.2 × 1.2 in)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -5262,7 +5262,7 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Arm cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 720 × 380 × 30 mm (28.3 × 15 × 1.2 in)",
+                    "BOMitemName": "Arm cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 720 × 360 × 30 mm (28.3 × 14.2 × 1.2 in)",
                     "numberNeeded": 1,
                     "costUSD": 0,
                     "source": "https://www.foambymail.com/product/super-soft-foam.html"
@@ -5474,7 +5474,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 880,
+                      "ioValue": 1390,
                       "currentEquation": "Width / 2 - 140"
                     },
                     {
@@ -5654,7 +5654,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 480,
+                      "ioValue": 460,
                       "currentEquation": "Height - Seat_Height + 120"
                     }
                   ]
@@ -5671,7 +5671,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 905,
+                      "ioValue": 1415,
                       "currentEquation": "Width / 2 - 115"
                     },
                     {
@@ -5680,7 +5680,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 150,
+                      "ioValue": 170,
                       "currentEquation": "Seat_Height - 230"
                     }
                   ]
@@ -5707,12 +5707,12 @@
                   "ioValues": [
                     {
                       "name": "L",
-                      "ioValue": 480,
+                      "ioValue": 460,
                       "currentEquation": "Height - Seat_Height + 120"
                     },
                     {
                       "name": "Li",
-                      "ioValue": 18.9,
+                      "ioValue": 18.1,
                       "currentEquation": "round((Height - Seat_Height + 120) / 25.4, 1)"
                     }
                   ],
@@ -5735,7 +5735,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Arm front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 480 × 140 × 20 mm (18.9 × 5.5 × 3/4 in)",
+                      "ioValue": "Arm front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 460 × 140 × 20 mm (18.1 × 5.5 × 3/4 in)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -5761,7 +5761,7 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Arm front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 480 × 140 × 20 mm (18.9 × 5.5 × 3/4 in)",
+                    "BOMitemName": "Arm front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 460 × 140 × 20 mm (18.1 × 5.5 × 3/4 in)",
                     "numberNeeded": 1,
                     "costUSD": 0,
                     "source": "https://foamorder.com/foam/upholstery-sheets"
@@ -5814,7 +5814,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -1810,
+                  "ioValue": -2830,
                   "currentEquation": "230 - Width"
                 },
                 {
@@ -5973,7 +5973,7 @@
               "ioValues": [
                 {
                   "name": "x length",
-                  "ioValue": 1950,
+                  "ioValue": 2970,
                   "currentEquation": "Width - 80 - 5 * (Left_Arm + Right_Arm)"
                 },
                 {
@@ -6047,12 +6047,12 @@
               "ioValues": [
                 {
                   "name": "L",
-                  "ioValue": 975,
+                  "ioValue": 990,
                   "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections)"
                 },
                 {
                   "name": "Li",
-                  "ioValue": 38.4,
+                  "ioValue": 39,
                   "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                 }
               ],
@@ -6089,7 +6089,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "Back top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 975 × 190 × 50 mm (38.4 × 7.5 × 2 in)",
+                  "ioValue": "Back top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 990 × 190 × 50 mm (39 × 7.5 × 2 in)",
                   "currentEquation": "New Item"
                 },
                 {
@@ -6098,7 +6098,7 @@
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 2
+                  "ioValue": 3
                 },
                 {
                   "name": "Cost (USD)",
@@ -6115,8 +6115,8 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "Back top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 975 × 190 × 50 mm (38.4 × 7.5 × 2 in)",
-                "numberNeeded": 2,
+                "BOMitemName": "Back top foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 990 × 190 × 50 mm (39 × 7.5 × 2 in)",
+                "numberNeeded": 3,
                 "costUSD": 0,
                 "source": "https://foamorder.com/foam/upholstery-sheets"
               }
@@ -6209,7 +6209,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 1950,
+                      "ioValue": 2970,
                       "currentEquation": "Width - 80 - 5 * (Left_Arm + Right_Arm)"
                     },
                     {
@@ -6230,7 +6230,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 146,
+                      "ioValue": 166,
                       "currentEquation": "Seat_Height - 234"
                     }
                   ]
@@ -6269,22 +6269,22 @@
                   "ioValues": [
                     {
                       "name": "L",
-                      "ioValue": 975,
+                      "ioValue": 990,
                       "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections)"
                     },
                     {
                       "name": "W",
-                      "ioValue": 146,
+                      "ioValue": 166,
                       "currentEquation": "Seat_Height - 234"
                     },
                     {
                       "name": "Li",
-                      "ioValue": 38.4,
+                      "ioValue": 39,
                       "currentEquation": "round((Width - 80 - 5 * (Left_Arm + Right_Arm)) / Sections / 25.4, 1)"
                     },
                     {
                       "name": "Wi",
-                      "ioValue": 5.7,
+                      "ioValue": 6.5,
                       "currentEquation": "round((Seat_Height - 234) / 25.4, 1)"
                     }
                   ],
@@ -6321,7 +6321,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 975 × 146 × 20 mm (38.4 × 5.7 × 3/4 in)",
+                      "ioValue": "Front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 990 × 166 × 20 mm (39 × 6.5 × 3/4 in)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -6330,7 +6330,7 @@
                     },
                     {
                       "name": "Number Needed",
-                      "ioValue": 2
+                      "ioValue": 3
                     },
                     {
                       "name": "Cost (USD)",
@@ -6347,8 +6347,8 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 975 × 146 × 20 mm (38.4 × 5.7 × 3/4 in)",
-                    "numberNeeded": 2,
+                    "BOMitemName": "Front wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 990 × 166 × 20 mm (39 × 6.5 × 3/4 in)",
+                    "numberNeeded": 3,
                     "costUSD": 0,
                     "source": "https://foamorder.com/foam/upholstery-sheets"
                   }
@@ -6416,7 +6416,7 @@
                   "ioValues": [
                     {
                       "name": "x length",
-                      "ioValue": 1910,
+                      "ioValue": 2930,
                       "currentEquation": "Width - 130"
                     },
                     {
@@ -6476,7 +6476,7 @@
                   "ioValues": [
                     {
                       "name": "L",
-                      "ioValue": 955,
+                      "ioValue": 977,
                       "currentEquation": "round((Width - 130) / Sections)"
                     },
                     {
@@ -6486,7 +6486,7 @@
                     },
                     {
                       "name": "Li",
-                      "ioValue": 37.6,
+                      "ioValue": 38.5,
                       "currentEquation": "round((Width - 130) / Sections / 25.4, 1)"
                     },
                     {
@@ -6528,7 +6528,7 @@
                     },
                     {
                       "name": "Item Name",
-                      "ioValue": "Rear wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 955 × 626 × 20 mm (37.6 × 24.6 × 3/4 in)",
+                      "ioValue": "Rear wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 977 × 626 × 20 mm (38.5 × 24.6 × 3/4 in)",
                       "currentEquation": "New Item"
                     },
                     {
@@ -6537,7 +6537,7 @@
                     },
                     {
                       "name": "Number Needed",
-                      "ioValue": 2
+                      "ioValue": 3
                     },
                     {
                       "name": "Cost (USD)",
@@ -6554,8 +6554,8 @@
                     }
                   ],
                   "BOMitem": {
-                    "BOMitemName": "Rear wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 955 × 626 × 20 mm (37.6 × 24.6 × 3/4 in)",
-                    "numberNeeded": 2,
+                    "BOMitemName": "Rear wrap foam: medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, cut to 977 × 626 × 20 mm (38.5 × 24.6 × 3/4 in)",
+                    "numberNeeded": 3,
                     "costUSD": 0,
                     "source": "https://foamorder.com/foam/upholstery-sheets"
                   }
@@ -6645,7 +6645,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 146,
+                      "ioValue": 166,
                       "currentEquation": "Seat_Height - 234"
                     }
                   ]
@@ -6662,7 +6662,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 965,
+                      "ioValue": 1475,
                       "currentEquation": "Width / 2 - 52.5 - 2.5 * Right_Arm"
                     },
                     {
@@ -6706,7 +6706,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 480,
+                      "ioValue": 460,
                       "currentEquation": "Height - Seat_Height + 120"
                     }
                   ]
@@ -6723,7 +6723,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 965,
+                      "ioValue": 1475,
                       "currentEquation": "Width / 2 - 52.5 - 2.5 * Right_Arm"
                     },
                     {
@@ -6733,7 +6733,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 150,
+                      "ioValue": 170,
                       "currentEquation": "Seat_Height - 230"
                     }
                   ]
@@ -6939,7 +6939,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 146,
+                      "ioValue": 166,
                       "currentEquation": "Seat_Height - 234"
                     }
                   ]
@@ -6956,7 +6956,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -965,
+                      "ioValue": -1475,
                       "currentEquation": "52.5 + 2.5 * Left_Arm - Width / 2"
                     },
                     {
@@ -7000,7 +7000,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 480,
+                      "ioValue": 460,
                       "currentEquation": "Height - Seat_Height + 120"
                     }
                   ]
@@ -7017,7 +7017,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -965,
+                      "ioValue": -1475,
                       "currentEquation": "52.5 + 2.5 * Left_Arm - Width / 2"
                     },
                     {
@@ -7027,7 +7027,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 150,
+                      "ioValue": 170,
                       "currentEquation": "Seat_Height - 230"
                     }
                   ]
@@ -7412,7 +7412,7 @@
       "ioValues": [
         {
           "name": "Width",
-          "ioValue": 2040
+          "ioValue": 3060
         },
         {
           "name": "Depth",
@@ -7424,19 +7424,19 @@
         },
         {
           "name": "Seat_Height",
-          "ioValue": 380
+          "ioValue": 400
         },
         {
           "name": "Columns",
-          "ioValue": 10
+          "ioValue": 15
         },
         {
           "name": "Sections",
-          "ioValue": 2
+          "ioValue": 3
         },
         {
           "name": "Column_Width",
-          "ioValue": 177
+          "ioValue": 187.3846153846154
         },
         {
           "name": "Left_Arm",
@@ -7515,7 +7515,7 @@
           "ioValues": [
             {
               "name": "Length",
-              "ioValue": 1650,
+              "ioValue": 2670,
               "currentEquation": "Width - 100 - 145 * (Left_Arm + Right_Arm)"
             }
           ],
@@ -7566,7 +7566,7 @@
                 },
                 {
                   "name": "height",
-                  "ioValue": 1650,
+                  "ioValue": 2670,
                   "currentEquation": "Length"
                 }
               ]
@@ -7607,7 +7607,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -825,
+                  "ioValue": -1335,
                   "currentEquation": "0 - Length / 2"
                 },
                 {
@@ -7651,7 +7651,7 @@
                 },
                 {
                   "name": "Item Name",
-                  "ioValue": "12 mm hardwood dowel, cut to 865 mm (tufting rod)",
+                  "ioValue": "12 mm hardwood dowel, cut to 943 mm (tufting rod)",
                   "currentEquation": "12 mm hardwood dowel, 1 m (tufting tie rod, cut to length)"
                 },
                 {
@@ -7660,7 +7660,7 @@
                 },
                 {
                   "name": "Number Needed",
-                  "ioValue": 2
+                  "ioValue": 3
                 },
                 {
                   "name": "Cost (USD)",
@@ -7676,8 +7676,8 @@
                 }
               ],
               "BOMitem": {
-                "BOMitemName": "12 mm hardwood dowel, cut to 865 mm (tufting rod)",
-                "numberNeeded": 2,
+                "BOMitemName": "12 mm hardwood dowel, cut to 943 mm (tufting rod)",
+                "numberNeeded": 3,
                 "costUSD": 0,
                 "source": ""
               }
@@ -7691,7 +7691,7 @@
               "ioValues": [
                 {
                   "name": "Cut",
-                  "ioValue": 865,
+                  "ioValue": 943,
                   "currentEquation": "round((Width - 100 - 145 * (Left_Arm + Right_Arm) + 80 * (Sections - 1)) / Sections)"
                 }
               ],
@@ -8147,7 +8147,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 310.6,
+                      "ioValue": 330.6,
                       "currentEquation": "Seat_Height - 69.4"
                     }
                   ]
@@ -8173,7 +8173,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 280.2,
+                      "ioValue": 300.2,
                       "currentEquation": "Seat_Height - 99.8"
                     }
                   ]
@@ -8251,7 +8251,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 112,
+                          "ioValue": 132,
                           "currentEquation": "Seat_Height - 268"
                         }
                       ]
@@ -8422,7 +8422,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 112,
+                          "ioValue": 132,
                           "currentEquation": "Seat_Height - 268"
                         }
                       ]
@@ -8604,7 +8604,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -531,
+                  "ioValue": -1030.6153846153848,
                   "currentEquation": "Column_Width + 272 * Left_Arm - (Width - 80) / 2"
                 },
                 {
@@ -8629,7 +8629,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 531,
+                  "ioValue": 1030.6153846153845,
                   "currentEquation": "(Width - 80) / 2 - 272 * Right_Arm - Column_Width"
                 },
                 {
@@ -8683,7 +8683,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 106,
+                      "ioValue": 126,
                       "currentEquation": "Seat_Height - 274"
                     }
                   ]
@@ -8709,7 +8709,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 106,
+                      "ioValue": 126,
                       "currentEquation": "Seat_Height - 274"
                     }
                   ]
@@ -8782,7 +8782,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 941,
+                          "ioValue": 962.6666666666666,
                           "currentEquation": "(Width - 130) / Sections - 14"
                         }
                       ]
@@ -8823,7 +8823,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": -948,
+                          "ioValue": -1458,
                           "currentEquation": "72 - Width / 2"
                         },
                         {
@@ -8858,7 +8858,7 @@
                       "ioValues": [
                         {
                           "name": "Cut",
-                          "ioValue": 941,
+                          "ioValue": 963,
                           "currentEquation": "round((Width - 130) / Sections - 14)"
                         }
                       ],
@@ -8881,7 +8881,7 @@
                         },
                         {
                           "name": "Item Name",
-                          "ioValue": "12 mm hardwood dowel, cut to 941 mm (tufting rod)",
+                          "ioValue": "12 mm hardwood dowel, cut to 963 mm (tufting rod)",
                           "currentEquation": "New Item"
                         },
                         {
@@ -8906,7 +8906,7 @@
                         }
                       ],
                       "BOMitem": {
-                        "BOMitemName": "12 mm hardwood dowel, cut to 941 mm (tufting rod)",
+                        "BOMitemName": "12 mm hardwood dowel, cut to 963 mm (tufting rod)",
                         "numberNeeded": 1,
                         "costUSD": 0,
                         "source": ""
@@ -8961,7 +8961,7 @@
                   "ioValues": [
                     {
                       "name": "Number",
-                      "ioValue": 2,
+                      "ioValue": 3,
                       "currentEquation": "Sections"
                     },
                     {
@@ -8970,7 +8970,7 @@
                     },
                     {
                       "name": "distX",
-                      "ioValue": 955,
+                      "ioValue": 976.6666666666666,
                       "currentEquation": "(Width - 130) / Sections"
                     },
                     {
@@ -9131,11 +9131,11 @@
                         },
                         {
                           "name": "count",
-                          "ioValue": 2
+                          "ioValue": 3
                         },
                         {
                           "name": "distX",
-                          "ioValue": 955
+                          "ioValue": 976.6666666666666
                         },
                         {
                           "name": "distY",
@@ -9375,7 +9375,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -177,
+                      "ioValue": -655.8461538461539,
                       "currentEquation": "Left_Arm * (272 - Column_Width) - (Width - 80) / 2 + (Columns / Sections - 1) * Column_Width"
                     },
                     {
@@ -9400,7 +9400,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 177,
+                      "ioValue": -281.0769230769231,
                       "currentEquation": "Left_Arm * (272 - Column_Width) - (Width - 80) / 2 + (Columns / Sections + 1) * Column_Width"
                     },
                     {
@@ -9446,7 +9446,7 @@
                   "ioValues": [
                     {
                       "name": "Number",
-                      "ioValue": 1,
+                      "ioValue": 2,
                       "currentEquation": "max(Sections - 1, 1)"
                     },
                     {
@@ -9455,7 +9455,7 @@
                     },
                     {
                       "name": "distX",
-                      "ioValue": 885,
+                      "ioValue": 936.9230769230769,
                       "currentEquation": "Columns / Sections * Column_Width"
                     },
                     {
@@ -9616,11 +9616,11 @@
                         },
                         {
                           "name": "count",
-                          "ioValue": 1
+                          "ioValue": 2
                         },
                         {
                           "name": "distX",
-                          "ioValue": 885
+                          "ioValue": 936.9230769230769
                         },
                         {
                           "name": "distY",
@@ -9790,7 +9790,7 @@
                     },
                     {
                       "name": "show",
-                      "ioValue": 1,
+                      "ioValue": 2,
                       "currentEquation": "Sections - 1"
                     }
                   ],
@@ -10307,7 +10307,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -531,
+                  "ioValue": -1030.6153846153848,
                   "currentEquation": "Column_Width + 272 * Left_Arm - (Width - 80) / 2"
                 },
                 {
@@ -10317,7 +10317,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 459,
+                  "ioValue": 477,
                   "currentEquation": "Seat_Height + 48 + (Height - Seat_Height - 50) * 0.1"
                 }
               ]
@@ -10331,7 +10331,7 @@
               "ioValues": [
                 {
                   "name": "Number",
-                  "ioValue": 7,
+                  "ioValue": 12,
                   "currentEquation": "Columns - 1 - Left_Arm - Right_Arm"
                 },
                 {
@@ -10340,7 +10340,7 @@
                 },
                 {
                   "name": "distX",
-                  "ioValue": 177,
+                  "ioValue": 187.3846153846154,
                   "currentEquation": "Column_Width"
                 },
                 {
@@ -10501,11 +10501,11 @@
                     },
                     {
                       "name": "count",
-                      "ioValue": 7
+                      "ioValue": 12
                     },
                     {
                       "name": "distX",
-                      "ioValue": 177
+                      "ioValue": 187.3846153846154
                     },
                     {
                       "name": "distY",
@@ -10685,7 +10685,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 459,
+                  "ioValue": 477,
                   "currentEquation": "Seat_Height + 48 + (Height - Seat_Height - 50) * 0.1"
                 }
               ]
@@ -11400,7 +11400,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": 734,
+                  "ioValue": 1244,
                   "currentEquation": "Width / 2 - 286"
                 },
                 {
@@ -11410,7 +11410,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 459,
+                  "ioValue": 477,
                   "currentEquation": "Seat_Height + 48 + (Height - Seat_Height - 50) * 0.1"
                 }
               ]
@@ -11451,7 +11451,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -734,
+                  "ioValue": -1244,
                   "currentEquation": "286 - Width / 2"
                 },
                 {
@@ -11461,7 +11461,7 @@
                 },
                 {
                   "name": "zDist",
-                  "ioValue": 459,
+                  "ioValue": 477,
                   "currentEquation": "Seat_Height + 48 + (Height - Seat_Height - 50) * 0.1"
                 }
               ]
@@ -11936,6 +11936,24 @@
               ]
             },
             {
+              "downwardFaceIndex": 5,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 3,
+              "faceCount": 38,
+              "faceNormal": [
+                0,
+                0,
+                -1
+              ]
+            },
+            {
               "downwardFaceIndex": 0,
               "faceCount": 6,
               "faceNormal": [
@@ -12008,7 +12026,7 @@
               ]
             }
           ],
-          "orientationsForHashed": 12
+          "orientationsForHashed": 14
         },
         {
           "atomType": "CutLayout",
@@ -12164,6 +12182,24 @@
               ]
             },
             {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "downwardFaceIndex": 0,
+              "faceCount": 6,
+              "faceNormal": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
               "downwardFaceIndex": 1,
               "faceCount": 6,
               "faceNormal": [
@@ -12218,7 +12254,7 @@
               ]
             }
           ],
-          "orientationsForHashed": 10
+          "orientationsForHashed": 12
         },
         {
           "atomType": "CutLayout",
@@ -12448,7 +12484,7 @@
           "ioValues": [
             {
               "name": "Module_Length",
-              "ioValue": 955,
+              "ioValue": 976.6666666666666,
               "currentEquation": "Width - 130 / Sections"
             }
           ],
@@ -12484,7 +12520,7 @@
               "ioValues": [
                 {
                   "name": "Module_Length",
-                  "ioValue": 955
+                  "ioValue": 976.6666666666666
                 }
               ],
               "topLevel": false,
@@ -12538,7 +12574,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 955,
+                          "ioValue": 976.6666666666666,
                           "currentEquation": "Module_Length"
                         },
                         {
@@ -12585,7 +12621,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 138,
+                          "ioValue": 158,
                           "currentEquation": "Seat_Height - 242"
                         }
                       ]
@@ -12694,7 +12730,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 955,
+                          "ioValue": 976.6666666666666,
                           "currentEquation": "Module_Length"
                         },
                         {
@@ -12715,7 +12751,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 134,
+                          "ioValue": 154,
                           "currentEquation": "Seat_Height - 246"
                         }
                       ]
@@ -12873,7 +12909,7 @@
               "ioValues": [
                 {
                   "name": "Module_Length",
-                  "ioValue": 955
+                  "ioValue": 976.6666666666666
                 }
               ],
               "topLevel": false,
@@ -12927,7 +12963,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 955,
+                          "ioValue": 976.6666666666666,
                           "currentEquation": "Module_Length"
                         },
                         {
@@ -12948,7 +12984,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 480,
+                          "ioValue": 460,
                           "currentEquation": "Height - Seat_Height + 120"
                         }
                       ]
@@ -12974,7 +13010,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 150,
+                          "ioValue": 170,
                           "currentEquation": "Seat_Height - 230"
                         }
                       ]
@@ -13083,7 +13119,7 @@
                       "ioValues": [
                         {
                           "name": "x length",
-                          "ioValue": 955,
+                          "ioValue": 976.6666666666666,
                           "currentEquation": "Module_Length"
                         },
                         {
@@ -13320,7 +13356,7 @@
             },
             {
               "name": "xDist",
-              "ioValue": -477.5,
+              "ioValue": -976.6666666666666,
               "currentEquation": "(1 - Sections) * (Width - 130 / Sections) / 2"
             },
             {
@@ -13342,7 +13378,7 @@
           "ioValues": [
             {
               "name": "Number",
-              "ioValue": 2,
+              "ioValue": 3,
               "currentEquation": "Sections"
             },
             {
@@ -13351,7 +13387,7 @@
             },
             {
               "name": "distX",
-              "ioValue": 955,
+              "ioValue": 976.6666666666666,
               "currentEquation": "Width - 130 / Sections"
             },
             {
@@ -13512,11 +13548,11 @@
                 },
                 {
                   "name": "count",
-                  "ioValue": 2
+                  "ioValue": 3
                 },
                 {
                   "name": "distX",
-                  "ioValue": 955
+                  "ioValue": 976.6666666666666
                 },
                 {
                   "name": "distY",
@@ -13763,7 +13799,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 480,
+                          "ioValue": 460,
                           "currentEquation": "Height - Seat_Height + 120"
                         }
                       ]
@@ -13780,7 +13816,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 841,
+                          "ioValue": 1351,
                           "currentEquation": "Width * Sections / 2 - 179"
                         },
                         {
@@ -13790,7 +13826,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 150,
+                          "ioValue": 170,
                           "currentEquation": "Seat_Height - 230"
                         }
                       ]
@@ -13920,7 +13956,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 492,
+                          "ioValue": 472,
                           "currentEquation": "Height - Seat_Height + 132"
                         }
                       ]
@@ -13937,7 +13973,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 952,
+                          "ioValue": 1462,
                           "currentEquation": "Width * Sections / 2 - 68"
                         },
                         {
@@ -13947,7 +13983,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 138,
+                          "ioValue": 158,
                           "currentEquation": "Seat_Height - 242"
                         }
                       ]
@@ -14308,7 +14344,7 @@
                                 },
                                 {
                                   "name": "height",
-                                  "ioValue": 467,
+                                  "ioValue": 447,
                                   "currentEquation": "Height - Seat_Height + 107"
                                 }
                               ]
@@ -14325,7 +14361,7 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": 859.5,
+                                  "ioValue": 1369.5,
                                   "currentEquation": "Width * Sections / 2 - 160.5"
                                 },
                                 {
@@ -14334,7 +14370,7 @@
                                 },
                                 {
                                   "name": "zDist",
-                                  "ioValue": 138,
+                                  "ioValue": 158,
                                   "currentEquation": "Seat_Height - 242"
                                 }
                               ]
@@ -14546,7 +14582,7 @@
                                 },
                                 {
                                   "name": "xDist",
-                                  "ioValue": 859.5,
+                                  "ioValue": 1369.5,
                                   "currentEquation": "Width * Sections / 2 - 160.5"
                                 },
                                 {
@@ -14894,7 +14930,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 859.5,
+                              "ioValue": 1369.5,
                               "currentEquation": "Width * Sections / 2 - 160.5"
                             },
                             {
@@ -14903,7 +14939,7 @@
                             },
                             {
                               "name": "zDist",
-                              "ioValue": 125.5,
+                              "ioValue": 145.5,
                               "currentEquation": "Seat_Height - 254.5"
                             }
                           ]
@@ -15119,7 +15155,7 @@
                             },
                             {
                               "name": "xDist",
-                              "ioValue": 872,
+                              "ioValue": 1382,
                               "currentEquation": "Width * Sections / 2 - 148"
                             },
                             {
@@ -15420,7 +15456,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 492,
+                          "ioValue": 472,
                           "currentEquation": "Height - Seat_Height + 132"
                         }
                       ]
@@ -15437,7 +15473,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": 898,
+                          "ioValue": 1408,
                           "currentEquation": "Width * Sections / 2 - 122"
                         },
                         {
@@ -15446,7 +15482,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 138,
+                          "ioValue": 158,
                           "currentEquation": "Seat_Height - 242"
                         }
                       ]
@@ -15601,7 +15637,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -1796,
+                  "ioValue": -2816,
                   "currentEquation": "244 - Width * Sections"
                 },
                 {
@@ -15829,7 +15865,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -624.3333333333333,
+                      "ioValue": -1125.0555555555557,
                       "currentEquation": "83.5 - Width * Sections / 2 + (Width * Sections - 167) / (3 * Sections)"
                     },
                     {
@@ -16083,7 +16119,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -624.3333333333333,
+                      "ioValue": -1125.0555555555557,
                       "currentEquation": "83.5 - Width * Sections / 2 + (Width * Sections - 167) / (3 * Sections)"
                     },
                     {
@@ -16093,7 +16129,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 280,
+                      "ioValue": 300,
                       "currentEquation": "Seat_Height - 100"
                     }
                   ]
@@ -16646,7 +16682,7 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 125.5,
+                          "ioValue": 145.5,
                           "currentEquation": "Seat_Height - 254.5"
                         }
                       ]
@@ -16822,7 +16858,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 84,
+                          "ioValue": 104,
                           "currentEquation": "Seat_Height - 296"
                         }
                       ]
@@ -17613,7 +17649,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 1898,
+                          "ioValue": 2918,
                           "currentEquation": "Width * Sections - 142"
                         }
                       ]
@@ -17654,7 +17690,7 @@
                         },
                         {
                           "name": "xDist",
-                          "ioValue": -949,
+                          "ioValue": -1459,
                           "currentEquation": "71 - Width * Sections / 2"
                         },
                         {
@@ -17779,7 +17815,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 109,
+                      "ioValue": 129,
                       "currentEquation": "Seat_Height - 271"
                     }
                   ]
@@ -17805,7 +17841,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 109,
+                      "ioValue": 129,
                       "currentEquation": "Seat_Height - 271"
                     }
                   ]
@@ -18005,7 +18041,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -936.5,
+                  "ioValue": -1446.5,
                   "currentEquation": "83.5 - Width * Sections / 2"
                 },
                 {
@@ -18027,7 +18063,7 @@
               "ioValues": [
                 {
                   "name": "Number",
-                  "ioValue": 7,
+                  "ioValue": 10,
                   "currentEquation": "3 * Sections + 1"
                 },
                 {
@@ -18036,7 +18072,7 @@
                 },
                 {
                   "name": "distX",
-                  "ioValue": 312.1666666666667,
+                  "ioValue": 321.44444444444446,
                   "currentEquation": "(Width * Sections - 167) / (3 * Sections)"
                 },
                 {
@@ -18199,11 +18235,11 @@
                     },
                     {
                       "name": "count",
-                      "ioValue": 7
+                      "ioValue": 10
                     },
                     {
                       "name": "distX",
-                      "ioValue": 312.1666666666667
+                      "ioValue": 321.44444444444446
                     },
                     {
                       "name": "distY",
@@ -18502,7 +18538,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 134,
+                      "ioValue": 154,
                       "currentEquation": "Seat_Height - 246"
                     }
                   ]
@@ -18519,7 +18555,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 952,
+                      "ioValue": 1462,
                       "currentEquation": "Width * Sections / 2 - 68"
                     },
                     {
@@ -18621,7 +18657,7 @@
                 },
                 {
                   "name": "xDist",
-                  "ioValue": -1904,
+                  "ioValue": -2924,
                   "currentEquation": "136 - Width * Sections"
                 },
                 {
@@ -18786,7 +18822,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 922,
+                      "ioValue": 1432,
                       "currentEquation": "Width * Sections / 2 - 98 + 5000 * (1 - Right_Arm)"
                     },
                     {
@@ -18796,7 +18832,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 138,
+                      "ioValue": 158,
                       "currentEquation": "Seat_Height - 242"
                     }
                   ]
@@ -18813,7 +18849,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -922,
+                      "ioValue": -1432,
                       "currentEquation": "98 - Width * Sections / 2 - 5000 * (1 - Left_Arm)"
                     },
                     {
@@ -18823,7 +18859,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 138,
+                      "ioValue": 158,
                       "currentEquation": "Seat_Height - 242"
                     }
                   ]
@@ -18935,7 +18971,7 @@
                     },
                     {
                       "name": "height",
-                      "ioValue": 560,
+                      "ioValue": 540,
                       "currentEquation": "Height - Seat_Height + 200"
                     }
                   ]
@@ -18952,7 +18988,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 909.5,
+                      "ioValue": 1419.5,
                       "currentEquation": "Width * Sections / 2 - 110.5 + 5000 * (1 - Right_Arm)"
                     },
                     {
@@ -18962,7 +18998,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 150,
+                      "ioValue": 170,
                       "currentEquation": "Seat_Height - 230"
                     }
                   ]
@@ -18979,7 +19015,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": -909.5,
+                      "ioValue": -1419.5,
                       "currentEquation": "110.5 - Width * Sections / 2 - 5000 * (1 - Left_Arm)"
                     },
                     {
@@ -18989,7 +19025,7 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 150,
+                      "ioValue": 170,
                       "currentEquation": "Seat_Height - 230"
                     }
                   ]
