@@ -20,13 +20,15 @@
 
 
 
- # One-piece foam sofa
+ # One-piece sofa with a wood frame
 
-Based on the Ligne Roset Kashima. There is no frame: foam blocks are glued together, a quilted cover goes over them, and buttons pull the cover into the foam. The layout inside was worked out from photos, and nothing has been built yet. Try the foam and the quilting on small samples before buying everything.
+Based on the Ligne Roset Kashima. This version replaces the thick foam blocks with a plywood and 2x4 frame covered in 50 mm and 20 mm foam sheets. A quilted cover goes over the foam, and buttons pull the cover into it. The outside size, cover and sewing pattern are the same as the all-foam version.
+
+Nothing has been built yet, and the frame has not been load tested or engineered. Build one seat module and sit on it, and lean on its back, before cutting everything. Try the foam and the quilting on small samples too.
 
 ## Length, arms and size
 
-Set these at the top level. The foam, fabric, buttons, rods, zip and sewing pattern all follow.
+Set these at the top level. The frame, foam, fabric, buttons, rods, zip and sewing pattern all follow.
 
 | Input | What it does |
 |---|---|
@@ -37,18 +39,46 @@ Set these at the top level. The foam, fabric, buttons, rods, zip and sewing patt
 | Columns | Quilted squares across one seat. |
 | Puff_Allowance, Seam_Allowance | Extra fabric, for the sewing pattern only. |
 
+## Frame
+
+The frame is one module per seat, screwed together side by side, plus a small stud wall for each arm. The parts list has every size. The Fabrication molecule lays the plywood out on 1219 × 2438 mm (4 × 8 ft) sheets.
+
+| Part | Made from |
+|---|---|
+| Deck, front rail, side ribs, joists, rear panel, arm outer panel | 19 mm (3/4 in) plywood |
+| Back panel, arm inner panel | 12 mm (1/2 in) plywood |
+| Back posts, back top plate, arm studs, arm plates | 2x4 lumber (38 × 89 mm) |
+
+Measure your plywood first. If it is thinner than 19 or 12 mm, the joists and foam still fit, with a small gap.
+
+Glue and screw every joint. Use the 50 mm screws to fix plywood to 2x4s and plywood edges, and the 64 mm screws to fix 2x4s to each other. The screw counts are estimates.
+
+1. Screw the front rail and the three joists between the two side ribs. The rear joist sits against the front of the back posts.
+2. Stand the three back posts behind the rear joist. Screw the outer two to the side ribs and all three to the joist. This joint holds the back up, so use at least four screws in each.
+3. Fix the rear panel to the ribs and posts. It runs from the floor to the top of the back. Add the top plate.
+4. Screw the deck down, then fix the back panel to the front of the posts.
+5. Drill the deck for the seat twine. The model marks each spot with a 3 mm hole. Open them to about 8 mm and smooth the edges.
+6. Join the modules by screwing through the side ribs that touch, with 32 mm screws so the points don't come through.
+7. Build each arm from two plates, three studs and two panels. Screw its bottom plate down through the deck into the side rib, and its rear stud through the back panel into the back post.
+8. Round over every edge that foam or fabric goes over.
+
 ## Foam
 
 | Part | Foam | Why |
 |---|---|---|
-| Base block | Firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD | Holds the shape and carries the rest |
-| Back block and arm block | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD | Stand up on their own but give when you lean on them |
+| Base top | Firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, 50 mm | Cushions the deck |
+| Front and top of the back, inside and top of the arms | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, 50 mm | Gives when you lean on it |
+| Wrap on the front, rear and ends | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, 20 mm | Hides the hard frame |
 | Seat cushion, seat rim and separators | High-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD | Take your weight and spring back |
 | Back cushion and arm cushion | Very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD | Let the buttons sink in |
 
-On a longer sofa, the base, back and seat layers are cut as one block per seat and glued end to end.
+At the standard two-seat size, this uses about 0.22 m³ of firm and medium foam. The all-foam version uses about 0.66 m³. An end without an arm gets a 25 mm wrap instead of 20 mm.
 
-ILD says how firm foam is. Higher is firmer. Ligne Roset lists two foams for the structure (21 and 28 kg/m³) and two for the seat and back (36 and 26 kg/m³), but not which block uses which. That split is a guess, and the ILD numbers are converted from its firmness figures with an estimate.
+This version will feel firmer than the all-foam one, mostly where you lean on the back and arms.
+
+On a longer sofa, the layers are cut as one piece per seat and glued end to end.
+
+ILD says how firm foam is. Higher is firmer. The foam choices are guesses based on Ligne Roset's published densities, and the ILD numbers are converted from its firmness figures with an estimate.
 
 ## Cover
 
@@ -66,7 +96,10 @@ The bottom is a plain canvas cloth. It is sewn to the front, and a zip joins it 
 
 The buttons are 3D printed, then covered with scraps of the cover fabric. Print them with the plain face down. The back has a pocket with a bar across it: loop the twine around the bar, leaving the pocket open when you cover the button. Print one first and pull hard on the twine to test it.
 
-Covered buttons show on the back, the seat and the insides of the arms. Twine pulls each one in and is tied to a 12 mm wooden rod. There is one rod inside the back, one inside each arm, and two under the base for the seat. On a longer sofa, the back and base rods are several dowels each. Overlap them by 80 mm and bind them together.
+Covered buttons show on the back, the seat and the insides of the arms. Twine pulls each one in and is tied to a 12 mm wooden rod.
+
+- **Seat:** the twine goes through the deck and ties to rods under it, two in each seat module. Reach them from below.
+- **Back and arms:** the rods sit in a groove in the back of the 50 mm foam, against the plywood. Put them in before gluing the foam on. On a longer sofa, the back rod is several dowels. Overlap them by 80 mm and bind them together.
 
 ## Printing the sewing pattern
 

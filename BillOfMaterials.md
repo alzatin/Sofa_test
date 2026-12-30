@@ -9,6 +9,7 @@
 |Zip: heavy chain zip (size 8 or 10) sold by length, with two sliders, 3.8 m (4.2 yd)|1|$0.00||
 |#8 x 2 in (50 mm) wood screws, box of 100|2|$0.00||
 |#10 x 2-1/2 in (64 mm) wood screws, box of 100|1|$0.00||
+|#8 x 1-1/4 in (32 mm) wood screws, box of 100|1|$0.00||
 |12 mm hardwood dowel, cut to 865 mm (tufting rod)|2|$0.00||
 |Waxed button-tufting twine, 600 mm length|19|$0.00||
 |12 mm hardwood dowel, cut to 530 mm (tufting rod)|2|$0.00||
@@ -27,7 +28,7 @@
 |Seat rim foam: high-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD, shaped from a block 755 × 675 × 75 mm (29.7 × 26.6 × 3 in)|2|$72.73|https://perfectfit.com/products/high-resiliency-foam-sheets|
 |Back cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 755 × 380 × 30 mm (29.7 × 15 × 1.2 in)|2|$0.00|https://www.foambymail.com/product/super-soft-foam.html|
 |Arm cushion foam: very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD, cut to 720 × 380 × 30 mm (28.3 × 15 × 1.2 in)|2|$0.00|https://www.foambymail.com/product/super-soft-foam.html|
-|Total: |95|$173.75| |
+|Total: |96|$173.75| |
 
 ## Cut from 12 mm plywood
 |Part|Number Needed|

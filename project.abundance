@@ -8208,7 +8208,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 179.6
+                          "ioValue": 180.6
                         }
                       ]
                     },
@@ -8233,8 +8233,8 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 131,
-                          "currentEquation": "Seat_Height - 249"
+                          "ioValue": 130,
+                          "currentEquation": "Seat_Height - 250"
                         }
                       ]
                     },
@@ -8379,7 +8379,7 @@
                         },
                         {
                           "name": "height",
-                          "ioValue": 149.2
+                          "ioValue": 150.2
                         }
                       ]
                     },
@@ -8404,8 +8404,8 @@
                         },
                         {
                           "name": "zDist",
-                          "ioValue": 131,
-                          "currentEquation": "Seat_Height - 249"
+                          "ioValue": 130,
+                          "currentEquation": "Seat_Height - 250"
                         }
                       ]
                     },
@@ -8665,8 +8665,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 125,
-                      "currentEquation": "Seat_Height - 255"
+                      "ioValue": 124,
+                      "currentEquation": "Seat_Height - 256"
                     }
                   ]
                 },
@@ -8691,8 +8691,8 @@
                     },
                     {
                       "name": "zDist",
-                      "ioValue": 125,
-                      "currentEquation": "Seat_Height - 255"
+                      "ioValue": 124,
+                      "currentEquation": "Seat_Height - 256"
                     }
                   ]
                 },
@@ -10662,8 +10662,8 @@
                 },
                 {
                   "name": "yDist",
-                  "ioValue": 809,
-                  "currentEquation": "Depth - 191"
+                  "ioValue": 808,
+                  "currentEquation": "Depth - 192"
                 },
                 {
                   "name": "zDist",
@@ -11215,7 +11215,7 @@
                     },
                     {
                       "name": "xDist",
-                      "ioValue": 95
+                      "ioValue": 94
                     },
                     {
                       "name": "yDist",
@@ -11644,7 +11644,7 @@
           "ioValue": "__GEOMETRY_INPUT__"
         }
       ],
-      "readMeText": "# One-piece foam sofa\n\nBased on the Ligne Roset Kashima. There is no frame: foam blocks are glued together, a quilted cover goes over them, and buttons pull the cover into the foam. The layout inside was worked out from photos, and nothing has been built yet. Try the foam and the quilting on small samples before buying everything.\n\n## Length, arms and size\n\nSet these at the top level. The foam, fabric, buttons, rods, zip and sewing pattern all follow.\n\n| Input | What it does |\n|---|---|\n| Sections | How many seats. 3 makes one sofa three times as long, with a raised separator between the seats. |\n| Left_Arm, Right_Arm | Turns the backrest around that end as a raised arm. Left and right are as seen from the front. The arm takes up about 310 mm of the end seat, so the sofa keeps its length. |\n| Width | The width of one seat. The sofa is Width × Sections long. |\n| Depth, Height, Seat_Height | The outside size. Keep Height at least 190 mm above Seat_Height. |\n| Columns | Quilted squares across one seat. |\n| Puff_Allowance, Seam_Allowance | Extra fabric, for the sewing pattern only. |\n\n## Foam\n\n| Part | Foam | Why |\n|---|---|---|\n| Base block | Firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD | Holds the shape and carries the rest |\n| Back block and arm block | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD | Stand up on their own but give when you lean on them |\n| Seat cushion, seat rim and separators | High-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD | Take your weight and spring back |\n| Back cushion and arm cushion | Very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD | Let the buttons sink in |\n\nOn a longer sofa, the base, back and seat layers are cut as one block per seat and glued end to end.\n\nILD says how firm foam is. Higher is firmer. Ligne Roset lists two foams for the structure (21 and 28 kg/m³) and two for the seat and back (36 and 26 kg/m³), but not which block uses which. That split is a guess, and the ILD numbers are converted from its firmness figures with an estimate.\n\n## Cover\n\nThree layers are quilted together before the cover is sewn:\n\n- **Fabric:** soft upholstery velvet, 300 to 400 g/m², with no stiff coating on the back.\n- **Wadding:** polyester, 480 g/m² (14 oz/yd²), about 40 mm thick when loose. Two layers of 7 oz/yd² also work.\n- **Liner:** thin, tightly woven cloth that does not stretch, 100 to 150 g/m². Because it does not stretch, the puff goes outwards.\n\nThe pieces are cut 7% larger than the finished cover (Puff_Allowance), which should make each square puff up about 30 mm. This is an estimate. Sew the test square on the guide sheet first, and change Puff_Allowance if it comes out too flat or too full.\n\nThe bottom is a plain canvas cloth. It is sewn to the front, and a zip joins it to the rear and both ends so the cover can come off.\n\n## Buttons\n\nThe buttons are 3D printed, then covered with scraps of the cover fabric. Print them with the plain face down. The back has a pocket with a bar across it: loop the twine around the bar, leaving the pocket open when you cover the button. Print one first and pull hard on the twine to test it.\n\nCovered buttons show on the back, the seat and the insides of the arms. Twine pulls each one in and is tied to a 12 mm wooden rod. There is one rod inside the back, one inside each arm, and two under the base for the seat. On a longer sofa, the back and base rods are several dowels each. Overlap them by 80 mm and bind them together.\n\n## Printing the sewing pattern\n\n1. Open Quilted Cover, then Cover Pattern, and select the Export atom.\n2. Press Download File. Take \".txt\" off the end of the file name, so that it ends in \".html\".\n3. Open the file in Chrome and print it at 100%, or save it as a PDF for a print shop. The sheets are 1219 x 914 mm, for a 36 in roll, and get longer for long sofas.\n4. Check that the line at the bottom of each sheet measures 100 mm.\n\nOn a long sofa, BOTTOM is too deep for a 36 in roll. Print that sheet on a 42 in roll, or mark it straight onto the canvas, since it is a plain rectangle.\n\nDownload the pattern again after changing the size.\n\n## Sources\n\n- [Kashima armchair, Ligne Roset](https://www.ligne-roset.com/us/p/armchairs/armchair-kashima-4757)\n- [Kashima 1-arm sofa, Ligne Roset](https://www.ligne-roset.com/us/p/sofas/1-arm-sofa-kashima-4920)\n- [Foams used in the Kashima, UK tearsheet](https://ligne-roset-westend.co.uk/wp-content/uploads/specs/kashima-sofa-tearsheet.pdf)\n- [Bultex foam data sheet, used to convert the firmness](https://www.mamoussesurmesure.com/media/pdf/Bultex%2032.pdf)\n",
+      "readMeText": "# One-piece sofa with a wood frame\n\nBased on the Ligne Roset Kashima. This version replaces the thick foam blocks with a plywood and 2x4 frame covered in 50 mm and 20 mm foam sheets. A quilted cover goes over the foam, and buttons pull the cover into it. The outside size, cover and sewing pattern are the same as the all-foam version.\n\nNothing has been built yet, and the frame has not been load tested or engineered. Build one seat module and sit on it, and lean on its back, before cutting everything. Try the foam and the quilting on small samples too.\n\n## Length, arms and size\n\nSet these at the top level. The frame, foam, fabric, buttons, rods, zip and sewing pattern all follow.\n\n| Input | What it does |\n|---|---|\n| Sections | How many seats. 3 makes one sofa three times as long, with a raised separator between the seats. |\n| Left_Arm, Right_Arm | Turns the backrest around that end as a raised arm. Left and right are as seen from the front. The arm takes up about 310 mm of the end seat, so the sofa keeps its length. |\n| Width | The width of one seat. The sofa is Width × Sections long. |\n| Depth, Height, Seat_Height | The outside size. Keep Height at least 190 mm above Seat_Height. |\n| Columns | Quilted squares across one seat. |\n| Puff_Allowance, Seam_Allowance | Extra fabric, for the sewing pattern only. |\n\n## Frame\n\nThe frame is one module per seat, screwed together side by side, plus a small stud wall for each arm. The parts list has every size. The Fabrication molecule lays the plywood out on 1219 × 2438 mm (4 × 8 ft) sheets.\n\n| Part | Made from |\n|---|---|\n| Deck, front rail, side ribs, joists, rear panel, arm outer panel | 19 mm (3/4 in) plywood |\n| Back panel, arm inner panel | 12 mm (1/2 in) plywood |\n| Back posts, back top plate, arm studs, arm plates | 2x4 lumber (38 × 89 mm) |\n\nMeasure your plywood first. If it is thinner than 19 or 12 mm, the joists and foam still fit, with a small gap.\n\nGlue and screw every joint. Use the 50 mm screws to fix plywood to 2x4s and plywood edges, and the 64 mm screws to fix 2x4s to each other. The screw counts are estimates.\n\n1. Screw the front rail and the three joists between the two side ribs. The rear joist sits against the front of the back posts.\n2. Stand the three back posts behind the rear joist. Screw the outer two to the side ribs and all three to the joist. This joint holds the back up, so use at least four screws in each.\n3. Fix the rear panel to the ribs and posts. It runs from the floor to the top of the back. Add the top plate.\n4. Screw the deck down, then fix the back panel to the front of the posts.\n5. Drill the deck for the seat twine. The model marks each spot with a 3 mm hole. Open them to about 8 mm and smooth the edges.\n6. Join the modules by screwing through the side ribs that touch, with 32 mm screws so the points don't come through.\n7. Build each arm from two plates, three studs and two panels. Screw its bottom plate down through the deck into the side rib, and its rear stud through the back panel into the back post.\n8. Round over every edge that foam or fabric goes over.\n\n## Foam\n\n| Part | Foam | Why |\n|---|---|---|\n| Base top | Firm, 1.8 lb/ft³ (29 kg/m³), 33 to 35 ILD, 50 mm | Cushions the deck |\n| Front and top of the back, inside and top of the arms | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, 50 mm | Gives when you lean on it |\n| Wrap on the front, rear and ends | Medium, 1.8 lb/ft³ (29 kg/m³), 25 ILD, 20 mm | Hides the hard frame |\n| Seat cushion, seat rim and separators | High-resilience, 2.5 lb/ft³ (40 kg/m³), 28 ILD | Take your weight and spring back |\n| Back cushion and arm cushion | Very soft, 1.2 to 1.6 lb/ft³ (19 to 26 kg/m³), about 12 ILD | Let the buttons sink in |\n\nAt the standard two-seat size, this uses about 0.22 m³ of firm and medium foam. The all-foam version uses about 0.66 m³. An end without an arm gets a 25 mm wrap instead of 20 mm.\n\nThis version will feel firmer than the all-foam one, mostly where you lean on the back and arms.\n\nOn a longer sofa, the layers are cut as one piece per seat and glued end to end.\n\nILD says how firm foam is. Higher is firmer. The foam choices are guesses based on Ligne Roset's published densities, and the ILD numbers are converted from its firmness figures with an estimate.\n\n## Cover\n\nThree layers are quilted together before the cover is sewn:\n\n- **Fabric:** soft upholstery velvet, 300 to 400 g/m², with no stiff coating on the back.\n- **Wadding:** polyester, 480 g/m² (14 oz/yd²), about 40 mm thick when loose. Two layers of 7 oz/yd² also work.\n- **Liner:** thin, tightly woven cloth that does not stretch, 100 to 150 g/m². Because it does not stretch, the puff goes outwards.\n\nThe pieces are cut 7% larger than the finished cover (Puff_Allowance), which should make each square puff up about 30 mm. This is an estimate. Sew the test square on the guide sheet first, and change Puff_Allowance if it comes out too flat or too full.\n\nThe bottom is a plain canvas cloth. It is sewn to the front, and a zip joins it to the rear and both ends so the cover can come off.\n\n## Buttons\n\nThe buttons are 3D printed, then covered with scraps of the cover fabric. Print them with the plain face down. The back has a pocket with a bar across it: loop the twine around the bar, leaving the pocket open when you cover the button. Print one first and pull hard on the twine to test it.\n\nCovered buttons show on the back, the seat and the insides of the arms. Twine pulls each one in and is tied to a 12 mm wooden rod.\n\n- **Seat:** the twine goes through the deck and ties to rods under it, two in each seat module. Reach them from below.\n- **Back and arms:** the rods sit in a groove in the back of the 50 mm foam, against the plywood. Put them in before gluing the foam on. On a longer sofa, the back rod is several dowels. Overlap them by 80 mm and bind them together.\n\n## Printing the sewing pattern\n\n1. Open Quilted Cover, then Cover Pattern, and select the Export atom.\n2. Press Download File. Take \".txt\" off the end of the file name, so that it ends in \".html\".\n3. Open the file in Chrome and print it at 100%, or save it as a PDF for a print shop. The sheets are 1219 x 914 mm, for a 36 in roll, and get longer for long sofas.\n4. Check that the line at the bottom of each sheet measures 100 mm.\n\nOn a long sofa, BOTTOM is too deep for a 36 in roll. Print that sheet on a 42 in roll, or mark it straight onto the canvas, since it is a plain rectangle.\n\nDownload the pattern again after changing the size.\n\n## Sources\n\n- [Kashima armchair, Ligne Roset](https://www.ligne-roset.com/us/p/armchairs/armchair-kashima-4757)\n- [Kashima 1-arm sofa, Ligne Roset](https://www.ligne-roset.com/us/p/sofas/1-arm-sofa-kashima-4920)\n- [Foams used in the Kashima, UK tearsheet](https://ligne-roset-westend.co.uk/wp-content/uploads/specs/kashima-sofa-tearsheet.pdf)\n- [Bultex foam data sheet, used to convert the firmness](https://www.mamoussesurmesure.com/media/pdf/Bultex%2032.pdf)\n",
       "global": true
     },
     {
@@ -11955,34 +11955,34 @@
           "placements": [
             [
               {
-                "id": 0,
+                "id": 2,
                 "rotate": 270,
                 "translate": {
-                  "x": 483,
+                  "x": 380.5,
                   "y": 245.5
+                }
+              },
+              {
+                "id": 3,
+                "rotate": 270,
+                "translate": {
+                  "x": 380.5,
+                  "y": 736.5
                 }
               },
               {
                 "id": 1,
                 "rotate": 270,
                 "translate": {
-                  "x": 483,
-                  "y": 736.5
-                }
-              },
-              {
-                "id": 3,
-                "rotate": 90,
-                "translate": {
-                  "x": 1346.5,
+                  "x": 1244,
                   "y": 245.5
                 }
               },
               {
-                "id": 2,
+                "id": 0,
                 "rotate": 270,
                 "translate": {
-                  "x": 1346.5,
+                  "x": 1244,
                   "y": 736.5
                 }
               }
@@ -12280,39 +12280,89 @@
           "placements": [
             [
               {
-                "id": 8,
-                "rotate": 270,
+                "id": 0,
+                "rotate": 0,
                 "translate": {
-                  "x": 483,
-                  "y": 386.5
+                  "x": 386.5,
+                  "y": 483
                 }
               },
               {
-                "id": 0,
+                "id": 8,
+                "rotate": 180,
+                "translate": {
+                  "x": 1159.5,
+                  "y": 483.0000305175781
+                }
+              },
+              {
+                "id": 16,
                 "rotate": 270,
                 "translate": {
-                  "x": 1449,
-                  "y": 386.5
+                  "x": 1926.5,
+                  "y": 245.5
+                }
+              },
+              {
+                "id": 17,
+                "rotate": 270,
+                "translate": {
+                  "x": 1926.5,
+                  "y": 736.5
+                }
+              },
+              {
+                "id": 1,
+                "rotate": 90,
+                "translate": {
+                  "x": 483.0000305175781,
+                  "y": 1035
                 }
               },
               {
                 "id": 4,
                 "rotate": 270,
                 "translate": {
-                  "x": 464,
-                  "y": 842
+                  "x": 1430,
+                  "y": 1051
+                }
+              }
+            ],
+            [
+              {
+                "id": 7,
+                "rotate": 90,
+                "translate": {
+                  "x": 483.0000305175781,
+                  "y": 318.5
                 }
               },
               {
-                "id": 1,
+                "id": 15,
+                "rotate": 90,
+                "translate": {
+                  "x": 1449,
+                  "y": 318.5
+                }
+              },
+              {
+                "id": 9,
                 "rotate": 270,
                 "translate": {
-                  "x": 1411,
-                  "y": 842
+                  "x": 483,
+                  "y": 706
                 }
               },
               {
                 "id": 5,
+                "rotate": 90,
+                "translate": {
+                  "x": 1430,
+                  "y": 706
+                }
+              },
+              {
+                "id": 6,
                 "rotate": 180,
                 "translate": {
                   "x": 2001,
@@ -12320,35 +12370,27 @@
                 }
               },
               {
-                "id": 6,
+                "id": 13,
                 "rotate": 270,
                 "translate": {
                   "x": 464,
-                  "y": 980
+                  "y": 844
                 }
               },
               {
                 "id": 12,
+                "rotate": 90,
+                "translate": {
+                  "x": 1392,
+                  "y": 844
+                }
+              },
+              {
+                "id": 10,
                 "rotate": 180,
                 "translate": {
                   "x": 2139,
-                  "y": 464.0000305175781
-                }
-              },
-              {
-                "id": 13,
-                "rotate": 270,
-                "translate": {
-                  "x": 1392,
-                  "y": 980
-                }
-              },
-              {
-                "id": 2,
-                "rotate": 0,
-                "translate": {
-                  "x": 2277,
-                  "y": 421.5
+                  "y": 421.5000305175781
                 }
               },
               {
@@ -12356,73 +12398,31 @@
                 "rotate": 270,
                 "translate": {
                   "x": 464,
-                  "y": 1118
+                  "y": 982
                 }
               },
               {
                 "id": 3,
-                "rotate": 270,
+                "rotate": 90,
                 "translate": {
                   "x": 1349.5,
-                  "y": 1118
-                }
-              }
-            ],
-            [
-              {
-                "id": 15,
-                "rotate": 180,
-                "translate": {
-                  "x": 318.5,
-                  "y": 483.0000305175781
+                  "y": 982
                 }
               },
               {
-                "id": 7,
-                "rotate": 0,
+                "id": 2,
+                "rotate": 90,
                 "translate": {
-                  "x": 955.5,
-                  "y": 483
-                }
-              },
-              {
-                "id": 17,
-                "rotate": 270,
-                "translate": {
-                  "x": 1654.5,
-                  "y": 245.5
-                }
-              },
-              {
-                "id": 16,
-                "rotate": 270,
-                "translate": {
-                  "x": 1654.5,
-                  "y": 736.5
-                }
-              },
-              {
-                "id": 9,
-                "rotate": 180,
-                "translate": {
-                  "x": 2104,
-                  "y": 483.0000305175781
+                  "x": 421.5000305175781,
+                  "y": 1120
                 }
               },
               {
                 "id": 11,
-                "rotate": 270,
-                "translate": {
-                  "x": 421.5,
-                  "y": 1035
-                }
-              },
-              {
-                "id": 10,
                 "rotate": 90,
                 "translate": {
                   "x": 1264.5,
-                  "y": 1051
+                  "y": 1120
                 }
               }
             ]
@@ -16996,8 +16996,220 @@
                 {
                   "name": "Shape3",
                   "ioValue": "__GEOMETRY_INPUT__"
+                },
+                {
+                  "name": "Shape4",
+                  "ioValue": "__GEOMETRY_INPUT__"
                 }
               ]
+            },
+            {
+              "atomType": "Molecule",
+              "x": 0.3,
+              "y": 0.85,
+              "uniqueID": "id-25470",
+              "name": "32 mm Screw",
+              "topLevel": false,
+              "allAtoms": [
+                {
+                  "atomType": "Output",
+                  "x": 0.98,
+                  "y": 0.5,
+                  "uniqueID": "id-25472",
+                  "ioValues": [
+                    {
+                      "name": "number or geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Circle",
+                  "x": 0.05,
+                  "y": 0.4,
+                  "uniqueID": "id-25474",
+                  "ioValues": [
+                    {
+                      "name": "diameter",
+                      "ioValue": 4
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Extrude",
+                  "x": 0.205,
+                  "y": 0.4,
+                  "uniqueID": "id-25477",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "height",
+                      "ioValue": 32
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Rotate",
+                  "x": 0.36,
+                  "y": 0.4,
+                  "uniqueID": "id-25481",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "x-axis degrees",
+                      "ioValue": -90
+                    },
+                    {
+                      "name": "y-axis degrees",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "z-axis degrees",
+                      "ioValue": 0
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Move",
+                  "x": 0.515,
+                  "y": 0.4,
+                  "uniqueID": "id-25487",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "xDist",
+                      "ioValue": -917,
+                      "currentEquation": "103 - Width * Sections / 2"
+                    },
+                    {
+                      "name": "yDist",
+                      "ioValue": 815,
+                      "currentEquation": "Depth - 185"
+                    },
+                    {
+                      "name": "zDist",
+                      "ioValue": 280,
+                      "currentEquation": "Seat_Height - 100"
+                    }
+                  ]
+                },
+                {
+                  "atomType": "Color",
+                  "x": 0.67,
+                  "y": 0.4,
+                  "uniqueID": "id-25493",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    }
+                  ],
+                  "selectedColor": "Grey"
+                },
+                {
+                  "atomType": "Equation",
+                  "x": 0.67,
+                  "y": 0.6,
+                  "uniqueID": "id-25496",
+                  "name": "ceil((26 * Sections + 14 * (Left_Arm + Right_Arm)) / 100)",
+                  "currentEquation": "ceil((26 * Sections + 14 * (Left_Arm + Right_Arm)) / 100)"
+                },
+                {
+                  "atomType": "Part",
+                  "x": 0.825,
+                  "y": 0.5,
+                  "uniqueID": "id-25500",
+                  "ioValues": [
+                    {
+                      "name": "geometry",
+                      "ioValue": "__GEOMETRY_INPUT__"
+                    },
+                    {
+                      "name": "Made By",
+                      "ioValue": "Buy",
+                      "currentEquation": "Buy"
+                    },
+                    {
+                      "name": "Item Name",
+                      "ioValue": "#8 x 1-1/4 in (32 mm) wood screws, box of 100",
+                      "currentEquation": "#8 x 1-1/4 in (32 mm) wood screws, box of 100"
+                    },
+                    {
+                      "name": "Material",
+                      "ioValue": ""
+                    },
+                    {
+                      "name": "Number Needed",
+                      "ioValue": 1
+                    },
+                    {
+                      "name": "Cost (USD)",
+                      "ioValue": 0
+                    },
+                    {
+                      "name": "Source Link",
+                      "ioValue": ""
+                    },
+                    {
+                      "name": "List Even If Unused",
+                      "ioValue": false
+                    }
+                  ],
+                  "BOMitem": {
+                    "BOMitemName": "#8 x 1-1/4 in (32 mm) wood screws, box of 100",
+                    "numberNeeded": 1,
+                    "costUSD": 0,
+                    "source": ""
+                  }
+                }
+              ],
+              "allConnectors": [
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-25474",
+                  "ap2ID": "id-25477"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-25477",
+                  "ap2ID": "id-25481"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-25481",
+                  "ap2ID": "id-25487"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-25487",
+                  "ap2ID": "id-25493"
+                },
+                {
+                  "ap2Name": "geometry",
+                  "ap1ID": "id-25493",
+                  "ap2ID": "id-25500"
+                },
+                {
+                  "ap2Name": "Number Needed",
+                  "ap1ID": "id-25496",
+                  "ap2ID": "id-25500"
+                },
+                {
+                  "ap2Name": "number or geometry",
+                  "ap1ID": "id-25500",
+                  "ap2ID": "id-25472"
+                }
+              ],
+              "fileTypeVersion": 1.1
             }
           ],
           "allConnectors": [
@@ -17015,6 +17227,11 @@
               "ap2Name": "number or geometry",
               "ap1ID": "id-24960",
               "ap2ID": "id-24890"
+            },
+            {
+              "ap2Name": "Shape3",
+              "ap1ID": "id-25470",
+              "ap2ID": "id-24960"
             }
           ],
           "fileTypeVersion": 1.1
